@@ -1,0 +1,16 @@
+# Private contact data and reports: keep local (this repo is public)
+outreach_master.csv
+placement_contacts.csv
+kanpur_csjmu_names.csv
+call_sheet.csv
+discovered_raw.txt
+discovered_emails.csv
+DeepSetu_Outreach_Analysis.pdf
+
+# Local tool settings and editor files
+.claude/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
