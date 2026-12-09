@@ -1,0 +1,103 @@
+(function () {
+  "use strict";
+  var h = DS.h, D = window.DATA;
+  var $ = function (id) { return document.getElementById(id); };
+  var KEY = "ds-send";
+  var STATUSES = ["Not sent", "Sent", "Followed up", "Replied", "Meeting set", "Not interested", "Asked to STOP", "Bounced"];
+  var q = $("q"), fCity = $("f-city"), fStatus = $("f-status"), fTop = $("f-top"), fDue = $("f-due"), list = $("list");
+
+  var store = {};
+  try { store = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { store = {}; }
+  function persist() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) { DS.toast("Could not save in this browser"); } }
+  function rec(id) { return store[id] || { status: "Not sent", sent: "", notes: "" }; }
+  function set(id, key, value) { var r = rec(id); r[key] = value; store[id] = r; persist(); }
+
+  function today() { return new Date().toISOString().slice(0, 10); }
+  function due(r) {
+    if (r.status !== "Sent" || !r.sent) return false;
+    return (Date.parse(today()) - Date.parse(r.sent)) >= 7 * 864e5;
+  }
+
+  DS.fillSelect(fCity, DS.uniq(D.drafts.map(function (d) { return d.city; })), "All cities");
+  DS.fillSelect(fStatus, STATUSES, "All statuses");
+  var ordered = D.drafts.slice().sort(function (a, b) { return a.city.localeCompare(b.city) || a.rank - b.rank; });
+
+  function card(d) {
+    var r = rec(d.id);
+    var sel = h("select", {});
+    STATUSES.forEach(function (s) { sel.appendChild(h("option", { value: s, text: s })); });
+    sel.value = r.status;
+    var date = h("input", { type: "date" });
+    date.value = r.sent;
+    var notes = h("input", { type: "text", autocomplete: "off" });
+    notes.value = r.notes;
+    sel.addEventListener("change", function () {
+      set(d.id, "status", sel.value);
+      if (sel.value === "Sent" && !date.value) { date.value = today(); set(d.id, "sent", date.value); }
+    });
+    date.addEventListener("change", function () { set(d.id, "sent", date.value); });
+    notes.addEventListener("input", function () { set(d.id, "notes", notes.value); });
+
+    function button(text, value, done) {
+      var b = h("button", { class: "btn small", type: "button", text: text });
+      b.addEventListener("click", function () { DS.copy(value, b, done); });
+      return b;
+    }
+    return h("article", { class: "card call" },
+      h("div", { class: "call-top" },
+        h("h2", { text: d.city + " #" + d.rank + ": " + d.institution }),
+        h("div", { class: "actions" },
+          due(r) ? h("span", { class: "badge personal", text: "Follow-up due" }) : null,
+          button("Copy emails", d.to.join(", "), "Copied recipients"),
+          button("Copy email", "Subject: " + d.subject + "\n\n" + d.body, "Copied email"),
+          button("Copy follow-up", DS.fill(D.templates.followup, d.name), "Copied follow-up"))),
+      h("p", { class: "meta", text: d.why + " | " + d.to.join(", ") }),
+      h("div", { class: "call-form" },
+        h("label", { class: "field" }, "Status", sel),
+        h("label", { class: "field" }, "Date sent", date),
+        h("label", { class: "field wide" }, "Notes", notes)));
+  }
+
+  function match(d) {
+    var r = rec(d.id), t = q.value.trim().toLowerCase();
+    if (t && d.institution.toLowerCase().indexOf(t) === -1) return false;
+    if (fCity.value && d.city !== fCity.value) return false;
+    if (fStatus.value && r.status !== fStatus.value) return false;
+    if (fTop.checked && d.rank > 20 && !t) return false;
+    if (fDue.checked && !due(r)) return false;
+    return true;
+  }
+
+  // Long lists render in chunks so the page stays responsive.
+  var shown = [], pos = 0, CHUNK = 30, more = h("button", { class: "btn", type: "button", text: "Show more" });
+  function chunk() {
+    if (more.parentNode) list.removeChild(more);
+    var end = Math.min(pos + CHUNK, shown.length);
+    for (; pos < end; pos++) list.appendChild(card(shown[pos]));
+    if (pos < shown.length) list.appendChild(more);
+  }
+  more.addEventListener("click", chunk);
+  function render() {
+    shown = ordered.filter(match);
+    list.textContent = "";
+    pos = 0;
+    if (!shown.length) list.appendChild(h("div", { class: "card empty", text: "No colleges match these filters." }));
+    else chunk();
+    $("count").textContent = shown.length + " of " + D.drafts.length + " colleges";
+  }
+
+  [fCity, fStatus, fTop, fDue].forEach(function (c) { c.addEventListener("change", render); });
+  q.addEventListener("input", DS.debounce(render, 150));
+  $("export").addEventListener("click", function () {
+    var head = ["City", "Rank", "Institution", "Emails", "Why", "Status", "Date sent", "Notes"];
+    DS.downloadCSV("deepsetu-send-tracker.csv", [head].concat(ordered.map(function (d) {
+      var r = rec(d.id);
+      return [d.city, d.rank, d.institution, d.to.join(", "), d.why, r.status, r.sent, r.notes];
+    })));
+  });
+  $("clear").addEventListener("click", function () {
+    if (!window.confirm("Delete all saved send marks in this browser? Export first if you want a copy.")) return;
+    store = {}; persist(); render(); DS.toast("Marks cleared");
+  });
+  render();
+})();

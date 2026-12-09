@@ -127,6 +127,33 @@ def tailored_email(name, seg):
              "Please share a suitable time. More about us: https://deepsetuai.in", "", SIGN]
     return "\n".join(body)
 
+# Short texts used by the website. "{college}" is replaced with the college name.
+TEMPLATES = {
+    "followup": "Subject: Following up: AI and skills training for {college}\n\n"
+                "Dear Sir/Madam,\n\n"
+                "I wrote to you last week about AI and skills training for students and faculty at {college}. "
+                "I understand this is a busy time.\n\n"
+                "Would a 15-minute free discussion be useful? If another person handles training or placement, "
+                "please forward this or share their official email.\n\n" + SIGN,
+    "whatsapp": "Namaste. This is Astha Shuka, HR Manager, DeepSetu AI Technologies. "
+                "We offer AI, software and skills training for students and faculty at {college}: workshops, "
+                "bootcamps, guest lectures and semester courses.\n"
+                "May we set up a free discussion? Details: https://deepsetuai.in\n"
+                "Reply STOP if you do not want messages from us.",
+    "hindi": "विषय: {college} के विद्यार्थियों और शिक्षकों के लिए AI एवं कौशल प्रशिक्षण\n\n"
+             "आदरणीय महोदय/महोदया,\n\n"
+             "DeepSetu AI Technologies की ओर से नमस्कार। हम विद्यार्थियों और कॉलेजों को AI, सॉफ़्टवेयर, क्लाउड, "
+             "एप्टीट्यूड और सॉफ़्ट स्किल्स का प्रशिक्षण देते हैं, और संस्थानों को अनुभवी प्रशिक्षक उपलब्ध कराते हैं।\n\n"
+             "{college} के लिए हमारा प्रस्ताव:\n"
+             "- विद्यार्थियों के लिए कार्यशाला, बूटकैंप और अतिथि व्याख्यान\n"
+             "- शिक्षकों के लिए फ़ैकल्टी डेवलपमेंट कार्यक्रम\n"
+             "- पूरे सेमेस्टर के लिए प्रशिक्षक सहयोग\n\n"
+             "आपकी आवश्यकता समझने के लिए क्या हम एक निःशुल्क चर्चा तय कर सकते हैं? कृपया सुविधाजनक समय बताएँ।\n\n"
+             "सादर,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n"
+             "+91 91319 72687 | hr@deepsetuai.in\n+91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in\n\n"
+             "यदि आप आगे ईमेल नहीं चाहते, तो \"STOP\" लिखकर उत्तर दें।",
+}
+
 def classify_csjmu(raw):
     u = raw.upper()
     if re.search(r"LAW|VIDHI", u): return "law"

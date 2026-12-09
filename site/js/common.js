@@ -110,5 +110,8 @@
     }
   });
 
-  window.DS = { h: h, copy: copy, toast: toast, downloadCSV: downloadCSV, uniq: uniq, fillSelect: fillSelect, debounce: debounce };
+  // Fill a message template. split/join avoids "$" being treated specially in names.
+  function fill(template, college) { return template.split("{college}").join(college); }
+
+  window.DS = { fill: fill, h: h, copy: copy, toast: toast, downloadCSV: downloadCSV, uniq: uniq, fillSelect: fillSelect, debounce: debounce };
 })();

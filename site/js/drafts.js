@@ -19,13 +19,20 @@
     copyAll.addEventListener("click", function () { DS.copy(full, copyAll, "Copied full email"); });
     var chips = h("div", { class: "to-list", "aria-label": "Recipients" });
     d.to.forEach(function (e) { chips.appendChild(h("span", { class: "chip", text: e })); });
+    var extras = h("div", { class: "actions" });
+    [["followup", "Copy follow-up email"], ["whatsapp", "Copy WhatsApp text"], ["hindi", "Copy Hindi email"]].forEach(function (x) {
+      var b = h("button", { class: "btn small", type: "button", text: x[1] });
+      b.addEventListener("click", function () { DS.copy(DS.fill(D.templates[x[0]], d.name), b, x[1].replace("Copy ", "Copied ")); });
+      extras.appendChild(b);
+    });
     return h("details", { class: "card draft" },
       h("summary", {}, d.institution + " (" + d.city + ")"),
       h("p", { class: "meta" }, d.segment + " college. ", d.hasPersonal ? h("span", { class: "badge personal", text: "includes Gmail/Yahoo" }) : null),
       chips,
       h("p", {}, h("strong", { text: "Subject: " }), d.subject),
       h("pre", { class: "body", text: d.body }),
-      h("div", { class: "actions" }, copyTo, copySub, copyBody, copyAll));
+      h("div", { class: "actions" }, copyTo, copySub, copyBody, copyAll),
+      extras);
   }
 
   var list = $("list");

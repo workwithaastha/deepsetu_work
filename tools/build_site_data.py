@@ -93,34 +93,51 @@ for r in placement:
             "segment": label(seg_of(r["institution"])),
         }
 
+def display_name(name):
+    """Drop research remarks such as "(CSJMU list)" from names used inside messages."""
+    return re.sub(r"\s*\((?:CSJMU list|name to confirm)\)", "", name).strip()
+
+
+by_inst = {}
+for c in contacts.values():
+    by_inst.setdefault(c["institution"], []).append(c)
+
 drafts = []
-inst_rows = {}
-for r in master:
-    inst_rows.setdefault(r["institution"], []).append(r)
-for name, rows in inst_rows.items():
-    if name.startswith("Unassigned"):
-        continue
-    seg = br.INFO[name][0]
-    text = br.tailored_email(name, seg)
-    subject, body = text.split("\n\n", 1)
+for name in sorted(by_inst, key=lambda n: (by_inst[n][0]["city"], n)):
+    rows = by_inst[name]
+    seg = seg_of(name)
+    subject, body = br.tailored_email(display_name(name), seg).split("\n\n", 1)
     drafts.append({
-        "institution": name, "city": rows[0]["city"], "segment": label(seg),
+        "id": "d-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"),
+        "institution": name, "name": display_name(name), "city": rows[0]["city"], "segment": label(seg),
         "to": [r["email"] for r in rows],
-        "hasPersonal": any(r["email"].lower().endswith(FREE) for r in rows),
+        "hasPersonal": any(r["personal"] for r in rows),
         "subject": subject.replace("Subject: ", "", 1), "body": body.strip(),
     })
 
-for d in districts:
-    to = [c["email"] for c in contacts.values() if c["institution"] == d["institution"]]
-    if not to:
-        continue
-    seg = d["segment"]
-    subject, body = br.tailored_email(d["institution"], seg).split("\n\n", 1)
-    drafts.append({
-        "institution": d["institution"], "city": d["city"], "segment": label(seg), "to": to,
-        "hasPersonal": any(e.endswith(FREE) for e in to),
-        "subject": subject.replace("Subject: ", "", 1), "body": body.strip(),
-    })
+# Priority within each city: likely demand first, then how reachable the college is.
+SEG_SCORE = {"tech": 5, "mgmt": 4, "mixed": 4, "general": 2, "women": 2, "edu": 1, "law": 1, "health": 1}
+WHY = {5: "technical college", 4: "management or multi-course", 2: "degree college", 1: "specialised college"}
+for d in drafts:
+    rows = by_inst[d["institution"]]
+    seg = seg_of(d["institution"])
+    score = SEG_SCORE.get(seg, 2)
+    why = [WHY.get(score, "college")]
+    if any(not r["personal"] for r in rows):
+        score += 2
+        why.append("official domain email")
+    if any(r["confidence"] == "high" for r in rows):
+        score += 2
+        why.append("seen on college website")
+    if any(re.search(r"placement|director|principal|dean", r["role"], re.I) for r in rows):
+        score += 2
+        why.append("decision-maker or placement address")
+    d["score"] = score
+    d["why"] = ", ".join(why)
+for city in {d["city"] for d in drafts}:
+    ranked = sorted((d for d in drafts if d["city"] == city), key=lambda d: (-d["score"], d["institution"]))
+    for i, d in enumerate(ranked, 1):
+        d["rank"] = i
 
 csjmu = read("kanpur_csjmu_names.csv")
 calls = []
@@ -149,7 +166,7 @@ for r in read_optional("social_links.csv"):
     item["links"].append({"platform": r["platform"], "url": r["url"], "check": r["status"] == "check"})
 
 meta = {
-    "social": len(social), "cities": len({c["city"] for c in contacts.values() if c["city"] != "Unknown"}),
+    "social": len(social), "cities": len(({c["city"] for c in contacts.values()} | {d["city"] for d in districts}) - {"Unknown"}),
     "contacts": len(contacts), "institutions": len({c["institution"] for c in contacts.values()}),
     "personal": sum(1 for c in contacts.values() if c["personal"]),
     "calls": len(calls), "callsWithPhone": sum(1 for c in calls if c["phone"]),
@@ -158,6 +175,7 @@ meta = {
 data = {"meta": meta, "contacts": sorted(contacts.values(), key=lambda c: (c["city"], c["institution"], c["email"])),
         "noEmail": no_email, "drafts": drafts, "calls": calls,
         "social": sorted(social.values(), key=lambda x: (x["city"], x["institution"])),
+        "templates": br.TEMPLATES,
         "sender": {"name": "Astha Shuka", "title": "HR Manager", "email": "hr@deepsetuai.in", "phone": "+91 91319 72687"}}
 
 out = os.path.join(ROOT, "site", "data")

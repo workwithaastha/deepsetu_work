@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>Priority and tracker | DeepSetu Outreach Hub</title>
+<meta name="description" content="Which colleges to email first, and who was emailed or replied.">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">DeepSetu AI Technologies<small>College outreach hub</small></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Dashboard</a>
+      <a href="contacts.html">Contacts</a>
+      <a href="drafts.html">Email drafts</a>
+      <a href="tracker.html" aria-current="page">Priority and tracker</a>
+      <a href="call-sheet.html">Call sheet</a>
+      <a href="social.html">Social pages</a>
+    </nav>
+    <button class="theme-btn" id="theme-btn" type="button">Dark mode</button>
+  </div>
+</header>
+<main id="main">
+<h1>Priority and tracker</h1>
+<p class="lead">Start at the top of each city. The order is a guide based on college type and how reachable the address is, not a measure of the college. Your marks save in this browser only.</p>
+<div class="toolbar" role="group" aria-label="Filters">
+  <div class="filters">
+    <label class="field">Search<input type="search" id="q" placeholder="College name"></label>
+    <label class="field">City<select id="f-city"></select></label>
+    <label class="field">Status<select id="f-status"></select></label>
+    <label class="check"><input type="checkbox" id="f-top" checked> Top 20 per city only</label>
+    <label class="check"><input type="checkbox" id="f-due"> Follow-up due (7 days)</label>
+  </div>
+  <div class="actions">
+    <button class="btn primary" type="button" id="export">Export CSV</button>
+    <button class="btn" type="button" id="clear">Clear all marks</button>
+    <span class="count" id="count" aria-live="polite"></span>
+  </div>
+</div>
+<div id="list"></div>
+</main>
+<footer>Internal working tool. Contacts come from your directory PDF and web searches, and most are unverified. Check each one before sending. Nothing here is sent automatically.</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data/data.js"></script>
+<script src="js/tracker.js"></script>
+</body>
+</html>
