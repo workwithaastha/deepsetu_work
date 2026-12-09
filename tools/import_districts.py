@@ -22,6 +22,10 @@ HOSTS = {"linkedin": ("linkedin.com",), "instagram": ("instagram.com",), "facebo
 EMAIL = re.compile(r"^[a-z0-9][a-z0-9._+-]*@[a-z0-9-]+(\.[a-z0-9-]+)+$")
 
 
+# Sites found carrying spam or redirecting elsewhere. Never link to them.
+UNSAFE_HOSTS = ("akpgc.in", "adc-au.in", "monirba.com", "kulbhaskarpgcollege.com", "bvpgc.co.in")
+
+
 def read(name, fields):
     path = os.path.join(ROOT, name)
     if not os.path.exists(path):
@@ -41,6 +45,9 @@ def clean_url(url):
     """Return an http(s) URL without tracking parameters, or "" if it is not one."""
     p = urlsplit((url or "").strip())
     if p.scheme not in ("http", "https") or not p.netloc:
+        return ""
+    host = p.netloc.lower().split(":")[0]
+    if any(host == h or host.endswith("." + h) for h in UNSAFE_HOSTS):
         return ""
     query = p.query if p.path.endswith("profile.php") else ""
     return urlunsplit((p.scheme, p.netloc, p.path, query, ""))
