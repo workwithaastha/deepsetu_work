@@ -24,7 +24,18 @@ def read(name):
         return list(csv.DictReader(f))
 
 
+def read_optional(name):
+    return read(name) if os.path.exists(os.path.join(ROOT, name)) else []
+
+
+# Colleges researched in other districts: institution, city, segment, descriptor, website, phone.
+districts = read_optional("district_colleges.csv")
+DISTRICT_SEG = {r["institution"]: r["segment"] for r in districts}
+
+
 def seg_of(name):
+    if name in DISTRICT_SEG:
+        return DISTRICT_SEG[name]
     if name in br.INFO:
         return br.INFO[name][0]
     u = name.upper()
@@ -99,6 +110,18 @@ for name, rows in inst_rows.items():
         "subject": subject.replace("Subject: ", "", 1), "body": body.strip(),
     })
 
+for d in districts:
+    to = [c["email"] for c in contacts.values() if c["institution"] == d["institution"]]
+    if not to:
+        continue
+    seg = d["segment"]
+    subject, body = br.tailored_email(d["institution"], seg).split("\n\n", 1)
+    drafts.append({
+        "institution": d["institution"], "city": d["city"], "segment": label(seg), "to": to,
+        "hasPersonal": any(e.endswith(FREE) for e in to),
+        "subject": subject.replace("Subject: ", "", 1), "body": body.strip(),
+    })
+
 csjmu = read("kanpur_csjmu_names.csv")
 calls = []
 order = {"tech": 0, "mgmt": 1, "law": 2, "edu": 3, "health": 4, "women": 5, "general": 6}
@@ -106,16 +129,27 @@ tmp = []
 for r in csjmu:
     seg = br.classify_csjmu(r["institution_raw"])
     tmp.append((order[seg], r["institution_raw"], r["district"], seg))
+for d in districts:
+    seg = d["segment"] if d["segment"] in br.CALL_OPEN else "general"
+    tmp.append((order[seg], d["institution"], d["city"], seg))
+DISTRICT_PHONE = {d["institution"]: d["phone"] for d in districts}
 tmp.sort(key=lambda x: (x[0], x[1]))
 for i, (_, name, dist, seg) in enumerate(tmp, 1):
     calls.append({
         "id": "c-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"), "priority": i, "college": name,
         "district": dist, "segment": label(seg), "segmentKey": seg,
-        "locality": br.locality(name), "phone": br.phone_for(name),
+        "locality": "" if name in DISTRICT_PHONE else br.locality(name),
+        "phone": DISTRICT_PHONE[name] if name in DISTRICT_PHONE else br.phone_for(name),
         "script": br.call_script(seg),
     })
 
+social = {}
+for r in read_optional("social_links.csv"):
+    item = social.setdefault(r["institution"], {"institution": r["institution"], "city": r["city"], "links": []})
+    item["links"].append({"platform": r["platform"], "url": r["url"], "check": r["status"] == "check"})
+
 meta = {
+    "social": len(social), "cities": len({c["city"] for c in contacts.values() if c["city"] != "Unknown"}),
     "contacts": len(contacts), "institutions": len({c["institution"] for c in contacts.values()}),
     "personal": sum(1 for c in contacts.values() if c["personal"]),
     "calls": len(calls), "callsWithPhone": sum(1 for c in calls if c["phone"]),
@@ -123,6 +157,7 @@ meta = {
 }
 data = {"meta": meta, "contacts": sorted(contacts.values(), key=lambda c: (c["city"], c["institution"], c["email"])),
         "noEmail": no_email, "drafts": drafts, "calls": calls,
+        "social": sorted(social.values(), key=lambda x: (x["city"], x["institution"])),
         "sender": {"name": "Astha Shuka", "title": "HR Manager", "email": "hr@deepsetuai.in", "phone": "+91 91319 72687"}}
 
 out = os.path.join(ROOT, "site", "data")

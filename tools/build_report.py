@@ -21,7 +21,8 @@ LIGHT = colors.HexColor("#e8eef6")
 AMBER = colors.HexColor("#fff4dc")
 
 SIGN = ("Warm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n"
-        "+91 91319 72687 | hr@deepsetuai.in | https://deepsetuai.in\n\n"
+        "+91 91319 72687 | hr@deepsetuai.in\n"
+        "Company: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in\n\n"
         "If you do not wish to receive further emails from us, reply with \"STOP\" and we will remove you.")
 
 # institution -> (segment, short descriptor). Segment is inferred from the name only.
@@ -120,7 +121,9 @@ def tailored_email(name, seg):
             "and supply experienced trainers to institutes and companies.", "",
             hook, "", f"For {name}, we would like to offer:"]
     body += [f"- {b}" for b in bullets]
-    body += ["", "May we set up a short call or meeting at your convenience to understand your needs? "
+    body += ["", "We offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened "
+             "through a call, a demo session and a document check.", "",
+             "May we set up a free discussion by call or meeting to understand your needs? "
              "Please share a suitable time. More about us: https://deepsetuai.in", "", SIGN]
     return "\n".join(body)
 
@@ -134,7 +137,7 @@ def classify_csjmu(raw):
     if re.search(r"MAHILA|GIRLS|KANYA|BALIKA", u): return "women"
     return "general"
 
-# Institutional landlines published by the colleges (third-party listings). Keyed by upper-case name fragment.
+# Office numbers published by the colleges or in listings. Keyed by upper-case name fragment ("^" = starts with).
 PHONES = {
     "DAYANAND COLLEGE OF LAW": "0512-2332984 / 0512-2546600",
     "VIRENDRA SWARUP INSTITUTE OF PROF": "0512-2611900",
@@ -157,6 +160,19 @@ PHONES = {
     "BRAHMAVART": "0512-2780372",
     "HALIM MUSLIM": "0512-2553270",
     "PRACHI LAW": "+91-9621978353",
+    # Published on the college's own website.
+    "OXFORD MODEL INSTITUTE": "+91-7905371629",
+    "SUKHWASI SINGH": "+91-7007080228 / 05115-298045",
+    "^SARASWATI MAHILA MAHAVIDYALAYA, VIJAY": "0512-2234528",
+    "^SARASWATI B.ED. MAHAVIDYALAYA, RUMA": "9519735150",
+    "SAAII COLLEGE": "+91-8303151151",
+    "BHAGWANTI EDUCATION": "9936293030 / 9653062654",
+    "DAYANAND DANKU": "05115-238201 / 9305771314",
+    "SUBHASH DEGREE COLLEGE": "07233023424",
+    "COLLEGE OF EDUCATION AND TECHNOLOGY, DEVPALPUR": "9695747474",
+    "SHIVLOK MAHILA": "+91-9804052698",
+    "MAHARANA PRATAP COLLEGE FOR TEACHERS": "6307579707 / 7522000254",
+    "MULAYAM SINGH MAHAVIDYALAYA": "9415078796",
 }
 
 CALL_OPEN = {
@@ -171,6 +187,7 @@ CALL_OPEN = {
 
 def call_script(seg):
     return ("Namaste, I am Astha Shuka from DeepSetu AI Technologies. " + CALL_OPEN[seg].capitalize() + ". "
+            "We offer a free first discussion to understand what you need. "
             "May I speak with the Principal, Director or the person who handles training and placement? "
             "If not available: ask for the best time to call, and for an official email to send our introduction.")
 
@@ -221,7 +238,7 @@ def main():
     story = []
     story += [Paragraph("DeepSetu AI Technologies", H1),
               Paragraph("College Outreach: Market Analysis and Tailored Email Drafts", H2),
-              Paragraph("Kanpur and Lucknow | Prepared for Astha Shuka, HR Manager | hr@deepsetuai.in", B), Spacer(1, 6)]
+              Paragraph("Uttar Pradesh | Prepared for Astha Shuka, HR Manager | hr@deepsetuai.in", B), Spacer(1, 6)]
     note = Table([[Paragraph("<b>Read first.</b> Institution types are inferred from names and public lists, not verified "
                              "with each college. No email has been sent to anyone. Emails come from your own directory PDF; "
                              "official CSJMU list gives college names only. Check recipients and details before sending.", B)]],
