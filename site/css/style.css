@@ -17,6 +17,7 @@
   --bad-bg: #fde8e8;
   --focus: #1a5fd0;
   --radius: 10px;
+  --maxw: 1500px;
   --shadow: 0 1px 2px rgba(11, 31, 92, 0.08), 0 4px 14px rgba(11, 31, 92, 0.06);
   color-scheme: light;
 }
@@ -57,7 +58,7 @@ a { color: var(--accent); }
 
 /* Header and nav */
 .site-header { background: var(--navy); color: #fff; position: sticky; top: 0; z-index: 20; }
-.header-inner { max-width: 1280px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.header-inner { max-width: var(--maxw); margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
 .brand { font-weight: 700; font-size: 17px; color: #fff; text-decoration: none; letter-spacing: 0.2px; }
 .brand small { display: block; font-weight: 400; font-size: 11px; opacity: 0.8; letter-spacing: 0; }
 .nav { display: flex; gap: 4px; flex-wrap: wrap; flex: 1; }
@@ -67,7 +68,7 @@ a { color: var(--accent); }
 .theme-btn { background: transparent; color: #fff; border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 8px; padding: 7px 12px; cursor: pointer; font: inherit; }
 .theme-btn:hover { background: rgba(255, 255, 255, 0.12); }
 
-main { max-width: 1280px; margin: 0 auto; padding: 20px 16px 60px; }
+main { max-width: var(--maxw); margin: 0 auto; padding: 20px 16px 60px; }
 h1 { font-size: 24px; margin: 4px 0 4px; }
 h2 { font-size: 18px; margin: 0 0 10px; }
 .lead { color: var(--muted); margin: 0 0 18px; max-width: 70ch; }
@@ -78,7 +79,7 @@ h2 { font-size: 18px; margin: 0 0 10px; }
 /* Cards and grids */
 .grid { display: grid; gap: 14px; }
 .grid.stats { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); margin-bottom: 20px; }
-.grid.two { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.grid.two { grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); }
 .stat .num { font-size: 30px; font-weight: 700; color: var(--accent); line-height: 1.1; }
 .stat .lbl { color: var(--muted); font-size: 13px; }
@@ -97,7 +98,7 @@ h2 { font-size: 18px; margin: 0 0 10px; }
 
 /* Toolbar and filters */
 .toolbar { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; margin-bottom: 12px; display: grid; gap: 10px; box-shadow: var(--shadow); }
-.filters { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); align-items: end; }
+.filters { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(160px, 100%), 1fr)); align-items: end; }
 .field { display: grid; gap: 4px; font-size: 12px; color: var(--muted); font-weight: 600; }
 input[type="search"], input[type="text"], input[type="date"], select, textarea {
   width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--text); font: inherit;
@@ -152,7 +153,7 @@ details > summary { cursor: pointer; font-weight: 600; color: var(--accent); }
 .toast { position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); background: var(--navy); color: #fff; padding: 10px 16px; border-radius: 10px; box-shadow: var(--shadow); opacity: 0; pointer-events: none; transition: opacity 0.2s; z-index: 50; max-width: 90vw; }
 .toast.show { opacity: 1; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-footer { max-width: 1280px; margin: 0 auto; padding: 0 16px 30px; color: var(--muted); font-size: 12px; }
+footer { max-width: var(--maxw); margin: 0 auto; padding: 0 16px 30px; color: var(--muted); font-size: 12px; }
 
 /* Mobile: table rows become cards */
 @media (max-width: 760px) {
@@ -169,3 +170,17 @@ footer { max-width: 1280px; margin: 0 auto; padding: 0 16px 30px; color: var(--m
 
 .mt { margin-top: 18px; }
 .mb { margin-bottom: 12px; }
+
+/* Small phones */
+@media (max-width: 600px) {
+  main { padding: 14px 12px 50px; }
+  .header-inner { padding: 8px 12px; gap: 8px; }
+  .nav { order: 3; flex-basis: 100%; gap: 2px; }
+  .nav a { flex: 1; text-align: center; padding: 8px 4px; font-size: 14px; }
+  h1 { font-size: 21px; }
+  .stat .num { font-size: 26px; }
+  .actions .btn { flex: 1 1 auto; }
+  .call-top, .draft header { align-items: flex-start; }
+  .grid.stats { grid-template-columns: repeat(2, 1fr); }
+  pre.body { max-height: 300px; }
+}
