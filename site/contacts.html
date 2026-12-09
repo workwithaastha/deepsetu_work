@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>Contacts | DeepSetu Outreach Hub</title>
+<meta name="description" content="Search, filter and copy college email addresses.">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">DeepSetu AI Technologies<small>College outreach hub</small></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Dashboard</a>
+      <a href="contacts.html" aria-current="page">Contacts</a>
+      <a href="drafts.html">Email drafts</a>
+      <a href="call-sheet.html">Call sheet</a>
+    </nav>
+    <button class="theme-btn" id="theme-btn" type="button">Dark mode</button>
+  </div>
+</header>
+<main id="main">
+<h1>Contacts</h1>
+<p class="lead">Search and filter every email address. Use the copy buttons, or tick rows to copy only the ones you pick.</p>
+<div class="toolbar" id="filters" role="group" aria-label="Filters">
+  <div class="filters">
+    <label class="field">Search<input type="search" id="q" placeholder="Name, email or role"></label>
+    <label class="field">City<select id="f-city"></select></label>
+    <label class="field">College type<select id="f-seg"></select></label>
+    <label class="field">Role<select id="f-role"></select></label>
+    <label class="field">Confidence<select id="f-conf"></select></label>
+    <label class="field">Address type<select id="f-kind"><option value="">All</option><option value="official">Official domain only</option><option value="personal">Gmail / Yahoo only</option></select></label>
+  </div>
+  <div class="actions">
+    <button class="btn primary" type="button" id="copy-visible">Copy all visible emails</button>
+    <button class="btn" type="button" id="copy-selected">Copy selected</button>
+    <button class="btn" type="button" id="copy-lines">Copy visible, one per line</button>
+    <button class="btn" type="button" id="export">Download CSV</button>
+    <button class="btn" type="button" id="reset">Clear filters</button>
+    <span class="count" id="count" aria-live="polite"></span>
+  </div>
+</div>
+<div class="table-wrap">
+  <table class="responsive" id="tbl">
+    <caption class="visually-hidden">College contacts</caption>
+    <thead><tr>
+      <th scope="col"><input type="checkbox" id="sel-all" aria-label="Select all visible"></th>
+      <th scope="col"><button type="button" data-sort="institution">Institution</button></th>
+      <th scope="col"><button type="button" data-sort="city">City</button></th>
+      <th scope="col"><button type="button" data-sort="email">Email</button></th>
+      <th scope="col"><button type="button" data-sort="role">Role</button></th>
+      <th scope="col"><button type="button" data-sort="confidence">Confidence</button></th>
+      <th scope="col">Source and note</th>
+      <th scope="col">Copy</th>
+    </tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <div class="empty" id="empty" hidden>No contacts match these filters.</div>
+</div>
+<section class="card mt" id="noemail-box">
+  <h2>Colleges where no email was found</h2>
+  <p class="meta">Use phone, the college website, or a letter instead.</p>
+  <ul id="noemail"></ul>
+</section>
+</main>
+<footer>Internal working tool. Contacts come from your directory PDF and web searches, and most are unverified. Check each one before sending. Nothing here is sent automatically.</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data/data.js"></script>
+<script src="js/contacts.js"></script>
+</body>
+</html>

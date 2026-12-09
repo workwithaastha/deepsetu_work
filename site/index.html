@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>Dashboard | DeepSetu Outreach Hub</title>
+<meta name="description" content="Summary of college contacts, drafts and call progress.">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">DeepSetu AI Technologies<small>College outreach hub</small></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Dashboard</a>
+      <a href="contacts.html">Contacts</a>
+      <a href="drafts.html">Email drafts</a>
+      <a href="call-sheet.html">Call sheet</a>
+    </nav>
+    <button class="theme-btn" id="theme-btn" type="button">Dark mode</button>
+  </div>
+</header>
+<main id="main">
+<h1>Dashboard</h1>
+<p class="lead">Everything for the Kanpur and Lucknow college outreach in one place. Start with Contacts to find and copy emails.</p>
+<div class="notice"><strong>Before you send:</strong> <span id="warn"></span></div>
+<div class="grid stats" id="stats" aria-label="Key numbers"></div>
+<div class="linkcards">
+  <a class="card linkcard" href="contacts.html"><h3>Contacts</h3><p>Filter by city, type, role and confidence. Copy one email or all visible emails.</p></a>
+  <a class="card linkcard" href="drafts.html"><h3>Email drafts</h3><p>A different email for each college. Copy the subject, body or recipients.</p></a>
+  <a class="card linkcard" href="call-sheet.html"><h3>Call sheet</h3><p>Colleges with no email. Script, phone and notes saved in your browser.</p></a>
+</div>
+<div class="grid two">
+  <section class="card"><h2>Contacts by city</h2><div class="bars" id="by-city"></div></section>
+  <section class="card"><h2>Contacts by college type</h2><div class="bars" id="by-seg"></div></section>
+  <section class="card"><h2>Confidence in the contact</h2><div class="bars" id="by-conf"></div></section>
+  <section class="card"><h2>Call progress</h2><div class="bars" id="by-call"></div></section>
+</div>
+</main>
+<footer>Internal working tool. Contacts come from your directory PDF and web searches, and most are unverified. Check each one before sending. Nothing here is sent automatically.</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data/data.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>
