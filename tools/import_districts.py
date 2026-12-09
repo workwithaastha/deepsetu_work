@@ -23,7 +23,7 @@ EMAIL = re.compile(r"^[a-z0-9][a-z0-9._+-]*@[a-z0-9-]+(\.[a-z0-9-]+)+$")
 
 
 # Sites found carrying spam or redirecting elsewhere. Never link to them.
-UNSAFE_HOSTS = ("akpgc.in", "adc-au.in", "monirba.com", "kulbhaskarpgcollege.com", "bvpgc.co.in", "bareillycollege.org")
+UNSAFE_HOSTS = ("akpgc.in", "adc-au.in", "monirba.com", "kulbhaskarpgcollege.com", "bvpgc.co.in", "bareillycollege.org", "rajsms.org", "davpgcgkp.org", "davpgcollegegkp.com")
 
 
 def read(name, fields):
