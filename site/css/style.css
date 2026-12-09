@@ -86,7 +86,7 @@ h2 { font-size: 18px; margin: 0 0 10px; }
 .linkcards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); margin-bottom: 22px; }
 .linkcard { display: block; text-decoration: none; color: inherit; }
 .linkcard:hover { border-color: var(--accent); }
-.linkcard h3 { margin: 0 0 4px; color: var(--accent); font-size: 16px; }
+.linkcard h2 { margin: 0 0 4px; color: var(--accent); font-size: 16px; }
 .linkcard p { margin: 0; color: var(--muted); font-size: 13px; }
 
 /* Bars */
@@ -145,7 +145,7 @@ details > summary { cursor: pointer; font-weight: 600; color: var(--accent); }
 /* Call sheet */
 .call { margin-bottom: 10px; }
 .call-top { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
-.call h3 { margin: 0; font-size: 15px; }
+.call h2 { margin: 0; font-size: 15px; }
 .call-form { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); margin-top: 10px; }
 .call-form .wide { grid-column: 1 / -1; }
 .phone { font-weight: 700; font-variant-numeric: tabular-nums; }

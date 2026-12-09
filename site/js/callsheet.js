@@ -46,7 +46,7 @@
 
     return h("article", { class: "card call" },
       h("div", { class: "call-top" },
-        h("h3", { text: c.priority + ". " + c.college }),
+        h("h2", { text: c.priority + ". " + c.college }),
         h("div", { class: "actions" }, h("span", { class: "badge", text: c.segment }), nameBtn, phoneBtn, scriptBtn)),
       h("p", { class: "meta" }, c.district + (c.locality ? " | " + c.locality : "") + " | ",
         c.phone ? h("span", { class: "phone", text: c.phone }) : h("span", { text: "phone not found yet" })),

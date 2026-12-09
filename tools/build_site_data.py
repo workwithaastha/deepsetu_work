@@ -16,7 +16,7 @@ spec = importlib.util.spec_from_file_location("build_report", os.path.join(ROOT,
 br = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(br)
 
-FREE = ("gmail.com", "yahoo.com", "yahoo.in", "hotmail.com", "outlook.com")
+FREE = ("gmail.com", "yahoo.com", "yahoo.in", "hotmail.com", "outlook.com", "rediffmail.com")
 
 
 def read(name):
@@ -30,6 +30,8 @@ def seg_of(name):
     u = name.upper()
     if re.search(r"LAW|VIDHI", u):
         return "law"
+    if re.search(r"GIRLS|MAHILA|BALIKA|S\.N\. SEN", u):
+        return "women"
     if re.search(r"MANAGEMENT|BUSINESS|PROFESSIONAL", u):
         return "mgmt"
     if re.search(r"TECHNOLOGY|ENGINEERING|HBTU|PSIT|MPGI|APOLLO|ALLENHOUSE", u):
@@ -107,7 +109,7 @@ for r in csjmu:
 tmp.sort(key=lambda x: (x[0], x[1]))
 for i, (_, name, dist, seg) in enumerate(tmp, 1):
     calls.append({
-        "id": f"c{i:03d}", "priority": i, "college": name.title().replace("P.G.", "P.G.") if False else name,
+        "id": "c-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"), "priority": i, "college": name,
         "district": dist, "segment": label(seg), "segmentKey": seg,
         "locality": br.locality(name), "phone": br.phone_for(name),
         "script": br.call_script(seg),

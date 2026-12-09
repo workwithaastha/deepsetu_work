@@ -34,8 +34,8 @@ Last updated: 2026-12-10.
 | `tools/crawl_emails.py` | yes | Crawler for published emails on college sites. The auto-mode safety check blocked running it, so it has not been used |
 | `outreach_master.csv` | no | 52 addresses, 31 institutions, from `DeepSetu_College_Email_Directory.pdf` |
 | `placement_contacts.csv` | no | Placement and other contacts found by web search, with source URL and confidence |
-| `kanpur_csjmu_names.csv` | no | 150 Kanpur colleges from the CSJMU affiliated list (Apr 2024), names only |
-| `call_sheet.csv` | no | The 150 colleges with segment, locality, phone, and blank call-note columns |
+| `kanpur_csjmu_names.csv` | no | 147 Kanpur colleges from the CSJMU affiliated list (Apr 2024), names only |
+| `call_sheet.csv` | no | The 147 colleges with segment, locality, phone, and blank call-note columns |
 | `DeepSetu_Outreach_Analysis.pdf` | no | Analyst report (summary, segments, strategy, risks, contacts, 30 drafts, call sheet) |
 | `DeepSetu_College_Email_Directory.pdf` | yes (original) | Source directory from the user |
 
@@ -61,7 +61,7 @@ Pages: `index.html` (dashboard), `contacts.html`, `drafts.html`, `call-sheet.htm
 
 - **Contacts:** search; filter by city, college type, role, confidence, address type; sort; copy one email, all visible, one per line, or selected rows; CSV export.
 - **Email drafts:** copy recipients, subject, body, or everything. Technical colleges and others get different text.
-- **Call sheet:** 150 colleges, script, status, notes, follow-up date. Notes save in the browser (`localStorage` key `ds-calls`) and do not sync between devices. Export CSV for a copy.
+- **Call sheet:** 147 colleges, script, status, notes, follow-up date. Notes save in the browser (`localStorage` key `ds-calls`) and do not sync between devices. Export CSV for a copy.
 - Light and dark theme toggle, saved per device (`ds-theme`).
 
 Rules for editing the site:
@@ -76,10 +76,10 @@ Tests: a jsdom smoke test was run before publishing (16 checks covering dashboar
 
 ## Current numbers
 
-- 72 emails on the site across 40 institutions (18 Gmail or Yahoo addresses).
+- 82 emails on the site across 43 institutions (22 Gmail, Yahoo or Rediffmail addresses).
 - 30 tailored drafts (one institution with no known name was excluded).
-- 150 CSJMU colleges on the call sheet; phone numbers for only 8.
-- 5 colleges where no email was found: shown in a separate list on the Contacts page.
+- 147 CSJMU colleges on the call sheet (duplicates removed); phone numbers for 21.
+- 13 colleges where no email was found: shown in a separate list on the Contacts page.
 - One unidentified individual's address (an unassigned Yahoo recipient) is deliberately left out of the public data.
 
 ## Open items
@@ -88,13 +88,16 @@ Tests: a jsdom smoke test was run before publishing (16 checks covering dashboar
 - **LMITM / CIMT:** listings may describe differently named colleges than the user's PDF (`directorlmitm@gmail.com`, `cimtlucknow@gmail.com`). Confirm which is current.
 - **SRIMT:** website and phone only, no email found.
 - **Placement emails:** only HBTU has a high-confidence dedicated address (`placement@hbtu.ac.in`). Most colleges publish none.
-- **Call sheet phones:** 142 of 150 missing. Try the CSJMU affiliation office or local directories. Do not trust aggregator numbers without a check.
-- **Name duplicates:** the same college can appear under slightly different names across sources (for example Amity, Axis, MPGI). Merge when cleaning.
-- **Brand name:** the website says "DeepSetu AI Technologies" and the user's PDF says "DeepSetu AI & Tech". Pick one before any send.
+- **Call sheet phones:** 126 of 147 missing. Try the CSJMU affiliation office or local directories. Do not trust aggregator numbers without a check.
+- **Unsearched colleges:** the larger PG colleges and the technical, management and some law colleges have been searched. Roughly 100 smaller degree, women's and education colleges have not.
 - **Domain mail setup:** confirm SPF, DKIM and DMARC for deepsetuai.in, and send 20 to 30 a day at first.
-- **Website checklist** (`d:\code\GITHUB\Skills\claude-toolkit\website-checklist.md`): not yet done: formal accessibility audit, a privacy page, and response headers (GitHub Pages cannot set HSTS or frame blocking).
+- **Website checklist** (`d:\code\GITHUB\Skills\claude-toolkit\website-checklist.md`): not yet done: a manual screen-reader and real-device accessibility check, and response headers (GitHub Pages cannot set HSTS or frame blocking).
 
 ## Decisions so far
+
+- Brand name for all outreach: **DeepSetu AI Technologies**. Sender name spelling confirmed: **Astha Shuka**.
+- No privacy page on the website (user decision).
+- Call-sheet notes are keyed by college name, so rebuilding the list does not move notes to another college.
 
 - Draft only, no sending. Reviewed by the user.
 - Chosen audience: Kanpur and Lucknow, all colleges, including personal-mail contacts from the user's own PDF, flagged as such.

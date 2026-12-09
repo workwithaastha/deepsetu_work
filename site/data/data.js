@@ -1,12 +1,12 @@
 window.DATA = {
  "meta": {
-  "contacts": 72,
-  "institutions": 40,
-  "personal": 18,
-  "calls": 150,
-  "callsWithPhone": 8,
+  "contacts": 82,
+  "institutions": 43,
+  "personal": 22,
+  "calls": 147,
+  "callsWithPhone": 21,
   "drafts": 30,
-  "noEmail": 5
+  "noEmail": 13
  },
  "contacts": [
   {
@@ -82,6 +82,18 @@ window.DATA = {
    "segment": "Technical"
   },
   {
+   "institution": "Armapur P.G. College",
+   "city": "Kanpur",
+   "email": "info@armaporepgcollege.org",
+   "role": "info",
+   "personal": false,
+   "confidence": "low",
+   "source": "third-party listing",
+   "sourceUrl": "https://www.university.youth4work.com/adpgc_armapore-degree-pg-college",
+   "note": "@ missing in source; website armaporepgcollege.org; landline 0512-2213267",
+   "segment": "General / arts-science-commerce"
+  },
+  {
    "institution": "Axis Colleges",
    "city": "Kanpur",
    "email": "aide@axiscolleges.in",
@@ -128,6 +140,18 @@ window.DATA = {
    "sourceUrl": "https://www.indiacustomercare.com/axis-colleges-education-contact-numbers",
    "note": "Already in master list; same group as Axis Colleges. Corporate office 7607888887",
    "segment": "Mixed / group"
+  },
+  {
+   "institution": "Brahmanand College",
+   "city": "Kanpur",
+   "email": "bndkanpur@gmail.com",
+   "role": "general (free-mail)",
+   "personal": true,
+   "confidence": "low",
+   "source": "third-party listing",
+   "sourceUrl": "https://www.university.youth4work.com/BNDC_B-N-D-College",
+   "note": "Website brahmanandcollege.org.in; landline 0512-2330413",
+   "segment": "General / arts-science-commerce"
   },
   {
    "institution": "CSA University of Agriculture & Technology",
@@ -214,6 +238,30 @@ window.DATA = {
    "segment": "General / arts-science-commerce"
   },
   {
+   "institution": "D.B.S. College",
+   "city": "Kanpur",
+   "email": "dbscollege_kanpur@rediffmail.com",
+   "role": "general (free-mail)",
+   "personal": true,
+   "confidence": "high",
+   "source": "official college website",
+   "sourceUrl": "https://www.dbskanpur.ac.in/?p=514",
+   "note": "Govind Nagar; landline 0512-2651730; website dbskanpur.ac.in",
+   "segment": "General / arts-science-commerce"
+  },
+  {
+   "institution": "D.G. College (Dayanand Girls P.G. College)",
+   "city": "Kanpur",
+   "email": "contact@dayanandgirlspgcollege.org",
+   "role": "info",
+   "personal": false,
+   "confidence": "medium",
+   "source": "third-party listing",
+   "sourceUrl": "https://www.collegesearch.in/colleges/dayanand-girls-post-graduate-college-kanpur",
+   "note": "Civil Lines; website dayanandgirlspgcollege.org",
+   "segment": "Women's / girls' college"
+  },
+  {
    "institution": "Dayanand Academy of Management Studies (DAMS)",
    "city": "Kanpur",
    "email": "dams@damsindia.org",
@@ -236,6 +284,18 @@ window.DATA = {
    "sourceUrl": "https://collegedekho.com/colleges/dr-virendra-swarup-institute-of-professional-studies",
    "note": "Website vsipskanpur.com; landline 0512-2611900; part of VSEF group",
    "segment": "Management"
+  },
+  {
+   "institution": "Guru Nanak Girls P.G. College",
+   "city": "Kanpur",
+   "email": "gurunanakgirlspgc@rediffmail.com",
+   "role": "general (free-mail)",
+   "personal": true,
+   "confidence": "low",
+   "source": "third-party listing",
+   "sourceUrl": "https://targetstudy.com/institute/28777/guru-nanak-girls-college/",
+   "note": "Sunder Nagar; landlines 0512-2216592 / 0512-2235495",
+   "segment": "Women's / girls' college"
   },
   {
    "institution": "Harcourt Butler Technical University (HBTU)",
@@ -432,18 +492,6 @@ window.DATA = {
   {
    "institution": "Naraina Group",
    "city": "Kanpur",
-   "email": "md@narainagroup.net",
-   "role": "managing_director",
-   "personal": false,
-   "confidence": "unverified",
-   "source": "DeepSetu directory PDF",
-   "sourceUrl": "",
-   "note": "From your directory PDF; not independently verified.",
-   "segment": "Mixed / group"
-  },
-  {
-   "institution": "Naraina Vidya Peeth Group of Institutions",
-   "city": "Kanpur",
    "email": "info@narainagroup.net",
    "role": "info",
    "personal": false,
@@ -451,6 +499,18 @@ window.DATA = {
    "source": "third-party listing",
    "sourceUrl": "https://www.campusoption.com/college/naraina-vidya-peeth-engineering-and-management-institute",
    "note": "md@narainagroup.net already in master. A placement-cell page on narainagroup.ac.in could not be opened",
+   "segment": "Mixed / group"
+  },
+  {
+   "institution": "Naraina Group",
+   "city": "Kanpur",
+   "email": "md@narainagroup.net",
+   "role": "managing_director",
+   "personal": false,
+   "confidence": "unverified",
+   "source": "DeepSetu directory PDF",
+   "sourceUrl": "",
+   "note": "From your directory PDF; not independently verified.",
    "segment": "Mixed / group"
   },
   {
@@ -476,6 +536,30 @@ window.DATA = {
    "sourceUrl": "",
    "note": "From your directory PDF; not independently verified.",
    "segment": "Industry institute"
+  },
+  {
+   "institution": "P.P.N. P.G. College",
+   "city": "Kanpur",
+   "email": "ppncollegekanpur@gmail.com",
+   "role": "general (free-mail)",
+   "personal": true,
+   "confidence": "high",
+   "source": "official admission notice",
+   "sourceUrl": "https://ppncollege.org/wp-content/uploads/2025/07/Admission_PG2_2025-26.pdf",
+   "note": "Landline 0512-2361924; website ppncollege.org",
+   "segment": "General / arts-science-commerce"
+  },
+  {
+   "institution": "P.P.N. P.G. College",
+   "city": "Kanpur",
+   "email": "principal@ppncollege.org",
+   "role": "principal",
+   "personal": false,
+   "confidence": "low",
+   "source": "third-party listing",
+   "sourceUrl": "https://getmyuni.com/college/pandit-prithi-nath-college-ppnc-kanpur",
+   "note": "Not confirmed on the college site",
+   "segment": "General / arts-science-commerce"
   },
   {
    "institution": "Pranveer Singh Institute of Technology (PSIT)",
@@ -526,6 +610,18 @@ window.DATA = {
    "segment": "Mixed / group"
   },
   {
+   "institution": "S.N. Sen B.V. P.G. College",
+   "city": "Kanpur",
+   "email": "office@snsenbvpgcollege.com",
+   "role": "office",
+   "personal": false,
+   "confidence": "low",
+   "source": "third-party listing",
+   "sourceUrl": "https://www.collegedekho.com/colleges/sn-sen-balika-vidyalaya-post-graduate-college",
+   "note": "Two different websites listed; landline 0512-2312262",
+   "segment": "Women's / girls' college"
+  },
+  {
    "institution": "Seth Sriniwas Agarwal Institute of Management (CSJMU list)",
    "city": "Kanpur",
    "email": "ssnams@gmail.com",
@@ -536,6 +632,30 @@ window.DATA = {
    "sourceUrl": "https://www.collegebatch.com/4099-seth-sriniwas-agarwal-institute-of-engineering-and-technology-contact-number-address-map-kanpur-fs05",
    "note": "Listed for the engineering college at Naramau; may not be the management institute. Landlines 0512-3271105/06",
    "segment": "Management"
+  },
+  {
+   "institution": "V.S.S.D. P.G. College",
+   "city": "Kanpur",
+   "email": "alumni@vssdcollege.ac.in",
+   "role": "alumni office",
+   "personal": false,
+   "confidence": "high",
+   "source": "official college document",
+   "sourceUrl": "https://vssdcollege.ac.in/wp-content/uploads/2026/07/Alumni-Details.pdf",
+   "note": "Alumni association address; not the principal's office",
+   "segment": "General / arts-science-commerce"
+  },
+  {
+   "institution": "V.S.S.D. P.G. College",
+   "city": "Kanpur",
+   "email": "info@vssdcollege.ac.in",
+   "role": "info",
+   "personal": false,
+   "confidence": "medium",
+   "source": "third-party listing",
+   "sourceUrl": "https://www.indiastudychannel.com/colleges/30673-vssd-college-kanpur",
+   "note": "Website vssdcollege.ac.in; landline 0512-2562613",
+   "segment": "General / arts-science-commerce"
   },
   {
    "institution": "VSEF institutions / group",
@@ -634,7 +754,7 @@ window.DATA = {
    "segment": "Management"
   },
   {
-   "institution": "Amity University",
+   "institution": "Amity University, Lucknow",
    "city": "Lucknow",
    "email": "admissionslko@amity.edu",
    "role": "admissions",
@@ -646,7 +766,7 @@ window.DATA = {
    "segment": "Mixed / group"
   },
   {
-   "institution": "Amity University",
+   "institution": "Amity University, Lucknow",
    "city": "Lucknow",
    "email": "placement@amity.edu",
    "role": "placement (central)",
@@ -694,7 +814,7 @@ window.DATA = {
    "segment": "Mixed / group"
   },
   {
-   "institution": "Babu Banarasi Das University (BBDU)",
+   "institution": "Babu Banarasi Das (BBD) group",
    "city": "Lucknow",
    "email": "info@bbdu.org",
    "role": "info",
@@ -718,7 +838,7 @@ window.DATA = {
    "segment": "Management"
   },
   {
-   "institution": "Central Institute of Management and Technology (CIMT)",
+   "institution": "CIMT Lucknow",
    "city": "Lucknow",
    "email": "info@centralinstitute.org",
    "role": "info",
@@ -754,7 +874,7 @@ window.DATA = {
    "segment": "Mixed / group"
   },
   {
-   "institution": "Goel Institute of Technology and Management (GITM)",
+   "institution": "Goel Institute / Goel Group",
    "city": "Lucknow",
    "email": "info@goel.edu.in",
    "role": "group info",
@@ -763,7 +883,7 @@ window.DATA = {
    "source": "third-party listing",
    "sourceUrl": "https://www.collegedekho.com/colleges/goel-group-of-colleges",
    "note": "Goel group address; goel.institute@gmail.com already in master. Placement page https://gitm.goel.edu.in/?p=6232",
-   "segment": "Management"
+   "segment": "Mixed / group"
   },
   {
    "institution": "Institute of Management Research and Technology (IMRT)",
@@ -876,14 +996,14 @@ window.DATA = {
  ],
  "noEmail": [
   {
-   "institution": "SR Institute of Management and Technology (SRIMT)",
+   "institution": "Shri Ram Institute of Management & Technology (SRIMT)",
    "city": "Lucknow",
    "note": "No verified email found; website srimt.in; call or use website form",
    "sourceUrl": "https://srimt.in/",
    "confidence": "low"
   },
   {
-   "institution": "KIPS (unconfirmed)",
+   "institution": "KIPS Institute (name to confirm)",
    "city": "Lucknow",
    "note": "Institution still unidentified; possibly Krishna Institute of Professional Studies. Need correct name",
    "sourceUrl": "https://targetstudy.com/institute/77720/krishna-institute-of-professional-studies/",
@@ -908,6 +1028,62 @@ window.DATA = {
    "city": "Kanpur",
    "note": "15/53 Civil Lines; landlines 0512-2332984 and 0512-2546600; email garbled in sources and three conflicting websites",
    "sourceUrl": "https://www.university.youth4work.com/dcl_dayanand-college-of-law",
+   "confidence": "none"
+  },
+  {
+   "institution": "D.A.V. College",
+   "city": "Kanpur",
+   "note": "No verified email; landline 0512-2306687; website davcollegekanpur.ac.in",
+   "sourceUrl": "https://davcollegekanpur.ac.in",
+   "confidence": "none"
+  },
+  {
+   "institution": "Juhari Devi Girls P.G. College",
+   "city": "Kanpur",
+   "note": "No email or phone found; website jdgpgcollegekanpur.org",
+   "sourceUrl": "https://www.careers360.com/colleges/juhari-devi-girls-pg-college-kanpur",
+   "confidence": "none"
+  },
+  {
+   "institution": "Halim Muslim P.G. College",
+   "city": "Kanpur",
+   "note": "No verified email; office landline 0512-2553270; website halimmuslimpgcollege.ac.in",
+   "sourceUrl": "https://www.halimmuslimpgcollege.ac.in/",
+   "confidence": "none"
+  },
+  {
+   "institution": "Harsahai P.G. College",
+   "city": "Kanpur",
+   "note": "No email; landline 0512-2542952 (unconfirmed)",
+   "sourceUrl": "https://s3.collegedunia.com/college/64944-har-sahai-pg-college-kanpur",
+   "confidence": "none"
+  },
+  {
+   "institution": "Mahila Mahavidyalaya P.G. College, Kidwai Nagar",
+   "city": "Kanpur",
+   "note": "No verified email; landline 0512-2420480; website mahilamahavidyalayapgcollege.org.in",
+   "sourceUrl": "https://mahilamahavidyalayapgcollege.org.in/",
+   "confidence": "none"
+  },
+  {
+   "institution": "Brahmavart P.G. College, Mandhana",
+   "city": "Kanpur",
+   "note": "No verified email; landline 0512-2780372; website bvpgc.co.in",
+   "sourceUrl": "http://www.bvpgc.co.in",
+   "confidence": "none"
+  },
+  {
+   "institution": "Pt. R.K. Shukla College of Law",
+   "city": "Kanpur",
+   "note": "No phone or email found; website prkslaw.org",
+   "sourceUrl": "http://www.prkslaw.org/",
+   "confidence": "none"
+  },
+  {
+   "institution": "Babu Sukhdev Prasad Verma Law College",
+   "city": "Kanpur",
+   "note": "No phone or email found; website bspvlc.org",
+   "sourceUrl": "https://www.targetadmission.com/colleges/27386-babu-sukhdev-prasad-verma-law-college-chakeri",
    "confidence": "none"
   }
  ],
@@ -1266,7 +1442,7 @@ window.DATA = {
  ],
  "calls": [
   {
-   "id": "c001",
+   "id": "c-dr-virendra-swaroop-insti-of-computer-studies-kanpur",
    "priority": 1,
    "college": "DR.VIRENDRA SWAROOP INSTI. OF COMPUTER STUDIES,KANPUR",
    "district": "Kanpur Nagar",
@@ -1277,7 +1453,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c002",
+   "id": "c-aastha-institute-of-professional-studies-kanpur",
    "priority": 2,
    "college": "AASTHA INSTITUTE OF PROFESSIONAL STUDIES,KANPUR",
    "district": "Kanpur Nagar",
@@ -1288,7 +1464,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c003",
+   "id": "c-allen-house-business-school-176-b-rooma-kanpur",
    "priority": 3,
    "college": "ALLEN HOUSE BUSINESS SCHOOL,176(B) ROOMA,KANPUR",
    "district": "Kanpur Nagar",
@@ -1299,18 +1475,18 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c004",
+   "id": "c-apollo-institute-of-professional-studies-vill-sundhela-block-sarsaul-kanpur-nagar",
    "priority": 4,
-   "college": "APOLLO INSTITUTE OF PROFESSIONAL STUDIES, VILL PROFESSIONAL STUDIES, VILL SUNDHELA, BLOCK- SARSAUL, DISST. KANPUR NAGAR",
+   "college": "APOLLO INSTITUTE OF PROFESSIONAL STUDIES, VILL SUNDHELA, BLOCK-SARSAUL, KANPUR NAGAR",
    "district": "Kanpur Nagar",
    "segment": "Management",
    "segmentKey": "mgmt",
-   "locality": "VILL PROFESSIONAL STUDIES, VILL SUNDHELA, BLOCK- SARSAUL, DISST. KANPUR NAGAR",
+   "locality": "VILL SUNDHELA, BLOCK-SARSAUL",
    "phone": "",
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c005",
+   "id": "c-dayanand-academy-of-management-studies-govind-nagar-kanpur",
    "priority": 5,
    "college": "DAYANAND ACADEMY OF MANAGEMENT STUDIES,GOVIND NAGAR, KANPUR",
    "district": "Kanpur Nagar",
@@ -1321,7 +1497,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c006",
+   "id": "c-dr-virendra-swarup-institute-of-prof-studies-kidwai-ngr-kanpur",
    "priority": 6,
    "college": "DR.VIRENDRA SWARUP INSTITUTE OF PROF. STUDIES,KIDWAI NGR., KANPUR",
    "district": "Kanpur Nagar",
@@ -1332,7 +1508,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c007",
+   "id": "c-ision-college-of-management-hathipur-maharajpur-kanpur",
    "priority": 7,
    "college": "ISION COLLEGE OF MANAGEMENT, HATHIPUR, MAHARAJPUR, KANPUR",
    "district": "Kanpur Nagar",
@@ -1343,7 +1519,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c008",
+   "id": "c-maharana-pratap-college-of-professional-studies-kanpur",
    "priority": 8,
    "college": "MAHARANA PRATAP COLLEGE OF PROFESSIONAL STUDIES,KANPUR",
    "district": "Kanpur Nagar",
@@ -1354,7 +1530,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c009",
+   "id": "c-pt-b-g-dixit-college-of-edu-professional-mang-kanpur",
    "priority": 9,
    "college": "PT. B.G.DIXIT COLLEGE OF EDU. PROFESSIONAL MANG.,KANPUR",
    "district": "Kanpur Nagar",
@@ -1365,7 +1541,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c010",
+   "id": "c-seth-sri-niwas-agarwal-institute-of-management-naramau-kanpur",
    "priority": 10,
    "college": "SETH SRI NIWAS AGARWAL INSTITUTE OF MANAGEMENT, NARAMAU, KANPUR",
    "district": "Kanpur Nagar",
@@ -1376,7 +1552,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c011",
+   "id": "c-yashraj-institute-of-prof-studies-kanpur",
    "priority": 11,
    "college": "YASHRAJ INSTITUTE OF PROF. STUDIES,KANPUR",
    "district": "Kanpur Nagar",
@@ -1387,7 +1563,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c012",
+   "id": "c-babu-sukhdev-prasad-verma-law-college-chakeri-kanpur",
    "priority": 12,
    "college": "BABU SUKHDEV PRASAD VERMA LAW COLLEGE,CHAKERI, KANPUR",
    "district": "Kanpur Nagar",
@@ -1398,7 +1574,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c013",
+   "id": "c-ch-ram-gopal-singh-vidhi-mahavidyalaya-kanpur",
    "priority": 13,
    "college": "CH. RAM GOPAL SINGH VIDHI MAHAVIDYALAYA, KANPUR",
    "district": "Kanpur Nagar",
@@ -1409,7 +1585,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c014",
+   "id": "c-dayanand-college-of-law-kanpur",
    "priority": 14,
    "college": "DAYANAND COLLEGE OF LAW, KANPUR",
    "district": "Kanpur Nagar",
@@ -1420,9 +1596,9 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c015",
+   "id": "c-dr-govind-prasad-rani-devi-patel-vidhi-mahavi-araul-kanpur",
    "priority": 15,
-   "college": "DR. GOVIND PRASAD RANI DEVI U PATEL VIDHI MAHAVI.,ARAUL, KANPUR",
+   "college": "DR. GOVIND PRASAD RANI DEVI PATEL VIDHI MAHAVI.,ARAUL, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Law",
    "segmentKey": "law",
@@ -1431,7 +1607,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c016",
+   "id": "c-gaya-prasad-vidhi-mahavidyalaya-dhukapur-shivr-ajpur-pura-kanpur",
    "priority": 16,
    "college": "GAYA PRASAD VIDHI MAHAVIDYALAYA,DHUKAPUR,SHIVR AJPUR,PURA,KANPUR",
    "district": "Kanpur Nagar",
@@ -1442,7 +1618,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c017",
+   "id": "c-jageshwar-prasad-mannulal-vidhi-mahavidyalaya-kanpur",
    "priority": 17,
    "college": "JAGESHWAR PRASAD MANNULAL VIDHI MAHAVIDYALAYA,KANPUR",
    "district": "Kanpur Nagar",
@@ -1453,18 +1629,18 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c018",
+   "id": "c-prachi-law-college-naubasta-kanpur",
    "priority": 18,
    "college": "PRACHI LAW COLLEGE, NAUBASTA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Law",
    "segmentKey": "law",
    "locality": "NAUBASTA",
-   "phone": "",
+   "phone": "+91-9621978353",
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c019",
+   "id": "c-pt-r-k-shukla-college-of-law-amiliha-chaubepur-kanpur",
    "priority": 19,
    "college": "PT. R.K. SHUKLA COLLEGE OF LAW AMILIHA, CHAUBEPUR, KANPUR",
    "district": "Kanpur Nagar",
@@ -1475,7 +1651,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c020",
+   "id": "c-s-j-law-college-ramaipur-kanpur",
    "priority": 20,
    "college": "S.J. LAW COLLEGE,RAMAIPUR, KANPUR",
    "district": "Kanpur Nagar",
@@ -1486,7 +1662,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c021",
+   "id": "c-shahid-bhagat-singh-law-college-bithoor-kanpur",
    "priority": 21,
    "college": "SHAHID BHAGAT SINGH LAW COLLEGE, BITHOOR, KANPUR",
    "district": "Kanpur Nagar",
@@ -1497,7 +1673,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c022",
+   "id": "c-shree-ram-law-college-nandna-ptarsa-ghatampur-kanpur",
    "priority": 22,
    "college": "SHREE RAM LAW COLLEGE,NANDNA, PTARSA, GHATAMPUR, KANPUR",
    "district": "Kanpur Nagar",
@@ -1508,7 +1684,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c023",
+   "id": "c-sri-p-c-dwivedi-vidhi-mahavidyalaya-devpalpur-cha-ubepur-kanpur",
    "priority": 23,
    "college": "SRI P.C. DWIVEDI VIDHI MAHAVIDYALAYA,DEVPALPUR,CHA UBEPUR,KANPUR",
    "district": "Kanpur Nagar",
@@ -1519,7 +1695,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c024",
+   "id": "c-advance-college-of-education-kanpur",
    "priority": 24,
    "college": "ADVANCE COLLEGE OF EDUCATION,KANPUR",
    "district": "Kanpur Nagar",
@@ -1530,7 +1706,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c025",
+   "id": "c-axis-institute-of-higher-education-hathipur-maharajpur-kanpur",
    "priority": 25,
    "college": "AXIS INSTITUTE OF HIGHER EDUCATION,HATHIPUR, MAHARAJPUR, KANPUR",
    "district": "Kanpur Nagar",
@@ -1541,7 +1717,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c026",
+   "id": "c-banshi-college-of-education-bithoor-road-kanpur",
    "priority": 26,
    "college": "BANSHI COLLEGE OF EDUCATION, BITHOOR ROAD,KANPUR",
    "district": "Kanpur Nagar",
@@ -1552,7 +1728,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c027",
+   "id": "c-bhagwanti-education-centre-d-c-mandhana-bithoor-road-kanpur",
    "priority": 27,
    "college": "BHAGWANTI EDUCATION CENTRE D/C,MANDHANA,BITHOOR ROAD,KANPUR",
    "district": "Kanpur Nagar",
@@ -1563,7 +1739,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c028",
+   "id": "c-college-of-education-and-technology-devpalpur-chaubepur-kanpur",
    "priority": 28,
    "college": "COLLEGE OF EDUCATION AND TECHNOLOGY, DEVPALPUR, CHAUBEPUR,KANPUR",
    "district": "Kanpur Nagar",
@@ -1574,7 +1750,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c029",
+   "id": "c-d-a-v-training-college-kanp-shivlok-mahila-mahavidyalaya-meharban-singh-ka-purwa-kanpur",
    "priority": 29,
    "college": "D.A.V. TRAINING COLLEGE, KANP SHIVLOK MAHILA MAHAVIDYALAYA,MEHARBAN SINGH KA PURWA,KANPUR",
    "district": "Kanpur Nagar",
@@ -1585,7 +1761,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c030",
+   "id": "c-education-kanpur",
    "priority": 30,
    "college": "EDUCATION,KANPUR",
    "district": "Kanpur Nagar",
@@ -1596,7 +1772,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c031",
+   "id": "c-girjesh-college-of-education-maitha-kanpur",
    "priority": 31,
    "college": "GIRJESH COLLEGE OF EDUCATION,MAITHA,KANPUR",
    "district": "Kanpur Nagar",
@@ -1607,7 +1783,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c032",
+   "id": "c-jai-shree-mahavidyalaya-saraswati-b-ed-mahavidyalaya-ruma-kanpur",
    "priority": 32,
    "college": "JAI SHREE MAHAVIDYALAYA SARASWATI B.Ed. MAHAVIDYALAYA, RUMA, KANPUR",
    "district": "Kanpur Nagar",
@@ -1618,7 +1794,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c033",
+   "id": "c-k-m-college-of-education-muiya-ghatampur-kanpur",
    "priority": 33,
    "college": "K.M. COLLEGE OF EDUCATION, MUIYA,GHATAMPUR, KANPUR",
    "district": "Kanpur Nagar",
@@ -1629,8 +1805,19 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c034",
+   "id": "c-lavkush-institute-for-higher-education-chaubepur-kanpur",
    "priority": 34,
+   "college": "LAVKUSH INSTITUTE FOR HIGHER EDUCATION, CHAUBEPUR, KANPUR",
+   "district": "Kanpur Nagar",
+   "segment": "Education / teacher training",
+   "segmentKey": "edu",
+   "locality": "CHAUBEPUR",
+   "phone": "",
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+  },
+  {
+   "id": "c-ma-shankar-katiyar-education-centre-kanpur",
+   "priority": 35,
    "college": "MA SHANKAR KATIYAR EDUCATION CENTRE,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -1640,18 +1827,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c035",
-   "priority": 35,
-   "college": "MAA BHAGWATI MAHAVIDYALAYA,CHHIBRAMAU,KAN ANUJ LAVKUSH INSTITUTE FOR HIGHER EDUCATION,CHAUWEPUR, KANPUR",
-   "district": "Kanpur Nagar",
-   "segment": "Education / teacher training",
-   "segmentKey": "edu",
-   "locality": "CHHIBRAMAU, KAN ANUJ LAVKUSH INSTITUTE FOR HIGHER EDUCATION, CHAUWEPUR",
-   "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c036",
+   "id": "c-maharana-pratap-college-for-teachers-training-kanpur",
    "priority": 36,
    "college": "MAHARANA PRATAP COLLEGE FOR TEACHERS TRAINING,KANPUR",
    "district": "Kanpur Nagar",
@@ -1662,7 +1838,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c037",
+   "id": "c-prof-h-n-mishra-college-of-education-kanpur",
    "priority": 37,
    "college": "PROF. H.N. MISHRA COLLEGE OF EDUCATION, KANPUR",
    "district": "Kanpur Nagar",
@@ -1673,7 +1849,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c038",
+   "id": "c-psit-college-of-higher-education-bhauti-kanpur",
    "priority": 38,
    "college": "PSIT COLLEGE OF HIGHER EDUCATION,BHAUTI,KANPUR",
    "district": "Kanpur Nagar",
@@ -1684,7 +1860,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c039",
+   "id": "c-s-j-education-centre-ramaipur-kanpur",
    "priority": 39,
    "college": "S.J. EDUCATION CENTRE,RAMAIPUR, KANPUR",
    "district": "Kanpur Nagar",
@@ -1695,7 +1871,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c040",
+   "id": "c-saraswati-b-ed-mahavidyalaya-ruma-kanpur",
    "priority": 40,
    "college": "SARASWATI B.Ed. MAHAVIDYALAYA, RUMA, KANPUR",
    "district": "Kanpur Nagar",
@@ -1706,7 +1882,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c041",
+   "id": "c-sardar-vallabh-bhai-patel-mahila-shikshan-sansthan-kanpur",
    "priority": 41,
    "college": "SARDAR VALLABH BHAI PATEL MAHILA SHIKSHAN SANSTHAN,KANPUR",
    "district": "Kanpur Nagar",
@@ -1717,7 +1893,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c042",
+   "id": "c-sri-c-b-singh-memorial-shikshan-sansthan-jhinjhak-kanpur-dehat",
    "priority": 42,
    "college": "SRI C.B.SINGH MEMORIAL SHIKSHAN SANSTHAN,JHINJHAK,KANPUR- DEHAT",
    "district": "Kanpur Dehat",
@@ -1728,7 +1904,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c043",
+   "id": "c-saaii-college-of-medical-sci-tech-chaubepur-kanpur",
    "priority": 43,
    "college": "SAAII COLLEGE OF MEDICAL SCI. TECH., CHAUBEPUR, KANPUR",
    "district": "Kanpur Nagar",
@@ -1739,7 +1915,7 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c044",
+   "id": "c-brahaspati-mahila-mahavidyalaya-kidwai-nagar-kanpur",
    "priority": 44,
    "college": "BRAHASPATI MAHILA MAHAVIDYALAYA, KIDWAI NAGAR, KANPUR",
    "district": "Kanpur Nagar",
@@ -1750,19 +1926,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c045",
+   "id": "c-gura-devi-narendra-dwivedi-mahila-mahavidhyalaya-kanpur",
    "priority": 45,
-   "college": "C.N.S.GIRLS DEGREE COLLEGE,GURSAHAIGANJ,KANNAU J D.G. COLLEGE, KANPUR",
-   "district": "Kanpur Nagar",
-   "segment": "Women's / girls' college",
-   "segmentKey": "women",
-   "locality": "GURSAHAIGANJ, KANNAU J D.G. COLLEGE",
-   "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c046",
-   "priority": 46,
    "college": "GURA DEVI NARENDRA DWIVEDI MAHILA MAHAVIDHYALAYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -1772,8 +1937,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c047",
-   "priority": 47,
+   "id": "c-guru-govind-singh-mahila-mahavidyalaya-govind-nagar-kanpur",
+   "priority": 46,
    "college": "GURU GOVIND SINGH MAHILA MAHAVIDYALAYA,GOVIND NAGAR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -1783,19 +1948,19 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c048",
-   "priority": 48,
+   "id": "c-guru-nanak-girls-degree-college-sunder-nagar-kanpur",
+   "priority": 47,
    "college": "GURU NANAK GIRLS DEGREE COLLEGE,SUNDER NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
    "segmentKey": "women",
    "locality": "SUNDER NAGAR",
-   "phone": "",
+   "phone": "0512-2216592 / 0512-2235495",
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c049",
-   "priority": 49,
+   "id": "c-juhari-devi-girls-degree-college-kanpur",
+   "priority": 48,
    "college": "JUHARI DEVI GIRLS DEGREE COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -1805,8 +1970,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c050",
-   "priority": 50,
+   "id": "c-k-k-girls-college-kidwai-nagar-kanpur",
+   "priority": 49,
    "college": "K.K. GIRLS COLLEGE, KIDWAI NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -1816,19 +1981,19 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c051",
-   "priority": 51,
-   "college": "K.R. LAXMI BALIKA MAHAVIDYALAYA, KAKARDAHI, U BAGHPUR, RAMABAI NAGAR U OCHHELAL SURYAPRASAD MAHILA MAHAVIDHYALAYA,KANPUR DEHAT",
+   "id": "c-k-r-laxmi-balika-mahavidyalaya-kakardahi-baghpur-kanpur-dehat",
+   "priority": 50,
+   "college": "K.R. LAXMI BALIKA MAHAVIDYALAYA, KAKARDAHI, BAGHPUR, KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "Women's / girls' college",
    "segmentKey": "women",
-   "locality": "KAKARDAHI, U BAGHPUR, RAMABAI NAGAR U OCHHELAL SURYAPRASAD MAHILA MAHAVIDHYALAYA",
+   "locality": "KAKARDAHI, BAGHPUR",
    "phone": "",
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c052",
-   "priority": 52,
+   "id": "c-khalsa-girls-degree-college-harjinder-nagar-kanpur",
+   "priority": 51,
    "college": "KHALSA GIRLS DEGREE COLLEGE,HARJINDER NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -1838,30 +2003,19 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c053",
-   "priority": 53,
-   "college": "MAA SHARDA MAHILA MAHAVIDYALAYA,KALUKHERA,UNN AO PREMWATI PRAKASH NARAYAN MAHAVIDYALAYA,KANPUR DEHAT",
-   "district": "Kanpur Dehat",
-   "segment": "Women's / girls' college",
-   "segmentKey": "women",
-   "locality": "KALUKHERA, UNN AO PREMWATI PRAKASH NARAYAN MAHAVIDYALAYA",
-   "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c054",
-   "priority": 54,
+   "id": "c-mahila-mahavidyalaya-kidwai-nagar-kanpur",
+   "priority": 52,
    "college": "MAHILA MAHAVIDYALAYA, KIDWAI NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
    "segmentKey": "women",
    "locality": "KIDWAI NAGAR",
-   "phone": "",
+   "phone": "0512-2420480",
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c055",
-   "priority": 55,
+   "id": "c-mohini-b-manwani-girls-d-c-avas-vikas-3-kanpur",
+   "priority": 53,
    "college": "MOHINI B. MANWANI GIRLS D/C,AVAS VIKAS-3,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -1871,8 +2025,19 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c056",
-   "priority": 56,
+   "id": "c-ochhelal-suryaprasad-mahila-mahavidhyalaya-kanpur-dehat",
+   "priority": 54,
+   "college": "OCHHELAL SURYAPRASAD MAHILA MAHAVIDHYALAYA, KANPUR DEHAT",
+   "district": "Kanpur Dehat",
+   "segment": "Women's / girls' college",
+   "segmentKey": "women",
+   "locality": "",
+   "phone": "",
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+  },
+  {
+   "id": "c-prakash-vidya-mandir-mahila-mahavidyalaya-dabauli-west-kanpur",
+   "priority": 55,
    "college": "PRAKASH VIDYA MANDIR MAHILA MAHAVIDYALAYA,DABAULI WEST,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -1882,8 +2047,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c057",
-   "priority": 57,
+   "id": "c-pt-ram-narayan-kanhaiya-lal-balika-d-c-nankari-kanpur",
+   "priority": 56,
    "college": "PT. RAM NARAYAN KANHAIYA LAL BALIKA D/C,NANKARI, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -1893,8 +2058,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c058",
-   "priority": 58,
+   "id": "c-ram-charan-ram-dulari-kanya-mahavidyalaya-kanpur",
+   "priority": 57,
    "college": "RAM CHARAN RAM DULARI KANYA MAHAVIDYALAYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -1904,8 +2069,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c059",
-   "priority": 59,
+   "id": "c-rama-devi-mahila-mahavidyala-jhijhak-kanpur-dehat",
+   "priority": 58,
    "college": "RAMA DEVI MAHILA MAHAVIDYALA JHIJHAK,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "Women's / girls' college",
@@ -1915,8 +2080,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c060",
-   "priority": 60,
+   "id": "c-saraswati-mahila-mahavidyalaya-vijay-nagar-kanpur",
+   "priority": 59,
    "college": "SARASWATI MAHILA MAHAVIDYALAYA, VIJAY NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -1926,8 +2091,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c061",
-   "priority": 61,
+   "id": "c-seth-gagan-das-smriti-samiti-girls-college-ratanpur-kanpur",
+   "priority": 60,
    "college": "SETH GAGAN DAS SMRITI SAMITI GIRLS COLLEGE,RATANPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -1937,8 +2102,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c062",
-   "priority": 62,
+   "id": "c-sri-mannu-lal-kanya-mahavidyalaya-hanspur-billhaur-kanpur",
+   "priority": 61,
    "college": "SRI MANNU LAL KANYA MAHAVIDYALAYA, HANSPUR,BILLHAUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -1948,19 +2113,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c063",
-   "priority": 63,
-   "college": "SW. BABU SINGH BALIKA MAHAVIDYALAYA,CHHIBRAMAU,KAN NAUJ AZAD MAHAVIDYALAYA,BARI,BHITARGAO N,KANPUR NAGAR",
-   "district": "Kanpur Nagar",
-   "segment": "Women's / girls' college",
-   "segmentKey": "women",
-   "locality": "CHHIBRAMAU, KAN NAUJ AZAD MAHAVIDYALAYA, BARI, BHITARGAO N",
-   "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c064",
-   "priority": 64,
+   "id": "c-sw-badan-singh-kushwaha-kanya-mahavidyalaya-ghatampur-kanpur",
+   "priority": 62,
    "college": "SW. BADAN SINGH KUSHWAHA KANYA MAHAVIDYALAYA, GHATAMPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -1970,8 +2124,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c065",
-   "priority": 65,
+   "id": "c-sw-k-d-s-s-mahila-sikshan-sansthan-lohari-kanpur-dehat",
+   "priority": 63,
    "college": "SW. K.D.S.S. MAHILA SIKSHAN SANSTHAN LOHARI,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "Women's / girls' college",
@@ -1981,8 +2135,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c066",
-   "priority": 66,
+   "id": "c-a-n-d-n-n-m-mahavidyalaya-a-n-d-n-n-m-mahavidyalaya-kanpur",
+   "priority": 64,
    "college": "A.N.D.N.N.M. MAHAVIDYALAYA, A.N.D.N.N.M. MAHAVIDYALAYA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -1992,8 +2146,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c067",
-   "priority": 67,
+   "id": "c-abhinav-seva-sansthan-mahavidyalaya-rajeevpuram-kanpur",
+   "priority": 65,
    "college": "ABHINAV SEVA SANSTHAN MAHAVIDYALAYA, RAJEEVPURAM,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2003,19 +2157,30 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c068",
-   "priority": 68,
+   "id": "c-armapur-p-g-college-armapur-kanpur",
+   "priority": 66,
    "college": "ARMAPUR P.G. COLLEGE, ARMAPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
    "segmentKey": "general",
    "locality": "ARMAPUR",
+   "phone": "0512-2213267",
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+  },
+  {
+   "id": "c-azad-mahavidyalaya-bari-bhitargaon-kanpur-nagar",
+   "priority": 67,
+   "college": "AZAD MAHAVIDYALAYA, BARI, BHITARGAON, KANPUR NAGAR",
+   "district": "Kanpur Nagar",
+   "segment": "General / arts-science-commerce",
+   "segmentKey": "general",
+   "locality": "BARI, BHITARGAON",
    "phone": "",
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c069",
-   "priority": 69,
+   "id": "c-baba-baijnath-degree-college-patara-kanpur",
+   "priority": 68,
    "college": "BABA BAIJNATH DEGREE COLLEGE, PATARA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2025,41 +2190,30 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c070",
-   "priority": 70,
+   "id": "c-brahmanand-p-g-college-kanpur",
+   "priority": 69,
    "college": "BRAHMANAND P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
    "segmentKey": "general",
    "locality": "",
-   "phone": "",
+   "phone": "0512-2330413",
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c071",
-   "priority": 71,
+   "id": "c-brahmavart-p-g-college-mandhana-kanpur",
+   "priority": 70,
    "college": "BRAHMAVART P.G. COLLEGE, MANDHANA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
    "segmentKey": "general",
    "locality": "MANDHANA",
-   "phone": "",
+   "phone": "0512-2780372",
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c072",
-   "priority": 72,
-   "college": "BRAHMAVART P.G. COLLEGE, U MANDHANA, KANPUR",
-   "district": "Kanpur Nagar",
-   "segment": "General / arts-science-commerce",
-   "segmentKey": "general",
-   "locality": "U MANDHANA",
-   "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c073",
-   "priority": 73,
+   "id": "c-cap-sukhwasi-singh-smarak-janta-mahavidyalaya-kanpur",
+   "priority": 71,
    "college": "CAP.SUKHWASI SINGH SMARAK JANTA MAHAVIDYALAYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2069,8 +2223,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c074",
-   "priority": 74,
+   "id": "c-chandra-prabha-sharma-mahavidhyalaya-kanpur-dehat",
+   "priority": 72,
    "college": "CHANDRA PRABHA SHARMA MAHAVIDHYALAYA,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -2080,8 +2234,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c075",
-   "priority": 75,
+   "id": "c-chandra-sekhar-azad-degree-college-jamu-kanpur",
+   "priority": 73,
    "college": "CHANDRA SEKHAR AZAD DEGREE COLLEGE, JAMU, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2091,8 +2245,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c076",
-   "priority": 76,
+   "id": "c-chitra-degree-college-naubasta-kanpur",
+   "priority": 74,
    "college": "CHITRA DEGREE COLLEGE, NAUBASTA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2102,8 +2256,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c077",
-   "priority": 77,
+   "id": "c-christ-church-p-g-college-kanpur",
+   "priority": 75,
    "college": "CHRIST CHURCH P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2113,8 +2267,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c078",
-   "priority": 78,
+   "id": "c-city-model-college-bhailamau-kalpi-road-kanpur",
+   "priority": 76,
    "college": "CITY MODEL COLLEGE, BHAILAMAU, KALPI ROAD, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2124,8 +2278,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c079",
-   "priority": 79,
+   "id": "c-college-swaroop-nagar-kanpur",
+   "priority": 77,
    "college": "COLLEGE, SWAROOP NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2135,41 +2289,30 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c080",
-   "priority": 80,
+   "id": "c-d-a-v-college-civil-lines-kanpur",
+   "priority": 78,
    "college": "D.A.V. COLLEGE,CIVIL LINES, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
    "segmentKey": "general",
    "locality": "CIVIL LINES",
-   "phone": "",
+   "phone": "0512-2306687",
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c081",
-   "priority": 81,
-   "college": "D.A.V. COLLEGE,CIVIL LINES, V KANPUR",
-   "district": "Kanpur Nagar",
-   "segment": "General / arts-science-commerce",
-   "segmentKey": "general",
-   "locality": "CIVIL LINES, V KANPUR",
-   "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c082",
-   "priority": 82,
+   "id": "c-d-b-s-college-govind-nagar-kanpur",
+   "priority": 79,
    "college": "D.B.S. COLLEGE,GOVIND NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
    "segmentKey": "general",
    "locality": "GOVIND NAGAR",
-   "phone": "",
+   "phone": "0512-2651730",
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c083",
-   "priority": 83,
+   "id": "c-d-g-college-kanpur",
+   "priority": 80,
    "college": "D.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2179,8 +2322,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c084",
-   "priority": 84,
+   "id": "c-d-w-t-college-kanpur",
+   "priority": 81,
    "college": "D.W.T. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2190,8 +2333,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c085",
-   "priority": 85,
+   "id": "c-dayanand-danku-paraga-gyan-udai-maha-murlipur-kanpur",
+   "priority": 82,
    "college": "DAYANAND DANKU PARAGA GYAN UDAI MAHA.,MURLIPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2201,8 +2344,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c086",
-   "priority": 86,
+   "id": "c-dayanand-deenanath-mahavidyalaya-ramaipur-kanpur",
+   "priority": 83,
    "college": "DAYANAND DEENANATH MAHAVIDYALAYA, RAMAIPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2212,8 +2355,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c087",
-   "priority": 87,
+   "id": "c-dr-govind-prasad-rani-devi-patel-mahavidyalaya-araul-kanpur",
+   "priority": 84,
    "college": "DR. GOVIND PRASAD RANI DEVI PATEL MAHAVIDYALAYA, ARAUL, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2223,8 +2366,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c088",
-   "priority": 88,
+   "id": "c-dr-harivansh-rai-bachchan-mahavidyalaya-kanpur-dehat",
+   "priority": 85,
    "college": "DR. HARIVANSH RAI BACHCHAN MAHAVIDYALAYA,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -2234,8 +2377,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c089",
-   "priority": 89,
+   "id": "c-dr-ram-manohar-lohia-mahavidyalaya-kalyanpur-kanpur",
+   "priority": 86,
    "college": "DR. RAM MANOHAR LOHIA MAHAVIDYALAYA, KALYANPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2245,19 +2388,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c090",
-   "priority": 90,
-   "college": "DR. RAM MANOHAR LOHIA U MAHAVIDYALAYA, KALYANPUR, KANPUR",
-   "district": "Kanpur Nagar",
-   "segment": "General / arts-science-commerce",
-   "segmentKey": "general",
-   "locality": "KALYANPUR",
-   "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c091",
-   "priority": 91,
+   "id": "c-dr-ram-prakash-smarak-mahavidyalaya-paras-kanpur",
+   "priority": 87,
    "college": "DR. RAM PRAKASH SMARAK MAHAVIDYALAYA,PARAS, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2267,8 +2399,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c092",
-   "priority": 92,
+   "id": "c-dr-vishambhar-singh-pratap-singh-mahavidyalaya-tatiaganj-kanpur",
+   "priority": 88,
    "college": "DR.VISHAMBHAR SINGH PRATAP SINGH MAHAVIDYALAYA, TATIAGANJ, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2278,8 +2410,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c093",
-   "priority": 93,
+   "id": "c-g-s-v-degree-college-semarjhal-narwal-kanpur",
+   "priority": 89,
    "college": "G.S.V. DEGREE COLLEGE, SEMARJHAL, NARWAL, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2289,8 +2421,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c094",
-   "priority": 94,
+   "id": "c-gautam-buddh-mahavidyalaya-sidharth-nagar-kanpur",
+   "priority": 90,
    "college": "GAUTAM BUDDH MAHAVIDYALAYA,SIDHARTH NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2300,30 +2432,30 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c095",
-   "priority": 95,
+   "id": "c-halim-muslim-p-g-college-kanpur",
+   "priority": 91,
    "college": "HALIM MUSLIM P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
    "segmentKey": "general",
    "locality": "",
-   "phone": "",
+   "phone": "0512-2553270",
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c096",
-   "priority": 96,
+   "id": "c-harsahai-p-g-mahavidyalaya-p-road-kanpur",
+   "priority": 92,
    "college": "HARSAHAI P.G. MAHAVIDYALAYA, P. ROAD,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
    "segmentKey": "general",
    "locality": "P. ROAD",
-   "phone": "",
+   "phone": "0512-2542952",
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c097",
-   "priority": 97,
+   "id": "c-jagran-college-of-arts-science-and-commerce-juhi-kanpur",
+   "priority": 93,
    "college": "JAGRAN COLLEGE OF ARTS, SCIENCE AND COMMERCE, JUHI, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2333,8 +2465,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c098",
-   "priority": 98,
+   "id": "c-jai-shree-balaji-mahavidhyalaya-jaitapur-kanpur-dehat",
+   "priority": 94,
    "college": "JAI SHREE BALAJI MAHAVIDHYALAYA, JAITAPUR, KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -2344,8 +2476,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c099",
-   "priority": 99,
+   "id": "c-janta-shiksha-sansthan-mahavidyalaya-ghatampur-kanpur",
+   "priority": 95,
    "college": "JANTA SHIKSHA SANSTHAN MAHAVIDYALAYA, GHATAMPUR ,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2355,8 +2487,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c100",
-   "priority": 100,
+   "id": "c-jhaulal-gajodhar-prasad-mahavidyalaya-rasulabad-kanpur-dehat",
+   "priority": 96,
    "college": "JHAULAL GAJODHAR PRASAD MAHAVIDYALAYA, RASULABAD, KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -2366,8 +2498,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c101",
-   "priority": 101,
+   "id": "c-jwala-devi-vidyamandir-p-g-college-kanpur",
+   "priority": 97,
    "college": "JWALA DEVI VIDYAMANDIR P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2377,8 +2509,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c102",
-   "priority": 102,
+   "id": "c-k-l-s-college-raniya-kanpur",
+   "priority": 98,
    "college": "K.L.S. COLLEGE,RANIYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2388,8 +2520,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c103",
-   "priority": 103,
+   "id": "c-kamlesh-kumari-laxmi-kant-mahavidyalaya-kathara-kanpur",
+   "priority": 99,
    "college": "KAMLESH KUMARI LAXMI KANT MAHAVIDYALAYA,KATHARA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2399,8 +2531,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c104",
-   "priority": 104,
+   "id": "c-kanchan-singh-mahavidyalaya-banipara-maharaj-kanpur",
+   "priority": 100,
    "college": "KANCHAN SINGH MAHAVIDYALAYA, BANIPARA MAHARAJ, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2410,8 +2542,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c105",
-   "priority": 105,
+   "id": "c-kanpur-institute-of-higher",
+   "priority": 101,
    "college": "KANPUR INSTITUTE OF HIGHER",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2421,8 +2553,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c106",
-   "priority": 106,
+   "id": "c-kanpur-vidya-mandir-p-g",
+   "priority": 102,
    "college": "KANPUR VIDYA MANDIR P.G.",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2432,8 +2564,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c107",
-   "priority": 107,
+   "id": "c-lallu-singh-mahavidyalaya-imlipur-kanpur",
+   "priority": 103,
    "college": "LALLU SINGH MAHAVIDYALAYA,IMLIPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2443,8 +2575,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c108",
-   "priority": 108,
+   "id": "c-maa-gayatri-mahavidyalaya-khadesar-dham-kanpur",
+   "priority": 104,
    "college": "MAA GAYATRI MAHAVIDYALAYA, KHADESAR DHAM, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2454,8 +2586,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c109",
-   "priority": 109,
+   "id": "c-maa-sheetala-devi-t-n-mahavidyalaya-araul-kanpur",
+   "priority": 105,
    "college": "MAA SHEETALA DEVI T. N. MAHAVIDYALAYA,ARAUL,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2465,8 +2597,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c110",
-   "priority": 110,
+   "id": "c-manohar-lal-mahavidyalaya-jajmau-kanpur",
+   "priority": 106,
    "college": "MANOHAR LAL MAHAVIDYALAYA,JAJMAU,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2476,8 +2608,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c111",
-   "priority": 111,
+   "id": "c-mata-vidyawati-ram-avtar-mahavidyalaya-kanpur",
+   "priority": 107,
    "college": "MATA VIDYAWATI RAM AVTAR MAHAVIDYALAYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2487,8 +2619,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c112",
-   "priority": 112,
+   "id": "c-mulayam-singh-mahavidyalaya-sakarapur-yashoda-nagar-kanpur",
+   "priority": 108,
    "college": "MULAYAM SINGH MAHAVIDYALAYA, SAKARAPUR,YASHODA NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2498,8 +2630,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c113",
-   "priority": 113,
+   "id": "c-naziri-mahavidhyalaya-kanpur",
+   "priority": 109,
    "college": "NAZIRI MAHAVIDHYALAYA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2509,8 +2641,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c114",
-   "priority": 114,
+   "id": "c-oxford-model-institute-of-advance-studies-shyam-nagar-kanpur",
+   "priority": 110,
    "college": "OXFORD MODEL INSTITUTE OF ADVANCE STUDIES,SHYAM NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2520,19 +2652,19 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c115",
-   "priority": 115,
+   "id": "c-p-p-n-p-g-college-kanpur",
+   "priority": 111,
    "college": "P.P.N. P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
    "segmentKey": "general",
    "locality": "",
-   "phone": "",
+   "phone": "0512-2361924",
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c116",
-   "priority": 116,
+   "id": "c-p-r-d-mahavidyalaya-jahangirabad-kanpur",
+   "priority": 112,
    "college": "P.R.D. MAHAVIDYALAYA,JAHANGIRABAD, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2542,8 +2674,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c117",
-   "priority": 117,
+   "id": "c-patel-degree-college-aliyapur-sajeti-kanpur-nagar",
+   "priority": 113,
    "college": "PATEL DEGREE COLLEGE, ALIYAPUR, SAJETI, KANPUR NAGAR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2553,8 +2685,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c118",
-   "priority": 118,
+   "id": "c-prachi-mahavidyalaya-naubasta-kanpur",
+   "priority": 114,
    "college": "PRACHI MAHAVIDYALAYA, NAUBASTA. KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2564,8 +2696,19 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c119",
-   "priority": 119,
+   "id": "c-premwati-prakash-narayan-mahavidyalaya-kanpur-dehat",
+   "priority": 115,
+   "college": "PREMWATI PRAKASH NARAYAN MAHAVIDYALAYA, KANPUR DEHAT",
+   "district": "Kanpur Dehat",
+   "segment": "General / arts-science-commerce",
+   "segmentKey": "general",
+   "locality": "",
+   "phone": "",
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+  },
+  {
+   "id": "c-pt-r-k-shukla-degree-college-kanpur",
+   "priority": 116,
    "college": "PT. R. K. SHUKLA DEGREE COLLEGE,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2575,8 +2718,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c120",
-   "priority": 120,
+   "id": "c-pt-sahadev-prasad-trivedi-mahavidyalaya-ramaipur-kanpur",
+   "priority": 117,
    "college": "PT. SAHADEV PRASAD TRIVEDI MAHAVIDYALAYA,RAMAIPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2586,8 +2729,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c121",
-   "priority": 121,
+   "id": "c-purushottam-sriram-degree-college-nandana-ghatampur-kanpur",
+   "priority": 118,
    "college": "PURUSHOTTAM SRIRAM DEGREE COLLEGE, NANDANA, GHATAMPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2597,8 +2740,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c122",
-   "priority": 122,
+   "id": "c-pyare-lal-mahavidyalaya-araul-kanpur",
+   "priority": 119,
    "college": "PYARE LAL MAHAVIDYALAYA,ARAUL,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2608,8 +2751,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c123",
-   "priority": 123,
+   "id": "c-r-g-mahavidyalaya-baghpur-kanpur-dehat",
+   "priority": 120,
    "college": "R.G. MAHAVIDYALAYA,BAGHPUR KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -2619,8 +2762,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c124",
-   "priority": 124,
+   "id": "c-ram-sahay-rajkeeya-mahavidyalaya-bairi-shivrajpur-kanpur",
+   "priority": 121,
    "college": "RAM SAHAY RAJKEEYA MAHAVIDYALAYA BAIRI SHIVRAJPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2630,8 +2773,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c125",
-   "priority": 125,
+   "id": "c-ramlal-hardevi-smriti-mahavidyalaya-patara-kanpur",
+   "priority": 122,
    "college": "RAMLAL HARDEVI SMRITI MAHAVIDYALAYA,PATARA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2641,8 +2784,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c126",
-   "priority": 126,
+   "id": "c-roop-rani-sukhnandan-singh-mahavidyalaya-naubasta-kanpur",
+   "priority": 123,
    "college": "ROOP RANI SUKHNANDAN SINGH MAHAVIDYALAYA, NAUBASTA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2652,8 +2795,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c127",
-   "priority": 127,
+   "id": "c-s-j-mahavidyalaya-ramaipur-kanpur",
+   "priority": 124,
    "college": "S.J. MAHAVIDYALAYA, RAMAIPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2663,19 +2806,19 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c128",
-   "priority": 128,
+   "id": "c-s-n-sen-b-v-p-g-college-kanpur",
+   "priority": 125,
    "college": "S.N. SEN B.V.P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
    "segmentKey": "general",
    "locality": "",
-   "phone": "",
+   "phone": "0512-2312262",
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c129",
-   "priority": 129,
+   "id": "c-sant-viragi-baba-mahavidyalaya-srinagar-ghata-mpur-kanpur",
+   "priority": 126,
    "college": "SANT VIRAGI BABA MAHAVIDYALAYA,SRINAGAR,GHATA MPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2685,8 +2828,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c130",
-   "priority": 130,
+   "id": "c-shahid-bhagat-singh-mahavidyalaya-bithoor-kanpur",
+   "priority": 127,
    "college": "SHAHID BHAGAT SINGH MAHAVIDYALAYA, BITHOOR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2696,8 +2839,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c131",
-   "priority": 131,
+   "id": "c-shankaranand-mahavidyalaya-fufuwar-sarsaul-kanpur",
+   "priority": 128,
    "college": "SHANKARANAND MAHAVIDYALAYA, FUFUWAR, SARSAUL, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2707,8 +2850,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c132",
-   "priority": 132,
+   "id": "c-shivlok-sadhanakaksh-d-college-meharban-singh-ka-purwa-kanpur",
+   "priority": 129,
    "college": "SHIVLOK SADHANAKAKSH D.COLLEGE, MEHARBAN SINGH KA PURWA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2718,8 +2861,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c133",
-   "priority": 133,
+   "id": "c-shri-jagwant-singh-bhadouria-degree-college-amour-kanpur",
+   "priority": 130,
    "college": "SHRI JAGWANT SINGH BHADOURIA DEGREE COLLEGE, AMOUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2729,8 +2872,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c134",
-   "priority": 134,
+   "id": "c-shri-radhey-krishna-m-d-mahavidyalaya-tiwaripur-sars-aul-kanpur",
+   "priority": 131,
    "college": "SHRI RADHEY KRISHNA M.D. MAHAVIDYALAYA,TIWARIPUR,SARS AUL,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2740,8 +2883,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c135",
-   "priority": 135,
+   "id": "c-shyamji-ramji-degree-college-gauri-bhagwantpur-kanpur",
+   "priority": 132,
    "college": "SHYAMJI RAMJI DEGREE COLLEGE,GAURI BHAGWANTPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2751,8 +2894,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c136",
-   "priority": 136,
+   "id": "c-smt-kripa-shukla-puttilal-mahavidyalaya-tisti-kanpur",
+   "priority": 133,
    "college": "SMT. KRIPA SHUKLA PUTTILAL MAHAVIDYALAYA,TISTI, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2762,8 +2905,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c137",
-   "priority": 137,
+   "id": "c-sonamati-mahavidyalaya-nanamau-marg-billhaur-kanpur-nagar",
+   "priority": 134,
    "college": "SONAMATI MAHAVIDYALAYA,NANAMAU MARG,BILLHAUR,KANPUR NAGAR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2773,8 +2916,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c138",
-   "priority": 138,
+   "id": "c-sri-baba-ananadeswar-mahavidhyalaya-kanpur-dehat",
+   "priority": 135,
    "college": "SRI BABA ANANADESWAR MAHAVIDHYALAYA,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -2784,8 +2927,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c139",
-   "priority": 139,
+   "id": "c-sri-deen-dayal-kushwaha-mahavidyalaya-sambhalpur-kanpur",
+   "priority": 136,
    "college": "SRI DEEN DAYAL KUSHWAHA MAHAVIDYALAYA, SAMBHALPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2795,8 +2938,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c140",
-   "priority": 140,
+   "id": "c-sri-krishna-shikha-sansthan-ghatampur-kanpur",
+   "priority": 137,
    "college": "SRI KRISHNA SHIKHA SANSTHAN,GHATAMPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2806,8 +2949,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c141",
-   "priority": 141,
+   "id": "c-sri-narain-singh-mahavidyalaya-bhitargaon-ghatampur-kanpur",
+   "priority": 138,
    "college": "SRI NARAIN SINGH MAHAVIDYALAYA, BHITARGAON, GHATAMPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2817,8 +2960,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c142",
-   "priority": 142,
+   "id": "c-sri-omar-vaish-vidyapith-l-p-d-mahavidyalaya-kanpur",
+   "priority": 139,
    "college": "SRI OMAR VAISH VIDYAPITH L.P.D MAHAVIDYALAYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2828,8 +2971,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c143",
-   "priority": 143,
+   "id": "c-sri-p-l-yadav-mahavidyalaya-sunversa-kanpur-dehat",
+   "priority": 140,
    "college": "SRI P.L. YADAV MAHAVIDYALAYA,SUNVERSA, KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -2839,8 +2982,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c144",
-   "priority": 144,
+   "id": "c-sri-shakti-degree-college-shakhahari-ghatampur-kanpur",
+   "priority": 141,
    "college": "SRI SHAKTI DEGREE COLLEGE,SHAKHAHARI, GHATAMPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2850,8 +2993,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c145",
-   "priority": 145,
+   "id": "c-sri-thakur-ji-maharaj-mahavidyalaya-bilhaur-kanpur",
+   "priority": 142,
    "college": "SRI THAKUR JI MAHARAJ MAHAVIDYALAYA, BILHAUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2861,8 +3004,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c146",
-   "priority": 146,
+   "id": "c-subhash-degree-college-1420-y-block-kidwai-nagar-kanpur",
+   "priority": 143,
    "college": "SUBHASH DEGREE COLLEGE,1420- Y BLOCK,KIDWAI NAGAR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2872,8 +3015,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c147",
-   "priority": 147,
+   "id": "c-suryapal-singh-anusuiya-mahavidyalaya-kanpur-dehat",
+   "priority": 144,
    "college": "SURYAPAL SINGH ANUSUIYA MAHAVIDYALAYA,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -2883,8 +3026,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c148",
-   "priority": 148,
+   "id": "c-sw-badan-singh-kushwaha-m-v-makrandpur-kanpur",
+   "priority": 145,
    "college": "SW. BADAN SINGH KUSHWAHA M/V, MAKRANDPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2894,8 +3037,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c149",
-   "priority": 149,
+   "id": "c-sw-narendra-singh-mahavidyalaya-gajner-kanpur",
+   "priority": 146,
    "college": "SW. NARENDRA SINGH MAHAVIDYALAYA,GAJNER, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -2905,14 +3048,14 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c150",
-   "priority": 150,
+   "id": "c-v-s-s-d-p-g-college-kanpur",
+   "priority": 147,
    "college": "V.S.S.D. P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
    "segmentKey": "general",
    "locality": "",
-   "phone": "",
+   "phone": "0512-2562613",
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   }
  ],

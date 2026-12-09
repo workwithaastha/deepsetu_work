@@ -144,6 +144,19 @@ PHONES = {
     "SETH SRI NIWAS AGARWAL": "0512-3271105 / 0512-3271106",
     "PSIT COLLEGE OF HIGHER": "0512-2230044 / 0512-2696248",
     "DAYANAND ACADEMY OF MANAGEMENT": "0512-2650021 / 0512-2652323",
+    "D.A.V. COLLEGE,CIVIL": "0512-2306687",
+    "V.S.S.D.": "0512-2562613",
+    "P.P.N.": "0512-2361924",
+    "D.B.S. COLLEGE": "0512-2651730",
+    "ARMAPUR P.G": "0512-2213267",
+    "S.N. SEN": "0512-2312262",
+    "BRAHMANAND": "0512-2330413",
+    "HARSAHAI": "0512-2542952",
+    "^MAHILA MAHAVIDYALAYA, KIDWAI": "0512-2420480",
+    "GURU NANAK GIRLS": "0512-2216592 / 0512-2235495",
+    "BRAHMAVART": "0512-2780372",
+    "HALIM MUSLIM": "0512-2553270",
+    "PRACHI LAW": "+91-9621978353",
 }
 
 CALL_OPEN = {
@@ -169,7 +182,7 @@ def locality(raw):
 def phone_for(raw):
     u = raw.upper()
     for k, v in PHONES.items():
-        if k in u:
+        if (u.startswith(k[1:]) if k.startswith("^") else k in u):
             return v
     return ""
 
