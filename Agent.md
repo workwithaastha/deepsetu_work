@@ -40,8 +40,11 @@ Last updated: 2026-12-10.
 | `placement_contacts.csv` | no | Placement and other contacts found by web search, with source URL and confidence |
 | `kanpur_csjmu_names.csv` | no | 147 Kanpur colleges from the CSJMU affiliated list (Apr 2024), names only |
 | `call_sheet.csv` | no | The 147 colleges with segment, locality, phone, and blank call-note columns |
-| `DeepSetu_Outreach_Analysis.pdf` | no | Analyst report. Its profiles, drafts and call sheet cover Kanpur and Lucknow; the contacts table covers all cities |
-| `DeepSetu_College_Email_Directory.pdf` | yes (original) | Source directory from the user |
+| `pdf/DeepSetu_Outreach_Analysis.pdf` | no | Analyst report. Its profiles, drafts and call sheet cover Kanpur and Lucknow; the contacts table covers all cities |
+| `pdf/DeepSetu_College_Email_Directory.pdf` | yes (original) | Source directory from the user |
+| `tools/build_kanpur_pdf.py` | yes | Kanpur team pack to `pdf/DeepSetu_Kanpur_Colleges.pdf` and an `.xlsx` in the root. Needs Microsoft Edge |
+| `kanpur_phones.csv` | no | Office numbers researched for Kanpur colleges that had none, with a trust label; used only by the team pack |
+| `pdf/` | no | All local PDFs, including brochures. Website copies stay in `site/downloads/` |
 
 ## Rebuild
 

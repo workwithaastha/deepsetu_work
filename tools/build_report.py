@@ -1,10 +1,11 @@
 """Build the DeepSetu outreach analyst PDF.
 
 Usage: uv run --with reportlab python tools/build_report.py
-Reads outreach_master.csv and kanpur_csjmu_names.csv, writes DeepSetu_Outreach_Analysis.pdf.
+Reads outreach_master.csv and kanpur_csjmu_names.csv, writes pdf/DeepSetu_Outreach_Analysis.pdf.
 Nothing is sent to anyone.
 """
 import csv
+import os
 import re
 from collections import Counter, OrderedDict
 from xml.sax.saxutils import escape
@@ -418,7 +419,8 @@ def main():
         c.drawString(15 * mm, 8 * mm, "DeepSetu AI Technologies | College outreach analysis | Internal, not sent")
         c.drawRightString(195 * mm, 8 * mm, f"Page {d.page}"); c.restoreState()
 
-    SimpleDocTemplate("DeepSetu_Outreach_Analysis.pdf", pagesize=A4, leftMargin=15 * mm, rightMargin=15 * mm,
+    os.makedirs("pdf", exist_ok=True)
+    SimpleDocTemplate("pdf/DeepSetu_Outreach_Analysis.pdf", pagesize=A4, leftMargin=15 * mm, rightMargin=15 * mm,
                       topMargin=15 * mm, bottomMargin=16 * mm, title="DeepSetu College Outreach Analysis",
                       author="DeepSetu AI Technologies").build(story, onFirstPage=footer, onLaterPages=footer)
     print("ok", n_addr, n_inst, len(csjmu))

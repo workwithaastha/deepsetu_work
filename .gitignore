@@ -5,9 +5,12 @@ kanpur_csjmu_names.csv
 call_sheet.csv
 social_links.csv
 district_colleges.csv
+kanpur_phones.csv
 discovered_raw.txt
 discovered_emails.csv
 DeepSetu_Outreach_Analysis.pdf
+# Local PDFs. The directory PDF in here was committed earlier and stays tracked.
+pdf/
 
 # Local tool settings and editor files
 .claude/
@@ -16,3 +19,7 @@ DeepSetu_Outreach_Analysis.pdf
 # Python
 __pycache__/
 *.pyc
+
+# Team packs with contact data
+DeepSetu_*_Colleges.pdf
+DeepSetu_*_Colleges.xlsx
