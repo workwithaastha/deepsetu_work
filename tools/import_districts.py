@@ -4,7 +4,7 @@ Usage: python tools/import_districts.py <folder with <district>.json files>
 
 Each file is a list of {name, type, website, phone, emails[], social[]}. Entries are validated,
 so a bad email or a link on the wrong domain is dropped and reported rather than published.
-Re-running replaces earlier rows for the same districts.
+Re-running replaces earlier rows for the same districts, except ADD_ONLY cities.
 """
 import csv
 import json
@@ -14,8 +14,10 @@ import sys
 from urllib.parse import urlsplit, urlunsplit
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CITY = {"noida": "Noida", "ghaziabad": "Ghaziabad", "prayagraj": "Prayagraj", "varanasi": "Varanasi",
+CITY = {"lucknow": "Lucknow", "noida": "Noida", "ghaziabad": "Ghaziabad", "prayagraj": "Prayagraj", "varanasi": "Varanasi",
         "agra": "Agra", "meerut": "Meerut", "gorakhpur": "Gorakhpur", "bareilly": "Bareilly"}
+# Hand-collected rows exist for these cities, so an import only adds to them.
+ADD_ONLY = {"Lucknow"}
 TYPES = {"tech", "mgmt", "general", "mixed", "women", "law", "edu", "health"}
 HOSTS = {"linkedin": ("linkedin.com",), "instagram": ("instagram.com",), "facebook": ("facebook.com", "fb.com"),
          "x": ("x.com", "twitter.com"), "youtube": ("youtube.com", "youtu.be")}
@@ -23,7 +25,7 @@ EMAIL = re.compile(r"^[a-z0-9][a-z0-9._+-]*@[a-z0-9-]+(\.[a-z0-9-]+)+$")
 
 
 # Sites found carrying spam or redirecting elsewhere. Never link to them.
-UNSAFE_HOSTS = ("akpgc.in", "adc-au.in", "monirba.com", "kulbhaskarpgcollege.com", "bvpgc.co.in", "bareillycollege.org", "rajsms.org", "davpgcgkp.org", "davpgcollegegkp.com")
+UNSAFE_HOSTS = ("akpgc.in", "adc-au.in", "monirba.com", "kulbhaskarpgcollege.com", "bvpgc.co.in", "bareillycollege.org", "rajsms.org", "davpgcgkp.org", "davpgcollegegkp.com", "shiacollege.org")
 
 
 def read(name, fields):
@@ -72,7 +74,7 @@ def main(folder):
     s_fields = ["institution", "city", "platform", "url", "status", "source_site"]
 
     files = [f for f in sorted(os.listdir(folder)) if f.endswith(".json") and f[:-5] in CITY]
-    cities = {CITY[f[:-5]] for f in files}
+    cities = {CITY[f[:-5]] for f in files} - ADD_ONLY
     districts = [r for r in read("district_colleges.csv", d_fields) if r["city"] not in cities]
     contacts = [r for r in read("placement_contacts.csv", p_fields) if r["city"] not in cities]
     social = [r for r in read("social_links.csv", s_fields) if r["city"] not in cities]
@@ -81,6 +83,11 @@ def main(folder):
     seen_emails = {r["email"].strip().lower() for r in contacts if r["email"]}
     seen_emails |= {r["email"].strip().lower() for r in read("outreach_master.csv", ["email"])}
     dropped = []
+    seen_social = {(r["institution"].lower(), r["url"]) for r in social}
+    # Institutions an ADD_ONLY city already has: new details attach to them under the same name.
+    known = {(r["city"], r["institution"].lower())
+             for r in districts + contacts + read("outreach_master.csv", ["institution", "city"])
+             if r["city"] in ADD_ONLY}
 
     for fname in files:
         city = CITY[fname[:-5]]
@@ -91,7 +98,8 @@ def main(folder):
             name = " ".join(str(it.get("name", "")).split())
             if not name:
                 continue
-            if name.lower() in seen_names:
+            existing = (city, name.lower()) in known
+            if not existing and name.lower() in seen_names:
                 name = f"{name}, {city}"
                 if name.lower() in seen_names:
                     continue
@@ -102,14 +110,20 @@ def main(folder):
             if phone and not re.fullmatch(r"[0-9+()/ ,.-]{6,60}", phone):
                 dropped.append(f"{city}: phone {phone!r}")
                 phone = ""
-            districts.append({"institution": name, "city": city, "segment": seg, "website": site, "phone": phone})
-            n_col += 1
+            if not existing:
+                districts.append({"institution": name, "city": city, "segment": seg, "website": site, "phone": phone})
+                n_col += 1
             for e in it.get("emails") or []:
                 addr = str(e.get("email", "")).strip().lower().rstrip(".")
                 if not EMAIL.match(addr) or "@www." in addr:
                     dropped.append(f"{city}: email {addr!r}")
                     continue
                 if addr in seen_emails:
+                    # An address held from a listing site, now seen on the college's own page.
+                    for r in contacts:
+                        if city in ADD_ONLY and r["email"].lower() == addr and r["confidence"] != "high" and e.get("source") == "official":
+                            r.update(source_url=clean_url(e.get("source_url")) or site, source_type="official website",
+                                     confidence="high", note="Published on the college's own website.")
                     continue
                 seen_emails.add(addr)
                 # "check": on the college site, but read from a search excerpt or decoded from a protected page.
@@ -129,6 +143,9 @@ def main(folder):
                 if not url:
                     dropped.append(f"{city}: social {s.get('url')!r}")
                     continue
+                if (name.lower(), url) in seen_social:
+                    continue
+                seen_social.add((name.lower(), url))
                 check = bool(s.get("check")) or "/share/" in url or "/in/" in url
                 social.append({"institution": name, "city": city, "platform": platform, "url": url,
                                "status": "check" if check else "official", "source_site": site})

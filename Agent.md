@@ -70,7 +70,7 @@ Pages: `index.html` (dashboard), `contacts.html`, `drafts.html`, `tracker.html`,
 - **Priority and tracker:** top 20 per city, send status, 7-day follow-up reminder (`localStorage` key `ds-send`), CSV export. The rank is a heuristic on college type and address quality.
 - **Social pages:** official accounts linked from college websites; filter and CSV export.
 - **Drafts also give:** follow-up, WhatsApp and Hindi texts (templates in `tools/build_report.py`).
-- **Call sheet:** 421 colleges, script, status, notes, follow-up date. Notes save in the browser (`localStorage` key `ds-calls`) and do not sync between devices. Export CSV for a copy.
+- **Call sheet:** 444 colleges, script, status, notes, follow-up date. Notes save in the browser (`localStorage` key `ds-calls`) and do not sync between devices. Export CSV for a copy.
 - Light and dark theme toggle, saved per device (`ds-theme`).
 
 Rules for editing the site:
@@ -85,9 +85,9 @@ Tests: a jsdom smoke test was run before publishing (16 checks covering dashboar
 
 ## Current numbers
 
-- 409 emails across 266 institutions in 10 cities (106 free-mail). One draft per institution.
-- 421 colleges on the call sheet; 243 with a phone number.
-- Social pages for 192 institutions.
+- 452 emails across 288 institutions in 10 cities (108 free-mail). One draft per institution.
+- 444 colleges on the call sheet; 265 with a phone number.
+- Social pages for 209 institutions.
 - Kanpur and Lucknow data came first and is the most mixed in quality. The 8 other districts: about 30 to 40 likely buyers each, not every college.
 
 ## Open items
@@ -95,7 +95,8 @@ Tests: a jsdom smoke test was run before publishing (16 checks covering dashboar
 - **Verify before sending.** New-district pages were read through a summarising fetch tool, not raw HTML. `high` means seen on the college's own site, `medium` means a search excerpt or decoded hidden address, `low` means a listing site.
 - **Thin spots:** the web-search limit ran out near the end of Agra, Meerut, Gorakhpur and Varanasi. Smaller colleges there are the likely gaps.
 - **Unsafe college domains** (spam, casino or unrelated redirects) are listed in `tools/import_districts.py`. Do not link to them.
-- **Not found:** KIPS Lucknow full name; LMITM and CIMT identity unconfirmed.
+- **Not found:** KIPS Lucknow full name; LMITM and CIMT identity unconfirmed; "SEG" in the directory PDF may be Sherwood Educational Group (check before mailing both).
+- **Lucknow second round (10 Dec 2026):** `import_districts.py` only adds rows for Lucknow, never replaces them. shiacollege.org carries injected spam and is blocked.
 - **Domain mail setup:** confirm SPF, DKIM and DMARC for deepsetuai.in, and send 20 to 30 a day at first.
 - **Website checklist:** not done: manual screen-reader and real-phone check; response headers (GitHub Pages cannot set HSTS or frame blocking).
 
