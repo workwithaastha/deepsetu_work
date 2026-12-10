@@ -2887,7 +2887,7 @@ window.DATA = {
    "personal": false,
    "confidence": "low",
    "source": "third-party listing",
-   "sourceUrl": "https://azadcollege.ac.in/",
+   "sourceUrl": "",
    "note": "From a listing site; confirm first.",
    "segment": "Technical"
   },
@@ -2899,7 +2899,7 @@ window.DATA = {
    "personal": false,
    "confidence": "low",
    "source": "third-party listing",
-   "sourceUrl": "https://bncet.ac.in/",
+   "sourceUrl": "https://timesofcollege.com/college/bn-college-of-engineering-technology-206114+question-answer",
    "note": "From a listing site; confirm first.",
    "segment": "Technical"
   },
@@ -3187,7 +3187,7 @@ window.DATA = {
    "personal": false,
    "confidence": "low",
    "source": "third-party listing",
-   "sourceUrl": "https://lcdc.edu.in/",
+   "sourceUrl": "https://www.campusoption.com/college/lucknow-christian-degree-college",
    "note": "From a listing site; confirm first.",
    "segment": "General / arts-science-commerce"
   },
@@ -3439,7 +3439,7 @@ window.DATA = {
    "personal": true,
    "confidence": "low",
    "source": "third-party listing",
-   "sourceUrl": "http://jnpg.ac.in/",
+   "sourceUrl": "https://www.campusoption.com/college/sri-jnpg-college-kkc",
    "note": "From a listing site; confirm first.",
    "segment": "General / arts-science-commerce"
   },
