@@ -213,7 +213,7 @@ CALL_OPEN = {
 }
 
 def call_script(seg):
-    return ("Namaste, I am Astha Shuka from DeepSetu AI Technologies. " + CALL_OPEN[seg].capitalize() + ". "
+    return ("Namaste, I am Astha Shuka from DeepSetu AI Technologies. " + CALL_OPEN[seg][:1].upper() + CALL_OPEN[seg][1:] + ". "
             "We offer a free first discussion to understand what you need. "
             "May I speak with the Principal, Director or the person who handles training and placement? "
             "If not available: ask for the best time to call, and for an official email to send our introduction.")

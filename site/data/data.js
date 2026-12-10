@@ -10313,7 +10313,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0120-7135112",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-abes-institute-of-technology-abesit",
@@ -10324,7 +10324,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "+91-8448583370",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ace-college-of-engineering-management",
@@ -10335,7 +10335,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ajay-kumar-garg-engineering-college",
@@ -10346,7 +10346,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "8744052891-93",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ambalika-institute-of-management-and-technology",
@@ -10357,7 +10357,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "9651828006",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-anand-engineering-college",
@@ -10368,7 +10368,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-azad-institute-of-engineering-and-technology",
@@ -10379,7 +10379,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0522-2817896",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-b-n-college-of-engineering-and-technology",
@@ -10390,7 +10390,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0522-2994703",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-bbs-college-of-engineering-and-technology",
@@ -10401,7 +10401,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "1800-1200-407",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-babu-banarsi-das-institute-of-technology",
@@ -10412,7 +10412,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0120-2675912",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-bharat-institute-of-technology-bit",
@@ -10423,7 +10423,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0121-2440460",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-buddha-institute-of-technology-gida",
@@ -10434,7 +10434,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "+91 9554559900",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-cipet-centre-for-skilling-and-technical-support-varanasi",
@@ -10445,7 +10445,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "+91-9805096674",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dr-virendra-swaroop-insti-of-computer-studies-kanpur",
@@ -10456,7 +10456,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0512-2611900",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dr-k-n-modi-institute-of-engineering-and-technology-modinagar",
@@ -10467,7 +10467,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "+91 8859 500790",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dronacharya-group-of-institutions",
@@ -10478,7 +10478,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0120-2322022",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-faculty-of-engineering-technology-agra-college",
@@ -10489,7 +10489,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-g-l-bajaj-institute-of-technology-and-management",
@@ -10500,7 +10500,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "8010-000-234",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-galgotias-college-of-engineering-and-technology",
@@ -10511,7 +10511,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0120-4513800",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-government-polytechnic-gorakhpur",
@@ -10522,7 +10522,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0551-2500125",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-i-t-s-engineering-college",
@@ -10533,7 +10533,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "1800-180-0840",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-iiit-lucknow",
@@ -10544,7 +10544,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-iimt-engineering-college-iimt-group",
@@ -10555,7 +10555,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ims-engineering-college",
@@ -10566,7 +10566,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0120-4940000",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-inderprastha-engineering-college",
@@ -10577,7 +10577,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "+91-120-4535000",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-indian-institute-of-handloom-technology-varanasi",
@@ -10588,7 +10588,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "+91 542 220 3833",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-indian-institute-of-information-technology-allahabad-iiit-a",
@@ -10599,7 +10599,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "+91-532-2922000",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-indian-institute-of-technology-bhu-varanasi",
@@ -10610,7 +10610,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "+91-542-2369162",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-institute-of-engineering-technology-dbrau-khandari",
@@ -10621,7 +10621,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-institute-of-engineering-and-rural-technology-iert",
@@ -10632,7 +10632,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0532-2544810",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-institute-of-engineering-and-technology-iet-lucknow",
@@ -10643,7 +10643,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0522-2733696",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jss-academy-of-technical-education-noida",
@@ -10654,7 +10654,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0120-2400115",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jaypee-institute-of-information-technology",
@@ -10665,7 +10665,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0120-2404103",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-kcc-institute-of-technology-and-management",
@@ -10676,7 +10676,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "+91 92100 65555",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-kiet-group-of-institutions",
@@ -10687,7 +10687,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "+91-8445557599",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-kipm-college-of-engineering-and-technology-gida",
@@ -10698,7 +10698,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "+91-8009902933",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-madan-mohan-malaviya-university-of-technology",
@@ -10709,7 +10709,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0551-2273958",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-maharana-pratap-institute-of-technology",
@@ -10720,7 +10720,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-maharana-pratap-polytechnic",
@@ -10731,7 +10731,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0551-2255551",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-meerut-institute-of-engineering-and-technology-miet",
@@ -10742,7 +10742,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0121-2439019",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-meerut-institute-of-technology-mit",
@@ -10753,7 +10753,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "9927441600",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-motilal-nehru-national-institute-of-technology-mnnit-allahabad",
@@ -10764,7 +10764,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0532-2271000",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-nielit-gorakhpur",
@@ -10775,7 +10775,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-nitra-technical-campus",
@@ -10786,7 +10786,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "8368840122",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-noida-institute-of-engineering-and-technology",
@@ -10797,7 +10797,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "+91-8010-500-700",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-r-r-group-of-institutions",
@@ -10808,7 +10808,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "18001020833",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-raj-kumar-goel-institute-of-technology",
@@ -10819,7 +10819,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0120-2788273",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-raj-kumar-goel-institute-of-technology-management",
@@ -10830,7 +10830,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0120-2784779",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-raja-balwant-singh-engineering-technical-campus-bichpuri",
@@ -10841,7 +10841,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-rameshwaram-institute-of-technology-and-management",
@@ -10852,7 +10852,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0522-2961116",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-srms-college-of-engineering-technology",
@@ -10863,7 +10863,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0581-2582246",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-srms-college-of-engineering-technology-research",
@@ -10874,7 +10874,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0581-2582701",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shambhunath-institute-of-engineering-and-technology",
@@ -10885,7 +10885,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0532-2972266",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sir-chhotu-ram-institute-of-engineering-and-technology-scriet-ccs-university",
@@ -10896,7 +10896,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "7579865819",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-suyash-institute-of-information-technology",
@@ -10907,7 +10907,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-united-college-of-engineering-and-research",
@@ -10918,7 +10918,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0532-2402951",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-united-college-of-engineering-and-research-greater-noida",
@@ -10929,7 +10929,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "1800 103 3171",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-united-institute-of-technology",
@@ -10940,7 +10940,7 @@ window.DATA = {
    "segmentKey": "tech",
    "locality": "",
    "phone": "0532-2402951",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied ai, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-aastha-institute-of-professional-studies-kanpur",
@@ -10951,7 +10951,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-allen-house-business-school-176-b-rooma-kanpur",
@@ -10962,7 +10962,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "176(B) ROOMA",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-apollo-institute-of-professional-studies-vill-sundhela-block-sarsaul-kanpur-nagar",
@@ -10973,7 +10973,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "VILL SUNDHELA, BLOCK-SARSAUL",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-army-institute-of-management-and-technology",
@@ -10984,7 +10984,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "8920177636",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-aryan-institute-of-management-and-computer-studies",
@@ -10995,7 +10995,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-asian-school-of-business-noida",
@@ -11006,7 +11006,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "8448334130",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-bhagwati-institute-of-management-and-technology-bimt",
@@ -11017,7 +11017,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "7088300026",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-birla-institute-of-management-technology",
@@ -11028,7 +11028,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "+91-120-6843000",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dayanand-academy-of-management-studies-govind-nagar-kanpur",
@@ -11039,7 +11039,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "GOVIND NAGAR",
    "phone": "0512-2650021 / 0512-2652323",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dr-virendra-swarup-institute-of-prof-studies-kidwai-ngr-kanpur",
@@ -11050,7 +11050,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "KIDWAI NGR.",
    "phone": "0512-2611900",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-g-l-bajaj-institute-of-management-and-research",
@@ -11061,7 +11061,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "+91 8860333801",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-i-t-s-institute-of-technology-science-school-of-management-mohan-nagar-pg",
@@ -11072,7 +11072,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "18003095855",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ision-college-of-management-hathipur-maharajpur-kanpur",
@@ -11083,7 +11083,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "HATHIPUR, MAHARAJPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-institute-of-hotel-tourism-management-dbrau",
@@ -11094,7 +11094,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-institute-of-management-studies-ims-ghaziabad",
@@ -11105,7 +11105,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "0120-4170600",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-institute-of-management-studies-bhu",
@@ -11116,7 +11116,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-institute-of-management-technology-ghaziabad",
@@ -11127,7 +11127,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "+91-120-4083200",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jaipuria-institute-of-management-indirapuram",
@@ -11138,7 +11138,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "0120-4550100",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jaipuria-institute-of-management-lucknow",
@@ -11149,7 +11149,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "0522-2394296",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jaipuria-institute-of-management-noida",
@@ -11160,7 +11160,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "0120-4638300",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jeevandeep-institute-of-management-and-technology",
@@ -11171,7 +11171,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-kipm-college-of-management-gida",
@@ -11182,7 +11182,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "+91-9519113070",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-khandelwal-college-of-management-science-technology-kcmt",
@@ -11193,7 +11193,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "+91-8081332211",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-lotus-institute-of-management",
@@ -11204,7 +11204,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "+91-6399298888",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-maharana-pratap-college-of-professional-studies-kanpur",
@@ -11215,7 +11215,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-mp-institute-of-management-and-computer-application",
@@ -11226,7 +11226,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-motilal-nehru-institute-of-research-and-business-administration-monirba",
@@ -11237,7 +11237,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-pt-b-g-dixit-college-of-edu-professional-mang-kanpur",
@@ -11248,7 +11248,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-pt-deen-dayal-upadhyay-management-college",
@@ -11259,7 +11259,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "0121-2655850",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-raj-school-of-management-and-sciences",
@@ -11270,7 +11270,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-raja-balwant-singh-management-technical-campus-rbsmtc",
@@ -11281,7 +11281,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "0562-4000947",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-rajarshi-school-of-management-and-technology",
@@ -11292,7 +11292,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-royal-institute-of-hotel-management",
@@ -11303,7 +11303,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "+91 9911926161",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-s-p-c-j-institute-of-commerce-business-management-economics-dbrau",
@@ -11314,7 +11314,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-seth-sri-niwas-agarwal-institute-of-management-naramau-kanpur",
@@ -11325,7 +11325,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "NARAMAU",
    "phone": "0512-3271105 / 0512-3271106",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-school-of-management-sciences-sms-varanasi",
@@ -11336,7 +11336,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "+91-7052055555",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-symbiosis-centre-for-management-studies-noida",
@@ -11347,7 +11347,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "+91-120-2405067",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-united-institute-of-management",
@@ -11358,7 +11358,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "1800 3131 808",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-yashraj-institute-of-prof-studies-kanpur",
@@ -11369,7 +11369,7 @@ window.DATA = {
    "segmentKey": "mgmt",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI-for-business workshops for management colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-aditya-college-of-law-etmadpur",
@@ -11380,7 +11380,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "",
    "phone": "+91-7534811108",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-babu-sukhdev-prasad-verma-law-college-chakeri-kanpur",
@@ -11391,7 +11391,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "CHAKERI",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ch-ram-gopal-singh-vidhi-mahavidyalaya-kanpur",
@@ -11402,7 +11402,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-classic-college-of-law",
@@ -11413,7 +11413,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dayanand-college-of-law-kanpur",
@@ -11424,7 +11424,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "",
    "phone": "0512-2332984 / 0512-2546600",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dr-govind-prasad-rani-devi-patel-vidhi-mahavi-araul-kanpur",
@@ -11435,7 +11435,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "ARAUL",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dr-b-p-s-college",
@@ -11446,7 +11446,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dr-rajendra-prasad-national-law-university",
@@ -11457,7 +11457,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "",
    "phone": "+91-532-2990413",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-gaya-prasad-vidhi-mahavidyalaya-dhukapur-shivr-ajpur-pura-kanpur",
@@ -11468,7 +11468,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "DHUKAPUR, SHIVR AJPUR, PURA",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jageshwar-prasad-mannulal-vidhi-mahavidyalaya-kanpur",
@@ -11479,7 +11479,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-lloyd-law-college",
@@ -11490,7 +11490,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "",
    "phone": "+91-8262940940",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-prachi-law-college-naubasta-kanpur",
@@ -11501,7 +11501,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "NAUBASTA",
    "phone": "+91-9621978353",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-pt-r-k-shukla-college-of-law-amiliha-chaubepur-kanpur",
@@ -11512,7 +11512,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "CHAUBEPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-s-j-law-college-ramaipur-kanpur",
@@ -11523,7 +11523,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "RAMAIPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shahid-bhagat-singh-law-college-bithoor-kanpur",
@@ -11534,7 +11534,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "BITHOOR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shree-ram-law-college-nandna-ptarsa-ghatampur-kanpur",
@@ -11545,7 +11545,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "NANDNA, PTARSA, GHATAMPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sri-p-c-dwivedi-vidhi-mahavidyalaya-devpalpur-cha-ubepur-kanpur",
@@ -11556,7 +11556,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "DEVPALPUR, CHA UBEPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-symbiosis-law-school-noida",
@@ -11567,7 +11567,7 @@ window.DATA = {
    "segmentKey": "law",
    "locality": "",
    "phone": "0120-2405060",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short ai sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run short AI sessions on legal research and drafting for law colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-advance-college-of-education-kanpur",
@@ -11578,7 +11578,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-axis-institute-of-higher-education-hathipur-maharajpur-kanpur",
@@ -11589,7 +11589,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "HATHIPUR, MAHARAJPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-army-institute-of-education",
@@ -11600,7 +11600,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "",
    "phone": "0120-2343741",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-banshi-college-of-education-bithoor-road-kanpur",
@@ -11611,7 +11611,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "BITHOOR ROAD",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-bhagwanti-education-centre-d-c-mandhana-bithoor-road-kanpur",
@@ -11622,7 +11622,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "MANDHANA, BITHOOR ROAD",
    "phone": "9936293030 / 9653062654",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-college-of-education-and-technology-devpalpur-chaubepur-kanpur",
@@ -11633,7 +11633,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "DEVPALPUR, CHAUBEPUR",
    "phone": "9695747474",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-d-a-v-training-college-kanp-shivlok-mahila-mahavidyalaya-meharban-singh-ka-purwa-kanpur",
@@ -11644,7 +11644,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "KANP SHIVLOK MAHILA MAHAVIDYALAYA, MEHARBAN SINGH KA PURWA",
    "phone": "+91-9804052698",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-education-kanpur",
@@ -11655,7 +11655,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-girjesh-college-of-education-maitha-kanpur",
@@ -11666,7 +11666,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "MAITHA",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jai-shree-mahavidyalaya-saraswati-b-ed-mahavidyalaya-ruma-kanpur",
@@ -11677,7 +11677,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "RUMA",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-k-m-college-of-education-muiya-ghatampur-kanpur",
@@ -11688,7 +11688,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "MUIYA, GHATAMPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-k-p-training-college",
@@ -11699,7 +11699,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "",
    "phone": "0532-2400250",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-kendriya-hindi-sansthan-central-institute-of-hindi",
@@ -11710,7 +11710,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "",
    "phone": "0562-3554938",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-lavkush-institute-for-higher-education-chaubepur-kanpur",
@@ -11721,7 +11721,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "CHAUBEPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ma-shankar-katiyar-education-centre-kanpur",
@@ -11732,7 +11732,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-maharana-pratap-college-for-teachers-training-kanpur",
@@ -11743,7 +11743,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "",
    "phone": "6307579707 / 7522000254",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-prof-h-n-mishra-college-of-education-kanpur",
@@ -11754,7 +11754,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-psit-college-of-higher-education-bhauti-kanpur",
@@ -11765,7 +11765,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "BHAUTI",
    "phone": "0512-2230044 / 0512-2696248",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-s-j-education-centre-ramaipur-kanpur",
@@ -11776,7 +11776,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "RAMAIPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-saraswati-b-ed-mahavidyalaya-ruma-kanpur",
@@ -11787,7 +11787,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "RUMA",
    "phone": "9519735150",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sardar-vallabh-bhai-patel-mahila-shikshan-sansthan-kanpur",
@@ -11798,7 +11798,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sri-c-b-singh-memorial-shikshan-sansthan-jhinjhak-kanpur-dehat",
@@ -11809,7 +11809,7 @@ window.DATA = {
    "segmentKey": "edu",
    "locality": "JHINJHAK, KANPUR- DEHAT",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-all-india-institute-of-medical-sciences-aiims-gorakhpur",
@@ -11820,7 +11820,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "0551-2205501",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-anjali-college-of-pharmacy-and-science",
@@ -11831,7 +11831,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "+91-7351372222",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-arya-group-of-institutions-pharmacy-and-paramedical-nawabganj",
@@ -11842,7 +11842,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "+91-9410788310",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-baba-raghav-das-medical-college",
@@ -11853,7 +11853,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "0551-2986084",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ganga-sheel-school-of-nursing",
@@ -11864,7 +11864,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "0581-2510119",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-heritage-institute-of-medical-sciences",
@@ -11875,7 +11875,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "0542-7111071",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-i-t-s-dental-college-hospital-and-research-centre",
@@ -11886,7 +11886,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "7840001650",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-llrm-medical-college",
@@ -11897,7 +11897,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "0121-2760888",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-mahayogi-guru-gorakhnath-ayush-university",
@@ -11908,7 +11908,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "+91 8810724948",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-motilal-nehru-medical-college",
@@ -11919,7 +11919,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "0532-2256507",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-r-k-group-of-institutions-r-k-institute-of-pharmacy",
@@ -11930,7 +11930,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "+91-97114 88078",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-rohilkhand-medical-college-hospital",
@@ -11941,7 +11941,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "0581-2526011",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-s-n-medical-college",
@@ -11952,7 +11952,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "0562-2260353",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-saaii-college-of-medical-sci-tech-chaubepur-kanpur",
@@ -11963,7 +11963,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "CHAUBEPUR",
    "phone": "+91-8303151151",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-srms-college-of-nursing",
@@ -11974,7 +11974,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "0581-2582702",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-srms-institute-of-medical-sciences",
@@ -11985,7 +11985,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "0581-2582030",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-santosh-deemed-to-be-university",
@@ -11996,7 +11996,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "0120-4933350",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sri-ram-gopal-college-of-pharmacy",
@@ -12007,7 +12007,7 @@ window.DATA = {
    "segmentKey": "health",
    "locality": "",
    "phone": "+91-7017766011",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run ai and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-arya-kanya-degree-college",
@@ -12018,7 +12018,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "0532-2413069",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-arya-mahila-post-graduate-college",
@@ -12029,7 +12029,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "0542-2411893",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-avadh-girls-degree-college",
@@ -12040,7 +12040,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "7376312467",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-brahaspati-mahila-mahavidyalaya-kidwai-nagar-kanpur",
@@ -12051,7 +12051,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "KIDWAI NAGAR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-baikunthi-devi-kanya-mahavidyalaya",
@@ -12062,7 +12062,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "0562-2463541",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-chandrakanti-ramawati-devi-arya-mahila-p-g-college",
@@ -12073,7 +12073,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-gura-devi-narendra-dwivedi-mahila-mahavidhyalaya-kanpur",
@@ -12084,7 +12084,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-guru-govind-singh-mahila-mahavidyalaya-govind-nagar-kanpur",
@@ -12095,7 +12095,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "GOVIND NAGAR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-guru-nanak-girls-degree-college-sunder-nagar-kanpur",
@@ -12106,7 +12106,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "SUNDER NAGAR",
    "phone": "0512-2216592 / 0512-2235495",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ginni-devi-modi-girls-pg-college-modinagar",
@@ -12117,7 +12117,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-hamidia-girls-degree-college",
@@ -12128,7 +12128,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "0532-2978600",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-isabella-thoburn-college",
@@ -12139,7 +12139,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "0522-2321107",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ismail-national-mahila-pg-college",
@@ -12150,7 +12150,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-juhari-devi-girls-degree-college-kanpur",
@@ -12161,7 +12161,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jagat-taran-girls-degree-college",
@@ -12172,7 +12172,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "0532-2468513",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jauwad-ali-shah-imambara-girls-p-g-college",
@@ -12183,7 +12183,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-k-k-girls-college-kidwai-nagar-kanpur",
@@ -12194,7 +12194,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "KIDWAI NAGAR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-k-r-laxmi-balika-mahavidyalaya-kakardahi-baghpur-kanpur-dehat",
@@ -12205,7 +12205,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "KAKARDAHI, BAGHPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-khalsa-girls-degree-college-harjinder-nagar-kanpur",
@@ -12216,7 +12216,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "HARJINDER NAGAR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-kanohar-lal-post-graduate-girls-college",
@@ -12227,7 +12227,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "0121-2518472",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-kanya-mahavidyalaya-bhoor",
@@ -12238,7 +12238,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-km-mayawati-government-girls-pg-college-badalpur",
@@ -12249,7 +12249,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "2673010",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-mahila-mahavidyalaya-kidwai-nagar-kanpur",
@@ -12260,7 +12260,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "KIDWAI NAGAR",
    "phone": "0512-2420480",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-mohini-b-manwani-girls-d-c-avas-vikas-3-kanpur",
@@ -12271,7 +12271,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "AVAS VIKAS-3",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-mihir-bhoj-girls-degree-college-dadri",
@@ -12282,7 +12282,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "0120-2663002",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ochhelal-suryaprasad-mahila-mahavidhyalaya-kanpur-dehat",
@@ -12293,7 +12293,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-prakash-vidya-mandir-mahila-mahavidyalaya-dabauli-west-kanpur",
@@ -12304,7 +12304,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "DABAULI WEST",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-pt-ram-narayan-kanhaiya-lal-balika-d-c-nankari-kanpur",
@@ -12315,7 +12315,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "NANKARI",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ram-charan-ram-dulari-kanya-mahavidyalaya-kanpur",
@@ -12326,7 +12326,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-rama-devi-mahila-mahavidyala-jhijhak-kanpur-dehat",
@@ -12337,7 +12337,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-raghunath-girls-pg-college-r-g-college",
@@ -12348,7 +12348,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "+91 9520886032",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-rajarshi-tandon-mahila-mahavidyalaya",
@@ -12359,7 +12359,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-s-s-khanna-girls-degree-college",
@@ -12370,7 +12370,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "0532-2659124",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-saraswati-mahila-mahavidyalaya-vijay-nagar-kanpur",
@@ -12381,7 +12381,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "VIJAY NAGAR",
    "phone": "0512-2234528",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-seth-gagan-das-smriti-samiti-girls-college-ratanpur-kanpur",
@@ -12392,7 +12392,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "RATANPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sri-mannu-lal-kanya-mahavidyalaya-hanspur-billhaur-kanpur",
@@ -12403,7 +12403,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "HANSPUR, BILLHAUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sw-badan-singh-kushwaha-kanya-mahavidyalaya-ghatampur-kanpur",
@@ -12414,7 +12414,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "GHATAMPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sw-k-d-s-s-mahila-sikshan-sansthan-lohari-kanpur-dehat",
@@ -12425,7 +12425,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sahu-ram-swaroop-mahila-mahavidyalaya",
@@ -12436,7 +12436,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sanjay-memorial-women-s-college",
@@ -12447,7 +12447,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "+91-9532100600",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sant-ram-krishn-kanya-mahavidyalaya",
@@ -12458,7 +12458,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "0562-2540033",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shaheed-mangal-pandey-government-girls-pg-college",
@@ -12469,7 +12469,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "0121-2520782",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shri-agrasen-kanya-pg-college",
@@ -12480,7 +12480,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "0542-2414509",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-smt-b-d-jain-girls-p-g-college",
@@ -12491,7 +12491,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "0562-2226190",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sudhakar-mahila-pg-college",
@@ -12502,7 +12502,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "+91-9452766111",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sunbeam-college-for-women-bhagwanpur",
@@ -12513,7 +12513,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "+91 9721452110",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sunbeam-women-s-college-varuna",
@@ -12524,7 +12524,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-vasant-kanya-mahavidyalaya-kamachha",
@@ -12535,7 +12535,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "0542-245-5382",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-vasanta-college-for-women-rajghat",
@@ -12546,7 +12546,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "+91-542-2441187",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-veerangana-rani-avanti-bai-government-mahila-mahavidyalaya",
@@ -12557,7 +12557,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-vidyavati-mukand-lal-girls-pg-college",
@@ -12568,7 +12568,7 @@ window.DATA = {
    "segmentKey": "women",
    "locality": "",
    "phone": "0120-4779998",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI and digital-skills sessions for students of every stream. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-a-n-d-n-n-m-mahavidyalaya-a-n-d-n-n-m-mahavidyalaya-kanpur",
@@ -12579,7 +12579,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "A.N.D.N.N.M. MAHAVIDYALAYA",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-a-n-g-ideal-group-of-institutions",
@@ -12590,7 +12590,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "8009354629",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-a-s-pg-college-mawana",
@@ -12601,7 +12601,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-abhinav-seva-sansthan-mahavidyalaya-rajeevpuram-kanpur",
@@ -12612,7 +12612,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "RAJEEVPURAM",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ana-group-of-institutions",
@@ -12623,7 +12623,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-8937002842",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-armapur-p-g-college-armapur-kanpur",
@@ -12634,7 +12634,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "ARMAPUR",
    "phone": "0512-2213267",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-azad-mahavidyalaya-bari-bhitargaon-kanpur-nagar",
@@ -12645,7 +12645,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "BARI, BHITARGAON",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-accurate-group-of-institutions",
@@ -12656,7 +12656,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "1800-180-3515",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-agra-college",
@@ -12667,7 +12667,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0562-2990271",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-agra-public-group-of-education",
@@ -12678,7 +12678,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-7900611100",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-allahabad-degree-college",
@@ -12689,7 +12689,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-amity-university-uttar-pradesh",
@@ -12700,7 +12700,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0120-5065308",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ashoka-institute-of-technology-and-management",
@@ -12711,7 +12711,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-542-2582255",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-baba-baijnath-degree-college-patara-kanpur",
@@ -12722,7 +12722,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "PATARA",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-brahmanand-p-g-college-kanpur",
@@ -12733,7 +12733,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0512-2330413",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-brahmavart-p-g-college-mandhana-kanpur",
@@ -12744,7 +12744,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "MANDHANA",
    "phone": "0512-2780372",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-babasaheb-bhimrao-ambedkar-university-bbau",
@@ -12755,7 +12755,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "1800-180-5789",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-banaras-hindu-university",
@@ -12766,7 +12766,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "05422307222",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-bapu-p-g-college-peppeganj",
@@ -12777,7 +12777,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-bareilly-college",
@@ -12788,7 +12788,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0581-2567808",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-bareilly-international-university",
@@ -12799,7 +12799,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0581-2526153",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-bennett-university",
@@ -12810,7 +12810,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "1800-103-8484",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-bhawani-prasad-pandey-p-g-college",
@@ -12821,7 +12821,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-buddha-degree-college-gida",
@@ -12832,7 +12832,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91 9554559900",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-c-m-p-degree-college",
@@ -12843,7 +12843,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91 532 2256762",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-cap-sukhwasi-singh-smarak-janta-mahavidyalaya-kanpur",
@@ -12854,7 +12854,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-7007080228 / 05115-298045",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-chandra-prabha-sharma-mahavidhyalaya-kanpur-dehat",
@@ -12865,7 +12865,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-chandra-sekhar-azad-degree-college-jamu-kanpur",
@@ -12876,7 +12876,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "JAMU",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-chitra-degree-college-naubasta-kanpur",
@@ -12887,7 +12887,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "NAUBASTA",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-christ-deemed-to-be-university-delhi-ncr-campus",
@@ -12898,7 +12898,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "01206666100",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-christ-church-p-g-college-kanpur",
@@ -12909,7 +12909,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0512-2367659",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-city-model-college-bhailamau-kalpi-road-kanpur",
@@ -12920,7 +12920,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "BHAILAMAU, KALPI ROAD",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-college-swaroop-nagar-kanpur",
@@ -12931,7 +12931,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "SWAROOP NAGAR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-csm-group-of-institutions",
@@ -12942,7 +12942,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-central-institute-of-higher-tibetan-studies-sarnath",
@@ -12953,7 +12953,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91 542 2454160",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-chaudhary-charan-singh-university",
@@ -12964,7 +12964,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-constituent-government-college-richha-baheri-mjpru",
@@ -12975,7 +12975,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-d-a-v-college-civil-lines-kanpur",
@@ -12986,7 +12986,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "CIVIL LINES",
    "phone": "0512-2306687",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-d-a-v-p-g-college",
@@ -12997,7 +12997,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0551-2293727",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-d-b-s-college-govind-nagar-kanpur",
@@ -13008,7 +13008,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "GOVIND NAGAR",
    "phone": "0512-2651730",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-d-d-u-government-degree-college-sahjanwa",
@@ -13019,7 +13019,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-d-g-college-kanpur",
@@ -13030,7 +13030,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-d-n-deva-nagri-pg-college",
@@ -13041,7 +13041,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0121-4356346",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-d-w-t-college-kanpur",
@@ -13052,7 +13052,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dav-post-graduate-college",
@@ -13063,7 +13063,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "9453666088",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dayanand-danku-paraga-gyan-udai-maha-murlipur-kanpur",
@@ -13074,7 +13074,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "MURLIPUR",
    "phone": "05115-238201 / 9305771314",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dayanand-deenanath-mahavidyalaya-ramaipur-kanpur",
@@ -13085,7 +13085,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "RAMAIPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dr-govind-prasad-rani-devi-patel-mahavidyalaya-araul-kanpur",
@@ -13096,7 +13096,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "ARAUL",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dr-harivansh-rai-bachchan-mahavidyalaya-kanpur-dehat",
@@ -13107,7 +13107,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dr-ram-manohar-lohia-mahavidyalaya-kalyanpur-kanpur",
@@ -13118,7 +13118,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "KALYANPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dr-ram-prakash-smarak-mahavidyalaya-paras-kanpur",
@@ -13129,7 +13129,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "PARAS",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dr-vishambhar-singh-pratap-singh-mahavidyalaya-tatiaganj-kanpur",
@@ -13140,7 +13140,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "TATIAGANJ",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dayalbagh-educational-institute-deemed-university",
@@ -13151,7 +13151,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0562-2570372",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-deen-dayal-upadhyaya-gorakhpur-university",
@@ -13162,7 +13162,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0551-2203098",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-delhi-technical-campus",
@@ -13173,7 +13173,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-9205752300",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-devprayag-institute-of-technical-studies",
@@ -13184,7 +13184,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dewan-v-s-group-of-institutions-dewan-institute-of-management-studies",
@@ -13195,7 +13195,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-digvijai-nath-p-g-college",
@@ -13206,7 +13206,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0551-2334549",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dr-bhimrao-ambedkar-university",
@@ -13217,7 +13217,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dr-ghanshyam-singh-pg-college-soyepur",
@@ -13228,7 +13228,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dr-mps-group-of-institutions",
@@ -13239,7 +13239,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-dr-ram-manohar-lohia-government-degree-college-aonla",
@@ -13250,7 +13250,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "05823-221055",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ewing-christian-college",
@@ -13261,7 +13261,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0532-2413645",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-future-university",
@@ -13272,7 +13272,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "1800 1236 789",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-g-s-v-degree-college-semarjhal-narwal-kanpur",
@@ -13283,7 +13283,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "SEMARJHAL, NARWAL",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-gautam-buddh-mahavidyalaya-sidharth-nagar-kanpur",
@@ -13294,7 +13294,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "SIDHARTH NAGAR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-gniot-group-of-institutions",
@@ -13305,7 +13305,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "1800-274-6969",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-galgotias-university",
@@ -13316,7 +13316,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0120-4370000",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-gautam-buddha-university",
@@ -13327,7 +13327,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0120-2344200",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-government-degree-college-faridpur",
@@ -13338,7 +13338,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-government-p-g-college-fatehabad-agra",
@@ -13349,7 +13349,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-government-post-graduate-college-noida",
@@ -13360,7 +13360,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0120-2575115",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-halim-muslim-p-g-college-kanpur",
@@ -13371,7 +13371,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0512-2553270",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-harsahai-p-g-mahavidyalaya-p-road-kanpur",
@@ -13382,7 +13382,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "P. ROAD",
    "phone": "0512-2542952",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-himt-group-of-institutions",
@@ -13393,7 +13393,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0120-2322817",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-hlm-group-of-institutions",
@@ -13404,7 +13404,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "1800 419 9780",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-hrit-university",
@@ -13415,7 +13415,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-9355975396",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-handia-post-graduate-college",
@@ -13426,7 +13426,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-harish-chandra-post-graduate-college",
@@ -13437,7 +13437,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0542-2440042",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-hemvati-nandan-bahuguna-government-pg-college-naini",
@@ -13448,7 +13448,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-i-t-s-mohan-nagar-ug-campus",
@@ -13459,7 +13459,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "18003095855",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-iamr-group-of-institutions-institute-of-advanced-management-and-research",
@@ -13470,7 +13470,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-120-2675904",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-icar-indian-veterinary-research-institute-deemed-university-izatnagar",
@@ -13481,7 +13481,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0581-2300096",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-iec-group-of-institutions",
@@ -13492,7 +13492,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "1800-3000-8301",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-iilm-university-greater-noida",
@@ -13503,7 +13503,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "08065905220",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-iimt-group-of-colleges-greater-noida",
@@ -13514,7 +13514,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0120-2322655",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-iimt-university",
@@ -13525,7 +13525,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0121-2793500",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-inmantec-institutions-integrated-academy-of-management-and-technology",
@@ -13536,7 +13536,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "1800 120 9291",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-indirapuram-institute-of-higher-studies",
@@ -13547,7 +13547,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-120-2607101",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-institute-of-management-education-ime-sahibabad",
@@ -13558,7 +13558,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "9599706361",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-institute-of-management-studies-noida",
@@ -13569,7 +13569,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91 99115 00000",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-institute-of-management-and-research-imr-ghaziabad",
@@ -13580,7 +13580,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-institute-of-professional-excellence-and-management-ipem",
@@ -13591,7 +13591,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0120-4174500",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-institute-of-technology-and-management-itm-gida",
@@ -13602,7 +13602,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-8081209500",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-integral-university",
@@ -13613,7 +13613,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "6390011283",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-invertis-university",
@@ -13624,7 +13624,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0581-2429000",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-islamia-college-of-commerce",
@@ -13635,7 +13635,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-iswar-saran-degree-college",
@@ -13646,7 +13646,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0532-2544739",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jagran-college-of-arts-science-and-commerce-juhi-kanpur",
@@ -13657,7 +13657,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "SCIENCE AND COMMERCE, JUHI",
    "phone": "0512-2647289",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jai-shree-balaji-mahavidhyalaya-jaitapur-kanpur-dehat",
@@ -13668,7 +13668,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "JAITAPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-janta-shiksha-sansthan-mahavidyalaya-ghatampur-kanpur",
@@ -13679,7 +13679,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "GHATAMPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jhaulal-gajodhar-prasad-mahavidyalaya-rasulabad-kanpur-dehat",
@@ -13690,7 +13690,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "RASULABAD",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jims-engineering-management-technical-campus-greater-noida",
@@ -13701,7 +13701,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0120-2328670",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jwala-devi-vidyamandir-p-g-college-kanpur",
@@ -13712,7 +13712,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jagatpur-pg-college",
@@ -13723,7 +13723,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91 7268079785",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-jyoti-college-of-management-science-technology",
@@ -13734,7 +13734,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0581-2544532",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-k-l-s-college-raniya-kanpur",
@@ -13745,7 +13745,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "RANIYA",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-k-p-group-of-institutions-kpgi-etmadpur",
@@ -13756,7 +13756,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "9012491000",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-k-p-higher-education-institute-jhalwa",
@@ -13767,7 +13767,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-kamlesh-kumari-laxmi-kant-mahavidyalaya-kathara-kanpur",
@@ -13778,7 +13778,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "KATHARA",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-kanchan-singh-mahavidyalaya-banipara-maharaj-kanpur",
@@ -13789,7 +13789,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "BANIPARA MAHARAJ",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-kanpur-institute-of-higher",
@@ -13800,7 +13800,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-kanpur-vidya-mandir-p-g",
@@ -13811,7 +13811,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-kite-group-of-institutions",
@@ -13822,7 +13822,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "9548900761",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-kalika-dham-pg-college-sewapuri",
@@ -13833,7 +13833,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0542-2630973",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-kashi-institute-of-technology-incl-kashi-institute-of-pharmacy",
@@ -13844,7 +13844,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-9305537364",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-khwaja-moinuddin-chishti-language-university",
@@ -13855,7 +13855,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "7007076127",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-krishak-pg-college-mawana",
@@ -13866,7 +13866,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-kulbhaskar-ashram-pg-college",
@@ -13877,7 +13877,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-lallu-singh-mahavidyalaya-imlipur-kanpur",
@@ -13888,7 +13888,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "IMLIPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ldc-institute-of-technical-studies",
@@ -13899,7 +13899,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "06386331405",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-lajpat-rai-pg-college-sahibabad",
@@ -13910,7 +13910,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "9570434646",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-lloyd-institute-of-management-and-technology",
@@ -13921,7 +13921,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "1800-123-8414",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-lucknow-christian-degree-college",
@@ -13932,7 +13932,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0522-2626958",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-lucknow-public-pg-college",
@@ -13943,7 +13943,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "1800-123-6877",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-m-m-h-college-ghaziabad",
@@ -13954,7 +13954,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0120-4353368",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-maa-gayatri-mahavidyalaya-khadesar-dham-kanpur",
@@ -13965,7 +13965,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "KHADESAR DHAM",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-maa-sheetala-devi-t-n-mahavidyalaya-araul-kanpur",
@@ -13976,7 +13976,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "ARAUL",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-manohar-lal-mahavidyalaya-jajmau-kanpur",
@@ -13987,7 +13987,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "JAJMAU",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-mata-vidyawati-ram-avtar-mahavidyalaya-kanpur",
@@ -13998,7 +13998,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-mulayam-singh-mahavidyalaya-sakarapur-yashoda-nagar-kanpur",
@@ -14009,7 +14009,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "SAKARAPUR, YASHODA NAGAR",
    "phone": "9415078796",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-mahadev-mahavidyalaya-pg-college-bariyasanpur",
@@ -14020,7 +14020,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91 8826606177",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-mahant-avedyanath-government-degree-college-jungle-kauriya",
@@ -14031,7 +14031,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-maharana-pratap-mahavidyalaya-jungle-dhusar",
@@ -14042,7 +14042,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91 7897475917",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-maharishi-university-of-information-technology-lucknow",
@@ -14053,7 +14053,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0522-2771666",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-mahatma-gandhi-kashi-vidyapith",
@@ -14064,7 +14064,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0542-2222689",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-mahatma-gandhi-p-g-college",
@@ -14075,7 +14075,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91 8604606602",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-mahatma-jyotiba-phule-rohilkhand-university",
@@ -14086,7 +14086,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0581-2520487",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-mahaveer-university",
@@ -14097,7 +14097,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "1800 313 3742",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-mahayogi-gorakhnath-university",
@@ -14108,7 +14108,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-9415266014",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-major-dhyan-chand-sports-university",
@@ -14119,7 +14119,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "9520012131",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-mangalmay-group-of-institutions",
@@ -14130,7 +14130,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "18001033797",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-manyavar-kanshiram-government-degree-college-ghaziabad",
@@ -14141,7 +14141,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-meerut-college",
@@ -14152,7 +14152,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-mewar-institute-of-management-vasundhara",
@@ -14163,7 +14163,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0120-2698218",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-microtek-group-of-institutions",
@@ -14174,7 +14174,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "9889525252",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-multanimal-modi-college-modinagar",
@@ -14185,7 +14185,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-n-a-s-college",
@@ -14196,7 +14196,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-121-2642153",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-naziri-mahavidhyalaya-kanpur",
@@ -14207,7 +14207,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-national-p-g-college",
@@ -14218,7 +14218,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0522-4021304",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-national-p-g-college-barhalganj",
@@ -14229,7 +14229,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91 9919918009",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-neelkanth-group-of-institutions",
@@ -14240,7 +14240,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "9997650992",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-nehru-gram-bharati-deemed-to-be-university",
@@ -14251,7 +14251,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91 9670449214",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-noida-international-university",
@@ -14262,7 +14262,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0120-4862200",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-oxford-model-institute-of-advance-studies-shyam-nagar-kanpur",
@@ -14273,7 +14273,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "SHYAM NAGAR",
    "phone": "+91-7905371629",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-p-p-n-p-g-college-kanpur",
@@ -14284,7 +14284,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0512-2361924",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-p-r-d-mahavidyalaya-jahangirabad-kanpur",
@@ -14295,7 +14295,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "JAHANGIRABAD",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-patel-degree-college-aliyapur-sajeti-kanpur-nagar",
@@ -14306,7 +14306,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "ALIYAPUR, SAJETI",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-prachi-mahavidyalaya-naubasta-kanpur",
@@ -14317,7 +14317,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "NAUBASTA. KANPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-premwati-prakash-narayan-mahavidyalaya-kanpur-dehat",
@@ -14328,7 +14328,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-pt-r-k-shukla-degree-college-kanpur",
@@ -14339,7 +14339,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-pt-sahadev-prasad-trivedi-mahavidyalaya-ramaipur-kanpur",
@@ -14350,7 +14350,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "RAMAIPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-purushottam-sriram-degree-college-nandana-ghatampur-kanpur",
@@ -14361,7 +14361,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "NANDANA, GHATAMPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-pyare-lal-mahavidyalaya-araul-kanpur",
@@ -14372,7 +14372,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "ARAUL",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-prayag-institute-of-technology-and-management",
@@ -14383,7 +14383,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-prof-rajendra-singh-rajju-bhaiya-university",
@@ -14394,7 +14394,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-pt-hari-sahay-p-g-college-jaiti",
@@ -14405,7 +14405,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-r-b-p-g-college",
@@ -14416,7 +14416,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-9917888371",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-r-g-mahavidyalaya-baghpur-kanpur-dehat",
@@ -14427,7 +14427,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "BAGHPUR KANPUR DEHAT",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-r-k-gupta-memorial-institute-of-technology-and-management",
@@ -14438,7 +14438,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ram-sahay-rajkeeya-mahavidyalaya-bairi-shivrajpur-kanpur",
@@ -14449,7 +14449,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-ramlal-hardevi-smriti-mahavidyalaya-patara-kanpur",
@@ -14460,7 +14460,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "PATARA",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-roop-rani-sukhnandan-singh-mahavidyalaya-naubasta-kanpur",
@@ -14471,7 +14471,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "NAUBASTA",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-radha-govind-group-of-institutions",
@@ -14482,7 +14482,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-raja-balwant-singh-r-b-s-college",
@@ -14493,7 +14493,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-rajendra-prasad-post-graduate-college-meerganj",
@@ -14504,7 +14504,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0581-2565229",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-rajshree-group-of-institutions-rajshree-institute-of-management-technology",
@@ -14515,7 +14515,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-9528-180-180",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-rakshpal-bahadur-management-institute-rbmi-bareilly-campus",
@@ -14526,7 +14526,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-7217023086",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-s-j-mahavidyalaya-ramaipur-kanpur",
@@ -14537,7 +14537,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "RAMAIPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-s-n-sen-b-v-p-g-college-kanpur",
@@ -14548,7 +14548,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0512-2312262",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-s-r-degree-college-gajpur",
@@ -14559,7 +14559,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "05525-247008",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sant-viragi-baba-mahavidyalaya-srinagar-ghata-mpur-kanpur",
@@ -14570,7 +14570,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "SRINAGAR, GHATA MPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shahid-bhagat-singh-mahavidyalaya-bithoor-kanpur",
@@ -14581,7 +14581,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "BITHOOR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shankaranand-mahavidyalaya-fufuwar-sarsaul-kanpur",
@@ -14592,7 +14592,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "FUFUWAR, SARSAUL",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sheat-group-of-institutions",
@@ -14603,7 +14603,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-7753811341",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shepa-institute-of-computer-science-and-technology",
@@ -14614,7 +14614,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "8957400269",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shivlok-sadhanakaksh-d-college-meharban-singh-ka-purwa-kanpur",
@@ -14625,7 +14625,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "MEHARBAN SINGH KA PURWA",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shri-jagwant-singh-bhadouria-degree-college-amour-kanpur",
@@ -14636,7 +14636,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "AMOUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shri-radhey-krishna-m-d-mahavidyalaya-tiwaripur-sars-aul-kanpur",
@@ -14647,7 +14647,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "TIWARIPUR, SARS AUL",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shyamji-ramji-degree-college-gauri-bhagwantpur-kanpur",
@@ -14658,7 +14658,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "GAURI BHAGWANTPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-smt-kripa-shukla-puttilal-mahavidyalaya-tisti-kanpur",
@@ -14669,7 +14669,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "TISTI",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sonamati-mahavidyalaya-nanamau-marg-billhaur-kanpur-nagar",
@@ -14680,7 +14680,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "NANAMAU MARG, BILLHAUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sri-baba-ananadeswar-mahavidhyalaya-kanpur-dehat",
@@ -14691,7 +14691,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sri-deen-dayal-kushwaha-mahavidyalaya-sambhalpur-kanpur",
@@ -14702,7 +14702,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "SAMBHALPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sri-krishna-shikha-sansthan-ghatampur-kanpur",
@@ -14713,7 +14713,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "GHATAMPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sri-narain-singh-mahavidyalaya-bhitargaon-ghatampur-kanpur",
@@ -14724,7 +14724,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "BHITARGAON, GHATAMPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sri-omar-vaish-vidyapith-l-p-d-mahavidyalaya-kanpur",
@@ -14735,7 +14735,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sri-p-l-yadav-mahavidyalaya-sunversa-kanpur-dehat",
@@ -14746,7 +14746,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "SUNVERSA",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sri-shakti-degree-college-shakhahari-ghatampur-kanpur",
@@ -14757,7 +14757,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "SHAKHAHARI, GHATAMPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sri-thakur-ji-maharaj-mahavidyalaya-bilhaur-kanpur",
@@ -14768,7 +14768,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "BILHAUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-srm-institute-of-science-and-technology-delhi-ncr-campus-modinagar",
@@ -14779,7 +14779,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "1800 889 3496",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-subhash-degree-college-1420-y-block-kidwai-nagar-kanpur",
@@ -14790,7 +14790,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "1420- Y BLOCK, KIDWAI NAGAR",
    "phone": "07233023424",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-suryapal-singh-anusuiya-mahavidyalaya-kanpur-dehat",
@@ -14801,7 +14801,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sw-badan-singh-kushwaha-m-v-makrandpur-kanpur",
@@ -14812,7 +14812,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "MAKRANDPUR",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sw-narendra-singh-mahavidyalaya-gajner-kanpur",
@@ -14823,7 +14823,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "GAJNER",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sam-higginbottom-university-of-agriculture-technology-and-sciences-shuats",
@@ -14834,7 +14834,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0532-2684281",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sampurnanand-sanskrit-university",
@@ -14845,7 +14845,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0542-2204089",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sardar-vallabhbhai-patel-university-of-agriculture-and-technology",
@@ -14856,7 +14856,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0121-2888505",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-school-of-management-sciences-sms-lucknow",
@@ -14867,7 +14867,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0522-2237273",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shambhu-dayal-pg-college",
@@ -14878,7 +14878,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0120-4373329",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sharda-university",
@@ -14889,7 +14889,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-120-4570000",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sharda-university-agra",
@@ -14900,7 +14900,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-120-6879222",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sherwood-educational-group",
@@ -14911,7 +14911,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "9415019810",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shia-p-g-college",
@@ -14922,7 +14922,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0522-2743777",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shiv-nadar-university",
@@ -14933,7 +14933,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-120-7170100",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shobhit-institute-of-engineering-and-technology-shobhit-university-meerut",
@@ -14944,7 +14944,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91 96751 90001",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shri-baldev-pg-college-baragaon",
@@ -14955,7 +14955,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shri-jai-narain-misra-p-g-college-kkc",
@@ -14966,7 +14966,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0522-2635563",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shri-megh-singh-degree-college",
@@ -14977,7 +14977,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shri-ramswaroop-memorial-university-srmu",
@@ -14988,7 +14988,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "18001026004",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shri-siddhi-vinayak-group-of-institutions",
@@ -14999,7 +14999,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-7599471144",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-shyama-prasad-mukherji-government-degree-college",
@@ -15010,7 +15010,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0532-4010882",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-st-andrew-s-college",
@@ -15021,7 +15021,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-8795815610",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-st-john-s-college",
@@ -15032,7 +15032,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-7599080224",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-sunderdeep-group-of-institutions",
@@ -15043,7 +15043,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "1800 833 0080",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-swami-vivekanand-subharti-university",
@@ -15054,7 +15054,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0121-6675090",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-translam-group-of-institutions",
@@ -15065,7 +15065,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-9105555630",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-u-p-rajarshi-tandon-open-university",
@@ -15076,7 +15076,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0532-2447035",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-udai-pratap-autonomous-college",
@@ -15087,7 +15087,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "9935108888",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-unique-institute-of-management-and-technology-modinagar",
@@ -15098,7 +15098,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91-9927424997",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-united-university",
@@ -15109,7 +15109,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "1800-121-8797",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-university-of-allahabad",
@@ -15120,7 +15120,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0532-2461083",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-university-of-lucknow",
@@ -15131,7 +15131,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0522-2740412",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-uttam-group-of-institutions",
@@ -15142,7 +15142,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0562-4064500",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-v-s-s-d-p-g-college-kanpur",
@@ -15153,7 +15153,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "0512-2562613",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-veer-bahadur-singh-government-degree-college-campierganj",
@@ -15164,7 +15164,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-venkateshwara-group-of-institutions-nh-58-meerut-campus",
@@ -15175,7 +15175,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91 8859500707",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
    "id": "c-vidya-university-vidya-knowledge-park",
@@ -15186,7 +15186,7 @@ window.DATA = {
    "segmentKey": "general",
    "locality": "",
    "phone": "+91 9289993030",
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly ai literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   }
  ],
  "social": [
