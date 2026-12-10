@@ -134,13 +134,13 @@ def collect():
 
     university = []
     for c in DATA["calls"]:
-        if not c["district"].startswith(CITY):
+        if not c["district"].startswith(CITY) or c["extra"]:  # extras are not on the university list
             continue
         raw = c["college"]
         name = title_case(re.sub(r"[,.\s]*KANPUR([\s-]*(NAGAR|DEHAT))?\.?\s*$", "", raw, flags=re.I) or raw)
         university.append({
             "name": name + (" *" if BROKEN.search(raw) else ""), "type": c["segment"], "key": c["segmentKey"],
-            "district": c["district"], "phone": c["phone"],
+            "district": c["district"], "phone": c["phone"] + (" ?" if c["phoneNote"] else ""),
         })
     university.sort(key=lambda c: c["name"].lower())
     return colleges, university
@@ -305,7 +305,7 @@ def build_html(colleges, university, pages):
 
     h.append('<section id="university" class="wide"><h1>University-list colleges (call sheet)</h1><p>Colleges in Kanpur Nagar and Dehat from the '
              'CSJM University list. Some also have a profile earlier in this file. * means the name was cut or merged in the source list: '
-             'confirm it on the call.</p><table class="write"><thead><tr><th class="num">#</th><th style="width:100mm">College</th>'
+             'confirm it on the call. ? after a phone number means confirm it.</p><table class="write"><thead><tr><th class="num">#</th><th style="width:100mm">College</th>'
              '<th>Type</th><th style="width:32mm">Phone</th><th style="width:26mm">Called on</th><th style="width:45mm">Outcome / email given</th></tr></thead>')
     for i, c in enumerate(university, 1):
         h.append(f'<tr><td class="num">{i}</td><td>{esc(c["name"])}</td><td>{esc(c["type"])}</td><td>{esc(c["phone"])}</td><td></td><td></td></tr>')

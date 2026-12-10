@@ -43,7 +43,9 @@ Last updated: 2026-12-10.
 | `pdf/DeepSetu_Outreach_Analysis.pdf` | no | Analyst report. Its profiles, drafts and call sheet cover Kanpur and Lucknow; the contacts table covers all cities |
 | `pdf/DeepSetu_College_Email_Directory.pdf` | yes (original) | Source directory from the user |
 | `tools/build_kanpur_pdf.py` | yes | Kanpur team pack to `pdf/DeepSetu_Kanpur_Colleges.pdf` and an `.xlsx` in the root. Needs Microsoft Edge |
-| `kanpur_phones.csv` | no | Office numbers researched for Kanpur colleges that had none, with a trust label; used only by the team pack |
+| `kanpur_phones.csv` | no | Office numbers researched for Kanpur colleges that had none, with a trust label; used by the team pack and the call sheet |
+| `tools/build_send_plan.py` | yes | Best 100 colleges over five days to `DeepSetu_First_Week_Plan.xlsx` (not committed). Skips national institutes |
+| Email setup (checked 10 Dec 2026) | n/a | deepsetuai.in has SPF, a DKIM key (`default`) and DMARC `p=none` with no report address. Send one test and confirm PASS before bulk mailing |
 | `pdf/` | no | All local PDFs, including brochures. Website copies stay in `site/downloads/` |
 
 ## Rebuild
@@ -73,7 +75,7 @@ Pages: `index.html` (dashboard), `contacts.html`, `drafts.html`, `tracker.html`,
 - **Priority and tracker:** top 20 per city, send status, 7-day follow-up reminder (`localStorage` key `ds-send`), CSV export. The rank is a heuristic on college type and address quality.
 - **Social pages:** official accounts linked from college websites; filter and CSV export.
 - **Drafts also give:** follow-up, WhatsApp and Hindi texts (templates in `tools/build_report.py`).
-- **Call sheet:** 444 colleges, script, status, notes, follow-up date. Notes save in the browser (`localStorage` key `ds-calls`) and do not sync between devices. Export CSV for a copy.
+- **Call sheet:** 460 colleges, script, status, notes, follow-up date. Notes save in the browser (`localStorage` key `ds-calls`) and do not sync between devices. Export CSV for a copy.
 - Light and dark theme toggle, saved per device (`ds-theme`).
 
 Rules for editing the site:
@@ -89,7 +91,7 @@ Tests: a jsdom smoke test was run before publishing (16 checks covering dashboar
 ## Current numbers
 
 - 452 emails across 288 institutions in 10 cities (108 free-mail). One draft per institution.
-- 444 colleges on the call sheet; 265 with a phone number.
+- 460 colleges on the call sheet; 289 with a phone number.
 - Social pages for 209 institutions.
 - Kanpur and Lucknow data came first and is the most mixed in quality. The 8 other districts: about 30 to 40 likely buyers each, not every college.
 

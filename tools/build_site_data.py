@@ -150,13 +150,46 @@ for d in districts:
     seg = d["segment"] if d["segment"] in br.CALL_OPEN else "general"
     tmp.append((order[seg], d["institution"], d["city"], seg))
 DISTRICT_PHONE = {d["institution"]: d["phone"] for d in districts}
+
+# Office numbers researched for Kanpur colleges that had none. Where the college is already on the
+# university list (matched by the start of its name there) the number goes on that entry.
+CSJMU_NAME = {
+    "Aastha Institute of Professional Studies": "AASTHA INSTITUTE",
+    "College of Education and Technology, Chaubepur": "COLLEGE OF EDUCATION AND TECHNOLOGY",
+    "D.G. College (Dayanand Girls P.G. College)": "D.G. COLLEGE",
+    "G.S.V. Mahavidyalaya, Semarjhal": "G.S.V. DEGREE",
+    "Juhari Devi Girls P.G. College": "JUHARI DEVI",
+    "Maharana Pratap College of Professional Studies (CSJMU list)": "MAHARANA PRATAP COLLEGE OF PROFESSIONAL",
+    "Pt. Sahdev Prasad Trivedi Mahavidyalaya, Ramaipur": "PT. SAHADEV PRASAD TRIVEDI",
+    "Rooprani Sukhnandan Singh Mahavidyalaya, Naubasta": "ROOP RANI",
+    "Saraswati B.Ed Mahavidyalaya, Rooma": "SARASWATI B.ED. MAHAVIDYALAYA",
+    "Seth Sriniwas Agarwal Institute of Management (CSJMU list)": "SETH SRI NIWAS",
+    "Yashraj Institute of Professional Studies": "YASHRAJ INSTITUTE",
+}
+PHONE_NOTE = {"official": "", "check": "confirm this number", "listing": "from a listing site, confirm"}
+KANPUR_PHONE, PHONE_NOTES, EXTRA = {}, {}, set()
+for r in read_optional("kanpur_phones.csv"):
+    name, prefix = r["institution"], CSJMU_NAME.get(r["institution"])
+    match = [x for x in tmp if prefix and x[2].startswith("Kanpur") and x[1].upper().startswith(prefix)]
+    if match:
+        target = match[0][1]
+        if br.phone_for(target):
+            continue  # the university list already has a number
+    else:
+        target = display_name(name)
+        seg = seg_of(name) if seg_of(name) in br.CALL_OPEN else "general"
+        tmp.append((order[seg], target, "Kanpur Nagar", seg))
+        EXTRA.add(target)
+    KANPUR_PHONE[target] = r["phone"]
+    PHONE_NOTES[target] = PHONE_NOTE[r["trust"]]
 tmp.sort(key=lambda x: (x[0], x[1]))
 for i, (_, name, dist, seg) in enumerate(tmp, 1):
     calls.append({
         "id": "c-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"), "priority": i, "college": name,
         "district": dist, "segment": label(seg), "segmentKey": seg,
         "locality": "" if name in DISTRICT_PHONE else br.locality(name),
-        "phone": DISTRICT_PHONE[name] if name in DISTRICT_PHONE else br.phone_for(name),
+        "phone": DISTRICT_PHONE[name] if name in DISTRICT_PHONE else KANPUR_PHONE.get(name) or br.phone_for(name),
+        "phoneNote": PHONE_NOTES.get(name, ""), "extra": name in EXTRA,
         "script": br.call_script(seg),
     })
 

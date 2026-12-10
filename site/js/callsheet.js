@@ -49,7 +49,8 @@
         h("h2", { text: c.priority + ". " + c.college }),
         h("div", { class: "actions" }, h("span", { class: "badge", text: c.segment }), nameBtn, phoneBtn, scriptBtn)),
       h("p", { class: "meta" }, c.district + (c.locality ? " | " + c.locality : "") + " | ",
-        c.phone ? h("span", { class: "phone", text: c.phone }) : h("span", { text: "phone not found yet" })),
+        c.phone ? h("span", { class: "phone", text: c.phone }) : h("span", { text: "phone not found yet" }),
+        c.phoneNote ? " (" + c.phoneNote + ")" : ""),
       h("div", { class: "call-form" },
         field("Status", sel),
         field("Call date", bind(h("input", { type: "date", value: r.date }), c.id, "date")),
@@ -96,10 +97,10 @@
   q.addEventListener("input", DS.debounce(render, 150));
   $("copy-script").addEventListener("click", function (e) { DS.copy(currentScript(), e.currentTarget, "Copied script"); });
   $("export").addEventListener("click", function () {
-    var head = ["Priority", "College", "District", "Type", "Locality", "Phone", "Status", "Call date", "Spoke to", "Designation", "Official email given", "Follow-up date", "Notes"];
+    var head = ["Priority", "College", "District", "Type", "Locality", "Phone", "Phone note", "Status", "Call date", "Spoke to", "Designation", "Official email given", "Follow-up date", "Notes"];
     DS.downloadCSV("deepsetu-call-sheet.csv", [head].concat(D.calls.map(function (c) {
       var r = store[c.id] || {};
-      return [c.priority, c.college, c.district, c.segment, c.locality, c.phone, r.status || "Not called", r.date || "", r.spoke || "", r.role || "", r.email || "", r.follow || "", r.notes || ""];
+      return [c.priority, c.college, c.district, c.segment, c.locality, c.phone, c.phoneNote, r.status || "Not called", r.date || "", r.spoke || "", r.role || "", r.email || "", r.follow || "", r.notes || ""];
     })));
   });
   $("clear").addEventListener("click", function () {
