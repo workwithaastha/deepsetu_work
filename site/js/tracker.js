@@ -3,7 +3,7 @@
   var h = DS.h, D = window.DATA;
   var $ = function (id) { return document.getElementById(id); };
   var KEY = "ds-send";
-  var STATUSES = ["Not sent", "Sent", "Followed up", "Replied", "Meeting set", "Not interested", "Asked to STOP", "Bounced"];
+  var STATUSES = ["Not sent", "Sent", "Followed up", "Replied", "Meeting set", "Not interested", "Replied NO", "Bounced"];
   var q = $("q"), fCity = $("f-city"), fStatus = $("f-status"), fTop = $("f-top"), fDue = $("f-due"), list = $("list");
 
   var store = {};

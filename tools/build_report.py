@@ -23,8 +23,29 @@ AMBER = colors.HexColor("#fff4dc")
 
 SIGN = ("Warm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n"
         "+91 91319 72687 | hr@deepsetuai.in\n"
-        "Company: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in\n\n"
-        "If you do not wish to receive further emails from us, reply with \"STOP\" and we will remove you.")
+        "Company: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in")
+
+# Every message ends by making a reply effortless; "NO" is the way to opt out.
+REPLY = "A one-word reply is enough: DEMO (we set up a time), LATER (we write next term) or NO (we will not write again)."
+
+# First emails also give the reader something to try, matched to the college type.
+TRY_PROMPT = {
+    "tech": "Make a 30-day AI project plan for a final-year engineering student.",
+    "mgmt": "Show a management student how to use AI to analyse a small company's sales data.",
+    "general": "How can a final-year B.A., B.Sc. or B.Com. student use AI to get a first job?",
+    "women": "How can a final-year woman student use AI to get her first job?",
+    "law": "How can a law student use AI for case research, and what must they check themselves?",
+    "edu": "Plan a lesson for a class of 40 mixed-ability students, using AI.",
+    "agri": "How can an agriculture student use AI to study a crop disease?",
+    "industry": "How can a sugar technology student use AI to monitor a process?",
+    "health": "How can a health sciences student use AI to revise safely?",
+}
+ANY_PROMPT = "Make a 30-day AI learning plan for a final-year student."
+
+
+def closer(seg):
+    return (f'P.S. Try this today in any free AI chat tool: "{TRY_PROMPT.get(seg, ANY_PROMPT)}"\n'
+            "Then ask your students how many of them could actually do it. That gap is what we train for.\n\n" + REPLY)
 
 # institution -> (segment, short descriptor). Segment is inferred from the name only.
 INFO = OrderedDict([
@@ -125,7 +146,7 @@ def tailored_email(name, seg):
     body += ["", "We offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened "
              "through a call, a demo session and a document check.", "",
              "May we set up a free discussion by call or meeting to understand your needs? "
-             "Please share a suitable time. More about us: https://deepsetuai.in", "", SIGN]
+             "Please share a suitable time. More about us: https://deepsetuai.in", "", SIGN, "", closer(seg)]
     return "\n".join(body)
 
 # Short texts used by the website. "{college}" is replaced with the college name.
@@ -135,12 +156,12 @@ TEMPLATES = {
                 "I wrote to you last week about AI and skills training for students and faculty at {college}. "
                 "I understand this is a busy time.\n\n"
                 "Would a 15-minute free discussion be useful? If another person handles training or placement, "
-                "please forward this or share their official email.\n\n" + SIGN,
+                "please forward this or share their official email.\n\n" + SIGN + "\n\nP.S. " + REPLY,
     "whatsapp": "Namaste. This is Astha Shuka, HR Manager, DeepSetu AI Technologies. "
                 "We offer AI, software and skills training for students and faculty at {college}: workshops, "
                 "bootcamps, guest lectures and semester courses.\n"
                 "May we set up a free discussion? Details: https://deepsetuai.in\n"
-                "Reply STOP if you do not want messages from us.",
+                "Reply DEMO, LATER or NO. After NO we will not message again.",
     "hindi": "विषय: {college} के विद्यार्थियों और शिक्षकों के लिए AI एवं कौशल प्रशिक्षण\n\n"
              "आदरणीय महोदय/महोदया,\n\n"
              "DeepSetu AI Technologies की ओर से नमस्कार। हम विद्यार्थियों और कॉलेजों को AI, सॉफ़्टवेयर, क्लाउड, "
@@ -152,7 +173,9 @@ TEMPLATES = {
              "आपकी आवश्यकता समझने के लिए क्या हम एक निःशुल्क चर्चा तय कर सकते हैं? कृपया सुविधाजनक समय बताएँ।\n\n"
              "सादर,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n"
              "+91 91319 72687 | hr@deepsetuai.in\n+91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in\n\n"
-             "यदि आप आगे ईमेल नहीं चाहते, तो \"STOP\" लिखकर उत्तर दें।",
+             "P.S. आज ही किसी भी मुफ़्त AI चैट टूल में यह पूछकर देखें: \"अंतिम वर्ष के विद्यार्थी के लिए 30 दिन की AI सीखने की योजना बनाएँ।\"\n"
+             "फिर अपने विद्यार्थियों से पूछें कि उनमें से कितने यह सच में कर सकते हैं। यही अंतर हम प्रशिक्षण से भरते हैं।\n\n"
+             "बस एक शब्द में उत्तर दें: DEMO (हम समय तय करेंगे), LATER (हम अगले सत्र में लिखेंगे) या NO (हम दोबारा नहीं लिखेंगे)।",
 }
 
 def classify_csjmu(raw):
@@ -310,7 +333,7 @@ def main():
         "<b>Tier 3:</b> personal-mail and unclear-institution contacts. Confirm identity first, or send only a brief introduction.",
         "<b>Tier 4:</b> the CSJMU degree, law, education and women's colleges, using the AI-literacy pitch once emails are found.",
         "<b>Cadence:</b> 20 to 30 emails a day at first, one follow-up after 7 days, then stop. Set up SPF, DKIM and DMARC for deepsetuai.in before sending.",
-        "<b>Compliance:</b> use institutional role addresses where possible, keep the opt-out line, and remove anyone who replies STOP. "
+        "<b>Compliance:</b> use institutional role addresses where possible, keep the opt-out line, and remove anyone who replies NO. "
         "India's DPDP Act 2023 applies to personal data.",
         "<b>Offer:</b> three parts for every college: student seminars, faculty development, and trainer supply. Wording changes by segment.",
     ]:

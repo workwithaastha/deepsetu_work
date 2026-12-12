@@ -183,8 +183,8 @@ thead { display: table-header-group; }
 .meta { color: #333; margin: 0 0 3mm; }
 .tag { border: 1px solid #555; border-radius: 2px; padding: 0 1.5mm; font-size: 8.5pt; white-space: nowrap; }
 .tag.high { background: #111; color: #fff; border-color: #111; }
-.mail { border: 1px solid #999; padding: 4mm 5mm; white-space: pre-wrap; font-size: 9.5pt; line-height: 1.4; }
-.mail.tight { font-size: 8.8pt; line-height: 1.28; padding: 3mm 4mm; }
+.mail { border: 1px solid #999; padding: 4mm 5mm; white-space: pre-wrap; font-size: 9pt; line-height: 1.32; }
+.mail.tight { font-size: 8.4pt; line-height: 1.22; padding: 3mm 4mm; }
 .text { border: 1px solid #999; padding: 4mm 5mm; white-space: pre-wrap; margin-bottom: 4mm; break-inside: avoid; }
 .back { float: right; font-size: 8.5pt; font-weight: 400; }
 """

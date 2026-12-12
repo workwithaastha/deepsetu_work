@@ -88,7 +88,7 @@ def main(start):
                  "Spread the 20 mails over the day. Attach nothing in the first mail.",
                  "Open the college website for any 'medium' address before sending.",
                  "If more than 3 mails bounce in a day, stop and check the addresses.",
-                 "If a college replies STOP, mark it and never mail it again.",
+                 "If a college replies NO, mark it and never mail it again.",
                  "Follow up once, after 7 days, only if there was no reply."]:
         rules.append([line])
     rules.column_dimensions["A"].width = 110
