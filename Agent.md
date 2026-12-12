@@ -87,7 +87,7 @@ Live at https://workwithaastha.github.io/deepsetu_work/ (GitHub Pages, source `m
 |---|---|
 | `index.html` | Counts and brochure downloads |
 | `contacts.html` | Search, filter, sort, copy emails, CSV export |
-| `drafts.html` | Draft per college; copy recipients, subject, body, follow-up, WhatsApp and Hindi text |
+| `drafts.html` | Draft per college; copy recipients, subject, body, follow-up, WhatsApp and Hindi text. **Copy with bold** bolds the college name, bullet headings and "free first discussion" (rules in `js/drafts.js`) |
 | `tracker.html` | Top 20 per city, send status, 7-day follow-up reminder (`localStorage` key `ds-send`) |
 | `call-sheet.html` | 460 colleges, script, status, notes, follow-up date (`ds-calls`). Says when a phone number needs confirming |
 | `social.html` | Official social pages |
