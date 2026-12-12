@@ -144,7 +144,7 @@ Still to do by the user: send a test to a Gmail address and confirm SPF, DKIM an
 - Public hosting chosen after the user was warned that a static site cannot restrict access.
 - No privacy page on the website.
 - Brochure and pamphlets are downloadable from the dashboard.
-- Messages end with a try-it-yourself AI prompt (P.S.) and a one-word reply: DEMO, LATER or NO. NO is the opt-out; keep it in every message. The STOP sentence was removed (12 Dec 2026).
+- Messages end with a warm invitation ("We would love to hear from you as soon as possible. Let's connect...") and, after the signature, one line: reply "No" and we will not write again. Keep that line. (12 Dec 2026)
 - Kanpur pack: for the team only, printer-friendly, with social pages, confidence labels, top 20, drafts, scripts, charts, index, Excel copy and blank follow-up columns.
 - All local PDFs live in `pdf/`.
 - Call-sheet notes are keyed by college name, so rebuilding the list does not move notes to another college.
