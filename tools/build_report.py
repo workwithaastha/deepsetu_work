@@ -25,10 +25,9 @@ SIGN = ("Warm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n"
         "+91 91319 72687 | hr@deepsetuai.in\n"
         "Company: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in")
 
-# Every message invites a reply before the signature, and offers a gentle way to opt out after it.
+# Every message invites a reply before the signature.
 INVITE = ("We would love to hear from you as soon as possible. Let's connect, get to know what your students need, "
           "and explore what we can do together.")
-OPT_OUT = 'If this is not the right time, just reply "No" and we will not write again.'
 
 
 # institution -> (segment, short descriptor). Segment is inferred from the name only.
@@ -130,7 +129,7 @@ def tailored_email(name, seg):
     body += ["", "We offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened "
              "through a call, a demo session and a document check.", "",
              INVITE + " A free first discussion by call or meeting is all it takes. "
-             "More about us: https://deepsetuai.in", "", SIGN, "", OPT_OUT]
+             "More about us: https://deepsetuai.in", "", SIGN]
     return "\n".join(body)
 
 # Short texts used by the website. "{college}" is replaced with the college name.
@@ -140,12 +139,11 @@ TEMPLATES = {
                 "I wrote to you last week about AI and skills training for students and faculty at {college}. "
                 "I understand this is a busy time.\n\n"
                 "If another person handles training or placement, please forward this or share their official email.\n\n"
-                + INVITE + " A 15-minute free discussion is enough to begin.\n\n" + SIGN + "\n\n" + OPT_OUT,
+                + INVITE + " A 15-minute free discussion is enough to begin.\n\n" + SIGN,
     "whatsapp": "Namaste. This is Astha Shuka, HR Manager, DeepSetu AI Technologies. "
                 "We offer AI, software and skills training for students and faculty at {college}: workshops, "
                 "bootcamps, guest lectures and semester courses.\n"
-                "We would love to hear from you soon. Let's connect and know more: https://deepsetuai.in\n"
-                "If not interested, reply No and we will not message again.",
+                "We would love to hear from you soon. Let's connect and know more: https://deepsetuai.in",
     "hindi": "विषय: {college} के विद्यार्थियों और शिक्षकों के लिए AI एवं कौशल प्रशिक्षण\n\n"
              "आदरणीय महोदय/महोदया,\n\n"
              "DeepSetu AI Technologies की ओर से नमस्कार। हम विद्यार्थियों और कॉलेजों को AI, सॉफ़्टवेयर, क्लाउड, "
@@ -157,8 +155,7 @@ TEMPLATES = {
              "हमें आपके उत्तर की प्रतीक्षा रहेगी। आइए जुड़ें, आपके विद्यार्थियों की आवश्यकता समझें और साथ मिलकर आगे बढ़ें। "
              "शुरुआत एक निःशुल्क चर्चा से कर सकते हैं।\n\n"
              "सादर,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n"
-             "+91 91319 72687 | hr@deepsetuai.in\n+91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in\n\n"
-             "यदि अभी उपयुक्त समय न हो, तो बस \"No\" लिखकर उत्तर दें, हम दोबारा नहीं लिखेंगे।",
+             "+91 91319 72687 | hr@deepsetuai.in\n+91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
 }
 
 def classify_csjmu(raw):
@@ -316,7 +313,7 @@ def main():
         "<b>Tier 3:</b> personal-mail and unclear-institution contacts. Confirm identity first, or send only a brief introduction.",
         "<b>Tier 4:</b> the CSJMU degree, law, education and women's colleges, using the AI-literacy pitch once emails are found.",
         "<b>Cadence:</b> 20 to 30 emails a day at first, one follow-up after 7 days, then stop. Set up SPF, DKIM and DMARC for deepsetuai.in before sending.",
-        "<b>Compliance:</b> use institutional role addresses where possible, keep the opt-out line, and remove anyone who replies No. "
+        "<b>Compliance:</b> use institutional role addresses where possible, and remove anyone who asks you to stop. "
         "India's DPDP Act 2023 applies to personal data.",
         "<b>Offer:</b> three parts for every college: student seminars, faculty development, and trainer supply. Wording changes by segment.",
     ]:
