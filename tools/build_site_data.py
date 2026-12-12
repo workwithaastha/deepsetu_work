@@ -56,8 +56,12 @@ def label(seg):
     return br.SEG_LABEL[seg]
 
 
-master = read("outreach_master.csv")
-placement = read("placement_contacts.csv")
+def medical(name):
+    return DISTRICT_SEG.get(name) == "health" or bool(br.MEDICAL.search(name))
+
+
+master = [r for r in read("outreach_master.csv") if not medical(r["institution"])]
+placement = [r for r in read("placement_contacts.csv") if not medical(r["institution"])]
 
 contacts = {}
 for r in master:
@@ -139,7 +143,7 @@ for city in {d["city"] for d in drafts}:
     for i, d in enumerate(ranked, 1):
         d["rank"] = i
 
-csjmu = read("kanpur_csjmu_names.csv")
+csjmu = [r for r in read("kanpur_csjmu_names.csv") if not medical(r["institution_raw"])]
 calls = []
 order = {"tech": 0, "mgmt": 1, "law": 2, "edu": 3, "health": 4, "women": 5, "general": 6}
 tmp = []
@@ -147,6 +151,8 @@ for r in csjmu:
     seg = br.classify_csjmu(r["institution_raw"])
     tmp.append((order[seg], r["institution_raw"], r["district"], seg))
 for d in districts:
+    if medical(d["institution"]):
+        continue
     seg = d["segment"] if d["segment"] in br.CALL_OPEN else "general"
     tmp.append((order[seg], d["institution"], d["city"], seg))
 DISTRICT_PHONE = {d["institution"]: d["phone"] for d in districts}
@@ -195,11 +201,13 @@ for i, (_, name, dist, seg) in enumerate(tmp, 1):
 
 social = {}
 for r in read_optional("social_links.csv"):
+    if medical(r["institution"]):
+        continue
     item = social.setdefault(r["institution"], {"institution": r["institution"], "city": r["city"], "links": []})
     item["links"].append({"platform": r["platform"], "url": r["url"], "check": r["status"] == "check"})
 
 meta = {
-    "social": len(social), "cities": len(({c["city"] for c in contacts.values()} | {d["city"] for d in districts}) - {"Unknown"}),
+    "social": len(social), "cities": len(({c["city"] for c in contacts.values()} | {d["city"] for d in districts if not medical(d["institution"])}) - {"Unknown"}),
     "contacts": len(contacts), "institutions": len({c["institution"] for c in contacts.values()}),
     "personal": sum(1 for c in contacts.values() if c["personal"]),
     "calls": len(calls), "callsWithPhone": sum(1 for c in calls if c["phone"]),

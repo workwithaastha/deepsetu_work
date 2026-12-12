@@ -1,13 +1,13 @@
 window.DATA = {
  "meta": {
-  "social": 209,
+  "social": 198,
   "cities": 10,
-  "contacts": 452,
-  "institutions": 288,
-  "personal": 108,
-  "calls": 460,
-  "callsWithPhone": 289,
-  "drafts": 288,
+  "contacts": 433,
+  "institutions": 272,
+  "personal": 99,
+  "calls": 442,
+  "callsWithPhone": 271,
+  "drafts": 272,
   "noEmail": 13
  },
  "contacts": [
@@ -46,18 +46,6 @@ window.DATA = {
    "sourceUrl": "https://agrapublic.com/contact.html",
    "note": "Published on the college's own website.",
    "segment": "Mixed / group"
-  },
-  {
-   "institution": "Anjali College of Pharmacy and Science",
-   "city": "Agra",
-   "email": "acps.rngi@gmail.com",
-   "role": "general (free-mail)",
-   "personal": true,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "https://acps.net.in/",
-   "note": "Published on the college's own website.",
-   "segment": "Health / paramedical"
   },
   {
    "institution": "Baikunthi Devi Kanya Mahavidyalaya",
@@ -228,18 +216,6 @@ window.DATA = {
    "segment": "Management"
   },
   {
-   "institution": "S.N. Medical College",
-   "city": "Agra",
-   "email": "deansnmc@yahoo.in",
-   "role": "principal",
-   "personal": true,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "https://snmcagra.ac.in/contact-us.php",
-   "note": "Published on the college's own website.",
-   "segment": "Health / paramedical"
-  },
-  {
    "institution": "S.P.C.J. Institute of Commerce, Business Management & Economics, DBRAU",
    "city": "Agra",
    "email": "spcjim_kc@dbrau.ac.in",
@@ -310,18 +286,6 @@ window.DATA = {
    "sourceUrl": "https://bdjainagra.com/",
    "note": "Published on the college's own website.",
    "segment": "Women's / girls' college"
-  },
-  {
-   "institution": "Sri Ram Gopal College of Pharmacy",
-   "city": "Agra",
-   "email": "directorramgopal@gmail.com",
-   "role": "director",
-   "personal": true,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "https://sriramgopalcollege.in/",
-   "note": "Published on the college's own website.",
-   "segment": "Health / paramedical"
   },
   {
    "institution": "St. John's College",
@@ -576,18 +540,6 @@ window.DATA = {
    "segment": "Mixed / group"
   },
   {
-   "institution": "R.K. Group of Institutions (R.K. Institute of Pharmacy)",
-   "city": "Bareilly",
-   "email": "rkinstituteofpharmacy@gmail.com",
-   "role": "general (free-mail)",
-   "personal": true,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "https://www.rkgoi.com/",
-   "note": "Published on the college's own website.",
-   "segment": "Health / paramedical"
-  },
-  {
    "institution": "Rajendra Prasad Post Graduate College, Meerganj",
    "city": "Bareilly",
    "email": "principalrpdcmeerganj@gmail.com",
@@ -624,18 +576,6 @@ window.DATA = {
    "segment": "Mixed / group"
   },
   {
-   "institution": "Rohilkhand Medical College & Hospital",
-   "city": "Bareilly",
-   "email": "info@rmcbareilly.com",
-   "role": "info",
-   "personal": false,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "https://www.rmcbareilly.com/",
-   "note": "Published on the college's own website.",
-   "segment": "Health / paramedical"
-  },
-  {
    "institution": "SRMS College of Engineering & Technology",
    "city": "Bareilly",
    "email": "admission@srms.ac.in",
@@ -670,30 +610,6 @@ window.DATA = {
    "sourceUrl": "https://www.srms.ac.in/cetr/",
    "note": "Published on the college's own website.",
    "segment": "Technical"
-  },
-  {
-   "institution": "SRMS College of Nursing",
-   "city": "Bareilly",
-   "email": "collegeofnursing@srms.ac.in",
-   "role": "office",
-   "personal": false,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "https://www.srms.ac.in/nursing/",
-   "note": "Published on the college's own website.",
-   "segment": "Health / paramedical"
-  },
-  {
-   "institution": "SRMS Institute of Medical Sciences",
-   "city": "Bareilly",
-   "email": "info@srmsims.ac.in",
-   "role": "info",
-   "personal": false,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "https://srms.ac.in/ims/contact-us/",
-   "note": "Published on the college's own website.",
-   "segment": "Health / paramedical"
   },
   {
    "institution": "Shri Siddhi Vinayak Group of Institutions",
@@ -1368,42 +1284,6 @@ window.DATA = {
    "segment": "Mixed / group"
   },
   {
-   "institution": "Santosh Deemed to be University",
-   "city": "Ghaziabad",
-   "email": "admissioncell@santosh.ac.in",
-   "role": "admissions",
-   "personal": false,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "https://www.santosh.ac.in/contact",
-   "note": "Published on the college's own website.",
-   "segment": "Health / paramedical"
-  },
-  {
-   "institution": "Santosh Deemed to be University",
-   "city": "Ghaziabad",
-   "email": "placementcell@santosh.ac.in",
-   "role": "placement",
-   "personal": false,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "https://www.santosh.ac.in/contact",
-   "note": "Published on the college's own website.",
-   "segment": "Health / paramedical"
-  },
-  {
-   "institution": "Santosh Deemed to be University",
-   "city": "Ghaziabad",
-   "email": "registrar@santosh.ac.in",
-   "role": "registrar",
-   "personal": false,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "https://www.santosh.ac.in/contact",
-   "note": "Published on the college's own website.",
-   "segment": "Health / paramedical"
-  },
-  {
    "institution": "Shambhu Dayal (PG) College",
    "city": "Ghaziabad",
    "email": "ssgzb024@yahoo.co.in",
@@ -1450,30 +1330,6 @@ window.DATA = {
    "sourceUrl": "https://vmlgcollege.edu.in/",
    "note": "Published on the college's own website.",
    "segment": "Women's / girls' college"
-  },
-  {
-   "institution": "All India Institute of Medical Sciences (AIIMS) Gorakhpur",
-   "city": "Gorakhpur",
-   "email": "info@aiimsgorakhpur.edu.in",
-   "role": "info",
-   "personal": false,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "https://aiimsgorakhpur.edu.in/249910-2/",
-   "note": "Published on the college's own website.",
-   "segment": "Health / paramedical"
-  },
-  {
-   "institution": "Baba Raghav Das Medical College",
-   "city": "Gorakhpur",
-   "email": "brdmcgkp1969@gmail.com",
-   "role": "general (free-mail)",
-   "personal": true,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "https://brdmc.ac.in/",
-   "note": "Published on the college's own website.",
-   "segment": "Health / paramedical"
   },
   {
    "institution": "Buddha Degree College, GIDA",
@@ -1726,30 +1582,6 @@ window.DATA = {
    "sourceUrl": "https://pharmacy.mgug.ac.in/",
    "note": "From the college site, but not read directly; compare by eye.",
    "segment": "Mixed / group"
-  },
-  {
-   "institution": "Mahayogi Guru Gorakhnath AYUSH University",
-   "city": "Gorakhpur",
-   "email": "registrarmggau@gmail.com",
-   "role": "general (free-mail)",
-   "personal": true,
-   "confidence": "medium",
-   "source": "official website",
-   "sourceUrl": "https://www.mggaugkp.ac.in/Contactus.aspx",
-   "note": "From the college site, but not read directly; compare by eye.",
-   "segment": "Health / paramedical"
-  },
-  {
-   "institution": "Mahayogi Guru Gorakhnath AYUSH University",
-   "city": "Gorakhpur",
-   "email": "vc@mggaugkp.ac.in",
-   "role": "office",
-   "personal": false,
-   "confidence": "medium",
-   "source": "official website",
-   "sourceUrl": "https://www.mggaugkp.ac.in/Contactus.aspx",
-   "note": "From the college site, but not read directly; compare by eye.",
-   "segment": "Health / paramedical"
   },
   {
    "institution": "NIELIT Gorakhpur",
@@ -2590,18 +2422,6 @@ window.DATA = {
    "sourceUrl": "https://www.collegedekho.com/colleges/sn-sen-balika-vidyalaya-post-graduate-college",
    "note": "Two different websites listed; landline 0512-2312262",
    "segment": "Women's / girls' college"
-  },
-  {
-   "institution": "SAAII College of Medical Science and Technology, Chaubepur",
-   "city": "Kanpur",
-   "email": "saaiicollege@gmail.com",
-   "role": "general (free-mail)",
-   "personal": true,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "http://www.scmt.ac.in",
-   "note": "Published on the college's own website.",
-   "segment": "Technical"
   },
   {
    "institution": "Saraswati B.Ed Mahavidyalaya, Rooma",
@@ -3648,18 +3468,6 @@ window.DATA = {
    "segment": "Women's / girls' college"
   },
   {
-   "institution": "LLRM Medical College",
-   "city": "Meerut",
-   "email": "principalllrm@gmail.com",
-   "role": "principal",
-   "personal": true,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "https://www.llrmmedicalcollege.edu.in/about-us",
-   "note": "Published on the college's own website.",
-   "segment": "Health / paramedical"
-  },
-  {
    "institution": "Mahaveer University",
    "city": "Meerut",
    "email": "info@mepedu.in",
@@ -4284,18 +4092,6 @@ window.DATA = {
    "segment": "Mixed / group"
   },
   {
-   "institution": "I.T.S Dental College, Hospital and Research Centre",
-   "city": "Noida",
-   "email": "dental.gn@its.edu.in",
-   "role": "main contact",
-   "personal": false,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "https://www.itsdentalcollege.edu.in/",
-   "note": "Published on the college's own website.",
-   "segment": "Health / paramedical"
-  },
-  {
    "institution": "I.T.S Engineering College",
    "city": "Noida",
    "email": "admission.ec@its.edu.in",
@@ -4812,18 +4608,6 @@ window.DATA = {
    "segment": "Mixed / group"
   },
   {
-   "institution": "Motilal Nehru Medical College",
-   "city": "Prayagraj",
-   "email": "mlnmc1961@gmail.com",
-   "role": "general (free-mail)",
-   "personal": true,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "https://mlnmc.edu.in/",
-   "note": "Published on the college's own website.",
-   "segment": "Health / paramedical"
-  },
-  {
    "institution": "Motilal Nehru National Institute of Technology (MNNIT) Allahabad",
    "city": "Prayagraj",
    "email": "pa-director@mnnit.ac.in",
@@ -5158,18 +4942,6 @@ window.DATA = {
    "sourceUrl": "https://www.hcpgcollege.edu.in/",
    "note": "Published on the college's own website.",
    "segment": "General / arts-science-commerce"
-  },
-  {
-   "institution": "Heritage Institute of Medical Sciences",
-   "city": "Varanasi",
-   "email": "info@heritageims.com",
-   "role": "info",
-   "personal": false,
-   "confidence": "high",
-   "source": "official website",
-   "sourceUrl": "https://heritageims.edu.in/",
-   "note": "Published on the college's own website.",
-   "segment": "Health / paramedical"
   },
   {
    "institution": "Indian Institute of Handloom Technology, Varanasi",
@@ -5544,7 +5316,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nLegal education is starting to use AI for research, drafting and case analysis.\n\nFor Aditya College of Law, Etmadpur, we would like to offer:\n- Student seminars: AI for legal research and drafting, with the limits and ethics of using it.\n- Faculty development: AI tools for teaching, case preparation and academic writing.\n- Career readiness: AI and digital skills for law graduates entering practice.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 3,
    "why": "specialised college, seen on college website",
-   "rank": 19
+   "rank": 17
   },
   {
    "id": "d-agra-college",
@@ -5577,22 +5349,6 @@ window.DATA = {
    "score": 6,
    "why": "management or multi-course, seen on college website",
    "rank": 9
-  },
-  {
-   "id": "d-anjali-college-of-pharmacy-and-science",
-   "institution": "Anjali College of Pharmacy and Science",
-   "name": "Anjali College of Pharmacy and Science",
-   "city": "Agra",
-   "segment": "Health / paramedical",
-   "to": [
-    "acps.rngi@gmail.com"
-   ],
-   "hasPersonal": true,
-   "subject": "AI and skills training for students and faculty at Anjali College of Pharmacy and Science",
-   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nAI and data tools are increasingly part of health and allied-science training.\n\nFor Anjali College of Pharmacy and Science, we would like to offer:\n- Student seminars: AI in health and allied sciences, with practical examples.\n- Faculty development: AI tools for teaching and documentation.\n- Career readiness: digital and AI skills for allied-health graduates.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
-   "score": 3,
-   "why": "specialised college, seen on college website",
-   "rank": 20
   },
   {
    "id": "d-baikunthi-devi-kanya-mahavidyalaya",
@@ -5707,7 +5463,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor R.B. (P.G.) College, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 16
+   "rank": 14
   },
   {
    "id": "d-raja-balwant-singh-management-technical-campus-rbsmtc",
@@ -5727,22 +5483,6 @@ window.DATA = {
    "score": 10,
    "why": "management or multi-course, official domain email, seen on college website, decision-maker or placement address",
    "rank": 1
-  },
-  {
-   "id": "d-s-n-medical-college",
-   "institution": "S.N. Medical College",
-   "name": "S.N. Medical College",
-   "city": "Agra",
-   "segment": "Health / paramedical",
-   "to": [
-    "deansnmc@yahoo.in"
-   ],
-   "hasPersonal": true,
-   "subject": "AI and skills training for students and faculty at S.N. Medical College",
-   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nAI and data tools are increasingly part of health and allied-science training.\n\nFor S.N. Medical College, we would like to offer:\n- Student seminars: AI in health and allied sciences, with practical examples.\n- Faculty development: AI tools for teaching and documentation.\n- Career readiness: digital and AI skills for allied-health graduates.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
-   "score": 5,
-   "why": "specialised college, seen on college website, decision-maker or placement address",
-   "rank": 14
   },
   {
    "id": "d-s-p-c-j-institute-of-commerce-business-management-economics-dbrau",
@@ -5808,22 +5548,6 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nWe run practical, beginner-friendly AI sessions that help every student, whatever her stream.\n\nFor Smt. B.D. Jain Girls P.G. College, we would like to offer:\n- Student seminars: AI literacy and digital skills for study and careers, with no coding background needed.\n- Faculty development: AI tools for planning lessons and supporting research.\n- Career readiness: employability-focused sessions on AI at work.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 17
-  },
-  {
-   "id": "d-sri-ram-gopal-college-of-pharmacy",
-   "institution": "Sri Ram Gopal College of Pharmacy",
-   "name": "Sri Ram Gopal College of Pharmacy",
-   "city": "Agra",
-   "segment": "Health / paramedical",
-   "to": [
-    "directorramgopal@gmail.com"
-   ],
-   "hasPersonal": true,
-   "subject": "AI and skills training for students and faculty at Sri Ram Gopal College of Pharmacy",
-   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nAI and data tools are increasingly part of health and allied-science training.\n\nFor Sri Ram Gopal College of Pharmacy, we would like to offer:\n- Student seminars: AI in health and allied sciences, with practical examples.\n- Faculty development: AI tools for teaching and documentation.\n- Career readiness: digital and AI skills for allied-health graduates.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
-   "score": 5,
-   "why": "specialised college, seen on college website, decision-maker or placement address",
    "rank": 15
   },
   {
@@ -5840,7 +5564,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor St. John's College, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 18
+   "rank": 16
   },
   {
    "id": "d-uttam-group-of-institutions",
@@ -5888,7 +5612,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Bareilly College, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, decision-maker or placement address",
-   "rank": 20
+   "rank": 17
   },
   {
    "id": "d-bareilly-international-university",
@@ -5936,7 +5660,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Dr. Ram Manohar Lohia Government Degree College, Aonla, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 21
+   "rank": 18
   },
   {
    "id": "d-future-university",
@@ -6058,22 +5782,6 @@ window.DATA = {
    "rank": 10
   },
   {
-   "id": "d-r-k-group-of-institutions-r-k-institute-of-pharmacy",
-   "institution": "R.K. Group of Institutions (R.K. Institute of Pharmacy)",
-   "name": "R.K. Group of Institutions (R.K. Institute of Pharmacy)",
-   "city": "Bareilly",
-   "segment": "Health / paramedical",
-   "to": [
-    "rkinstituteofpharmacy@gmail.com"
-   ],
-   "hasPersonal": true,
-   "subject": "AI and skills training for students and faculty at R.K. Group of Institutions (R.K. Institute of Pharmacy)",
-   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nAI and data tools are increasingly part of health and allied-science training.\n\nFor R.K. Group of Institutions (R.K. Institute of Pharmacy), we would like to offer:\n- Student seminars: AI in health and allied sciences, with practical examples.\n- Faculty development: AI tools for teaching and documentation.\n- Career readiness: digital and AI skills for allied-health graduates.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
-   "score": 3,
-   "why": "specialised college, seen on college website",
-   "rank": 22
-  },
-  {
    "id": "d-rajendra-prasad-post-graduate-college-meerganj",
    "institution": "Rajendra Prasad Post Graduate College, Meerganj",
    "name": "Rajendra Prasad Post Graduate College, Meerganj",
@@ -6122,22 +5830,6 @@ window.DATA = {
    "rank": 11
   },
   {
-   "id": "d-rohilkhand-medical-college-hospital",
-   "institution": "Rohilkhand Medical College & Hospital",
-   "name": "Rohilkhand Medical College & Hospital",
-   "city": "Bareilly",
-   "segment": "Health / paramedical",
-   "to": [
-    "info@rmcbareilly.com"
-   ],
-   "hasPersonal": false,
-   "subject": "AI and skills training for students and faculty at Rohilkhand Medical College & Hospital",
-   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nAI and data tools are increasingly part of health and allied-science training.\n\nFor Rohilkhand Medical College & Hospital, we would like to offer:\n- Student seminars: AI in health and allied sciences, with practical examples.\n- Faculty development: AI tools for teaching and documentation.\n- Career readiness: digital and AI skills for allied-health graduates.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
-   "score": 5,
-   "why": "specialised college, official domain email, seen on college website",
-   "rank": 17
-  },
-  {
    "id": "d-srms-college-of-engineering-technology",
    "institution": "SRMS College of Engineering & Technology",
    "name": "SRMS College of Engineering & Technology",
@@ -6169,38 +5861,6 @@ window.DATA = {
    "score": 9,
    "why": "technical college, official domain email, seen on college website",
    "rank": 3
-  },
-  {
-   "id": "d-srms-college-of-nursing",
-   "institution": "SRMS College of Nursing",
-   "name": "SRMS College of Nursing",
-   "city": "Bareilly",
-   "segment": "Health / paramedical",
-   "to": [
-    "collegeofnursing@srms.ac.in"
-   ],
-   "hasPersonal": false,
-   "subject": "AI and skills training for students and faculty at SRMS College of Nursing",
-   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nAI and data tools are increasingly part of health and allied-science training.\n\nFor SRMS College of Nursing, we would like to offer:\n- Student seminars: AI in health and allied sciences, with practical examples.\n- Faculty development: AI tools for teaching and documentation.\n- Career readiness: digital and AI skills for allied-health graduates.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
-   "score": 5,
-   "why": "specialised college, official domain email, seen on college website",
-   "rank": 18
-  },
-  {
-   "id": "d-srms-institute-of-medical-sciences",
-   "institution": "SRMS Institute of Medical Sciences",
-   "name": "SRMS Institute of Medical Sciences",
-   "city": "Bareilly",
-   "segment": "Health / paramedical",
-   "to": [
-    "info@srmsims.ac.in"
-   ],
-   "hasPersonal": false,
-   "subject": "AI and skills training for students and faculty at SRMS Institute of Medical Sciences",
-   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nAI and data tools are increasingly part of health and allied-science training.\n\nFor SRMS Institute of Medical Sciences, we would like to offer:\n- Student seminars: AI in health and allied sciences, with practical examples.\n- Faculty development: AI tools for teaching and documentation.\n- Career readiness: digital and AI skills for allied-health graduates.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
-   "score": 5,
-   "why": "specialised college, official domain email, seen on college website",
-   "rank": 19
   },
   {
    "id": "d-shri-siddhi-vinayak-group-of-institutions",
@@ -6384,7 +6044,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nYour institutions serve a range of streams, and AI skills now matter for technical and non-technical students alike.\n\nFor I.T.S Mohan Nagar UG Campus, we would like to offer:\n- Student programmes: advanced AI, software and cloud tracks for technical streams, and AI literacy sessions for the rest.\n- Faculty development: AI-assisted teaching and research methods across departments.\n- Trainer support: industry trainers placed with your campuses for a term or a semester.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "management or multi-course, official domain email",
-   "rank": 28
+   "rank": 27
   },
   {
    "id": "d-iamr-group-of-institutions-institute-of-advanced-management-and-research",
@@ -6485,7 +6145,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nYour institutions serve a range of streams, and AI skills now matter for technical and non-technical students alike.\n\nFor Institute of Management Education (IME), Sahibabad, we would like to offer:\n- Student programmes: advanced AI, software and cloud tracks for technical streams, and AI literacy sessions for the rest.\n- Faculty development: AI-assisted teaching and research methods across departments.\n- Trainer support: industry trainers placed with your campuses for a term or a semester.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "management or multi-course, official domain email",
-   "rank": 29
+   "rank": 28
   },
   {
    "id": "d-institute-of-management-studies-ims-ghaziabad",
@@ -6586,7 +6246,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Lajpat Rai (PG) College, Sahibabad, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "degree college, official domain email, seen on college website",
-   "rank": 30
+   "rank": 29
   },
   {
    "id": "d-m-m-h-college-ghaziabad",
@@ -6619,7 +6279,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Manyavar Kanshiram Government Degree College, Ghaziabad, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "degree college, official domain email, seen on college website",
-   "rank": 31
+   "rank": 30
   },
   {
    "id": "d-mewar-institute-of-management-vasundhara",
@@ -6651,7 +6311,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Multanimal Modi College, Modinagar, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "degree college, official domain email, seen on college website",
-   "rank": 32
+   "rank": 31
   },
   {
    "id": "d-nitra-technical-campus",
@@ -6724,24 +6384,6 @@ window.DATA = {
    "rank": 8
   },
   {
-   "id": "d-santosh-deemed-to-be-university",
-   "institution": "Santosh Deemed to be University",
-   "name": "Santosh Deemed to be University",
-   "city": "Ghaziabad",
-   "segment": "Health / paramedical",
-   "to": [
-    "admissioncell@santosh.ac.in",
-    "registrar@santosh.ac.in",
-    "placementcell@santosh.ac.in"
-   ],
-   "hasPersonal": false,
-   "subject": "AI and skills training for students and faculty at Santosh Deemed to be University",
-   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nAI and data tools are increasingly part of health and allied-science training.\n\nFor Santosh Deemed to be University, we would like to offer:\n- Student seminars: AI in health and allied sciences, with practical examples.\n- Faculty development: AI tools for teaching and documentation.\n- Career readiness: digital and AI skills for allied-health graduates.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
-   "score": 7,
-   "why": "specialised college, official domain email, seen on college website, decision-maker or placement address",
-   "rank": 27
-  },
-  {
    "id": "d-shambhu-dayal-pg-college",
    "institution": "Shambhu Dayal (PG) College",
    "name": "Shambhu Dayal (PG) College",
@@ -6755,7 +6397,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Shambhu Dayal (PG) College, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "degree college, official domain email, seen on college website",
-   "rank": 33
+   "rank": 32
   },
   {
    "id": "d-sunderdeep-group-of-institutions",
@@ -6787,7 +6429,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nYour institutions serve a range of streams, and AI skills now matter for technical and non-technical students alike.\n\nFor Unique Institute of Management and Technology, Modinagar, we would like to offer:\n- Student programmes: advanced AI, software and cloud tracks for technical streams, and AI literacy sessions for the rest.\n- Faculty development: AI-assisted teaching and research methods across departments.\n- Trainer support: industry trainers placed with your campuses for a term or a semester.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "management or multi-course, seen on college website",
-   "rank": 34
+   "rank": 33
   },
   {
    "id": "d-vidyavati-mukand-lal-girls-pg-college",
@@ -6803,39 +6445,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nWe run practical, beginner-friendly AI sessions that help every student, whatever her stream.\n\nFor Vidyavati Mukand Lal Girls (PG) College, we would like to offer:\n- Student seminars: AI literacy and digital skills for study and careers, with no coding background needed.\n- Faculty development: AI tools for planning lessons and supporting research.\n- Career readiness: employability-focused sessions on AI at work.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 35
-  },
-  {
-   "id": "d-all-india-institute-of-medical-sciences-aiims-gorakhpur",
-   "institution": "All India Institute of Medical Sciences (AIIMS) Gorakhpur",
-   "name": "All India Institute of Medical Sciences (AIIMS) Gorakhpur",
-   "city": "Gorakhpur",
-   "segment": "Health / paramedical",
-   "to": [
-    "info@aiimsgorakhpur.edu.in"
-   ],
-   "hasPersonal": false,
-   "subject": "AI and skills training for students and faculty at All India Institute of Medical Sciences (AIIMS) Gorakhpur",
-   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nAI and data tools are increasingly part of health and allied-science training.\n\nFor All India Institute of Medical Sciences (AIIMS) Gorakhpur, we would like to offer:\n- Student seminars: AI in health and allied sciences, with practical examples.\n- Faculty development: AI tools for teaching and documentation.\n- Career readiness: digital and AI skills for allied-health graduates.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
-   "score": 5,
-   "why": "specialised college, official domain email, seen on college website",
-   "rank": 14
-  },
-  {
-   "id": "d-baba-raghav-das-medical-college",
-   "institution": "Baba Raghav Das Medical College",
-   "name": "Baba Raghav Das Medical College",
-   "city": "Gorakhpur",
-   "segment": "Health / paramedical",
-   "to": [
-    "brdmcgkp1969@gmail.com"
-   ],
-   "hasPersonal": true,
-   "subject": "AI and skills training for students and faculty at Baba Raghav Das Medical College",
-   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nAI and data tools are increasingly part of health and allied-science training.\n\nFor Baba Raghav Das Medical College, we would like to offer:\n- Student seminars: AI in health and allied sciences, with practical examples.\n- Faculty development: AI tools for teaching and documentation.\n- Career readiness: digital and AI skills for allied-health graduates.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
-   "score": 3,
-   "why": "specialised college, seen on college website",
-   "rank": 21
+   "rank": 34
   },
   {
    "id": "d-buddha-degree-college-gida",
@@ -6901,7 +6511,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Digvijai Nath P.G. College, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 16
+   "rank": 15
   },
   {
    "id": "d-institute-of-technology-and-management-itm-gida",
@@ -7000,7 +6610,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nYour institutions serve a range of streams, and AI skills now matter for technical and non-technical students alike.\n\nFor Maharana Pratap Mahavidyalaya, Jungle Dhusar, we would like to offer:\n- Student programmes: advanced AI, software and cloud tracks for technical streams, and AI literacy sessions for the rest.\n- Faculty development: AI-assisted teaching and research methods across departments.\n- Trainer support: industry trainers placed with your campuses for a term or a semester.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "management or multi-course",
-   "rank": 17
+   "rank": 16
   },
   {
    "id": "d-mahatma-gandhi-p-g-college",
@@ -7039,23 +6649,6 @@ window.DATA = {
    "rank": 9
   },
   {
-   "id": "d-mahayogi-guru-gorakhnath-ayush-university",
-   "institution": "Mahayogi Guru Gorakhnath AYUSH University",
-   "name": "Mahayogi Guru Gorakhnath AYUSH University",
-   "city": "Gorakhpur",
-   "segment": "Health / paramedical",
-   "to": [
-    "registrarmggau@gmail.com",
-    "vc@mggaugkp.ac.in"
-   ],
-   "hasPersonal": true,
-   "subject": "AI and skills training for students and faculty at Mahayogi Guru Gorakhnath AYUSH University",
-   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nAI and data tools are increasingly part of health and allied-science training.\n\nFor Mahayogi Guru Gorakhnath AYUSH University, we would like to offer:\n- Student seminars: AI in health and allied sciences, with practical examples.\n- Faculty development: AI tools for teaching and documentation.\n- Career readiness: digital and AI skills for allied-health graduates.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
-   "score": 3,
-   "why": "specialised college, official domain email",
-   "rank": 22
-  },
-  {
    "id": "d-nielit-gorakhpur",
    "institution": "NIELIT Gorakhpur",
    "name": "NIELIT Gorakhpur",
@@ -7085,7 +6678,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor National P.G. College, Barhalganj, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 18
+   "rank": 17
   },
   {
    "id": "d-pt-hari-sahay-p-g-college-jaiti",
@@ -7101,7 +6694,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Pt. Hari Sahay P.G. College, Jaiti, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 19
+   "rank": 18
   },
   {
    "id": "d-royal-institute-of-hotel-management",
@@ -7133,7 +6726,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor S.R. Degree College, Gajpur, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 20
+   "rank": 19
   },
   {
    "id": "d-st-andrew-s-college",
@@ -7165,7 +6758,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nMany technical institutes already teach the fundamentals; the gap we see is hands-on, current practice in AI and cloud.\n\nFor Suyash Institute of Information Technology, we would like to offer:\n- Student bootcamps: applied AI and machine learning, generative-AI tooling, cloud and DevOps, with project work.\n- Faculty development: teaching with AI tools, curriculum updates and lab design for AI subjects.\n- Trainer support: industry trainers for labs, placement-preparation tracks and certification prep.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 5,
    "why": "technical college",
-   "rank": 15
+   "rank": 14
   },
   {
    "id": "d-allenhouse-institute-of-technology",
@@ -7217,7 +6810,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Armapur P.G. College, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, official domain email",
-   "rank": 31
+   "rank": 30
   },
   {
    "id": "d-axis-colleges",
@@ -7252,7 +6845,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Bhagwanti Education Centre Degree College, Mandhana, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "degree college, official domain email, seen on college website",
-   "rank": 17
+   "rank": 16
   },
   {
    "id": "d-brahmanand-college",
@@ -7268,7 +6861,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Brahmanand College, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 2,
    "why": "degree college",
-   "rank": 44
+   "rank": 43
   },
   {
    "id": "d-csa-university-of-agriculture-technology",
@@ -7285,7 +6878,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nAI and data tools are changing how agriculture and allied technology are taught and practised.\n\nFor CSA University of Agriculture & Technology, we would like to offer:\n- Student seminars: AI in agri-tech, with examples in crop monitoring, weather and supply-chain data.\n- Faculty development: using AI tools for research writing, data analysis and teaching.\n- Trainer support: short practical modules your departments can fold into existing programmes.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 2,
    "why": "degree college",
-   "rank": 45
+   "rank": 44
   },
   {
    "id": "d-csjm-university-csjmu",
@@ -7302,7 +6895,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor CSJM University (CSJMU), we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, official domain email",
-   "rank": 32
+   "rank": 31
   },
   {
    "id": "d-capt-sukhwasi-singh-smarak-janta-mahavidyalaya-ghatampur",
@@ -7318,7 +6911,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Capt. Sukhwasi Singh Smarak Janta Mahavidyalaya, Ghatampur, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 33
+   "rank": 32
   },
   {
    "id": "d-christ-church-college-kanpur",
@@ -7336,7 +6929,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Christ Church College, Kanpur, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "degree college, official domain email, decision-maker or placement address",
-   "rank": 18
+   "rank": 17
   },
   {
    "id": "d-college-of-education-and-technology-chaubepur",
@@ -7368,7 +6961,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor D.B.S. College, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 34
+   "rank": 33
   },
   {
    "id": "d-d-g-college-dayanand-girls-p-g-college",
@@ -7384,7 +6977,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nWe run practical, beginner-friendly AI sessions that help every student, whatever her stream.\n\nFor D.G. College (Dayanand Girls P.G. College), we would like to offer:\n- Student seminars: AI literacy and digital skills for study and careers, with no coding background needed.\n- Faculty development: AI tools for planning lessons and supporting research.\n- Career readiness: employability-focused sessions on AI at work.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, official domain email",
-   "rank": 35
+   "rank": 34
   },
   {
    "id": "d-dayanand-academy-of-management-studies-dams",
@@ -7400,7 +6993,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nManagement graduates are now expected to use AI for analysis, marketing and decisions, not just to know about it.\n\nFor Dayanand Academy of Management Studies (DAMS), we would like to offer:\n- Student workshops: AI for business analytics, marketing and HR, plus practical use of generative-AI tools.\n- Faculty development: bringing AI case studies and data-driven tools into management courses.\n- Placement support: AI-skilled profiles for recruiters, with resume and interview preparation.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "management or multi-course, official domain email",
-   "rank": 19
+   "rank": 18
   },
   {
    "id": "d-dayanand-danku-paraga-gyan-uday-mahavidyalaya",
@@ -7416,7 +7009,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Dayanand Danku Paraga Gyan Uday Mahavidyalaya, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "degree college, official domain email, seen on college website",
-   "rank": 20
+   "rank": 19
   },
   {
    "id": "d-dr-virendra-swarup-institute-of-professional-studies",
@@ -7432,7 +7025,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nManagement graduates are now expected to use AI for analysis, marketing and decisions, not just to know about it.\n\nFor Dr. Virendra Swarup Institute of Professional Studies, we would like to offer:\n- Student workshops: AI for business analytics, marketing and HR, plus practical use of generative-AI tools.\n- Faculty development: bringing AI case studies and data-driven tools into management courses.\n- Placement support: AI-skilled profiles for recruiters, with resume and interview preparation.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "management or multi-course",
-   "rank": 36
+   "rank": 35
   },
   {
    "id": "d-g-s-v-mahavidyalaya-semarjhal",
@@ -7448,7 +7041,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor G.S.V. Mahavidyalaya, Semarjhal, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "degree college, official domain email, seen on college website",
-   "rank": 21
+   "rank": 20
   },
   {
    "id": "d-guru-nanak-girls-p-g-college",
@@ -7464,7 +7057,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nWe run practical, beginner-friendly AI sessions that help every student, whatever her stream.\n\nFor Guru Nanak Girls P.G. College, we would like to offer:\n- Student seminars: AI literacy and digital skills for study and careers, with no coding background needed.\n- Faculty development: AI tools for planning lessons and supporting research.\n- Career readiness: employability-focused sessions on AI at work.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 2,
    "why": "degree college",
-   "rank": 46
+   "rank": 45
   },
   {
    "id": "d-harcourt-butler-technical-university-hbtu",
@@ -7518,7 +7111,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nWe would like to understand your programmes and see where AI skills could help your students and staff.\n\nFor JEF, we would like to offer:\n- Student seminars: AI literacy for any stream, with an advanced track where there is technical interest.\n- Faculty development: using AI tools in teaching, assessment and research.\n- Trainer support: industry trainers for short or semester-long modules.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "degree college, official domain email, decision-maker or placement address",
-   "rank": 22
+   "rank": 21
   },
   {
    "id": "d-jagran-college-of-arts-science-and-commerce",
@@ -7534,7 +7127,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Jagran College of Arts Science and Commerce, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 37
+   "rank": 36
   },
   {
    "id": "d-kanpur-institute-of-technology-kit",
@@ -7567,7 +7160,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Maharana Pratap College for Teachers Training, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 38
+   "rank": 37
   },
   {
    "id": "d-maharana-pratap-college-of-professional-studies-csjmu-list",
@@ -7583,7 +7176,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nManagement graduates are now expected to use AI for analysis, marketing and decisions, not just to know about it.\n\nFor Maharana Pratap College of Professional Studies, we would like to offer:\n- Student workshops: AI for business analytics, marketing and HR, plus practical use of generative-AI tools.\n- Faculty development: bringing AI case studies and data-driven tools into management courses.\n- Placement support: AI-skilled profiles for recruiters, with resume and interview preparation.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "management or multi-course, official domain email",
-   "rank": 23
+   "rank": 22
   },
   {
    "id": "d-maharana-pratap-group-of-institutions-mpgi",
@@ -7635,7 +7228,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nProcess industries are adopting data and AI tools, and graduates who can use them stand out.\n\nFor National Sugar Institute (NSI), we would like to offer:\n- Student seminars: AI and data analytics for process and industrial settings.\n- Faculty development: AI tools for research, documentation and teaching.\n- Trainer support: short, practical modules aligned to your programmes.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "degree college, official domain email, decision-maker or placement address",
-   "rank": 24
+   "rank": 23
   },
   {
    "id": "d-oxford-model-institute-of-advance-studies",
@@ -7651,7 +7244,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Oxford Model Institute of Advance Studies, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "degree college, official domain email, seen on college website",
-   "rank": 25
+   "rank": 24
   },
   {
    "id": "d-p-p-n-p-g-college",
@@ -7718,7 +7311,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Pujya Bhaurao Devras P.G. College, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 39
+   "rank": 38
   },
   {
    "id": "d-rama-university-kanpur",
@@ -7752,7 +7345,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Rooprani Sukhnandan Singh Mahavidyalaya, Naubasta, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "degree college, official domain email, seen on college website",
-   "rank": 26
+   "rank": 25
   },
   {
    "id": "d-s-n-sen-b-v-p-g-college",
@@ -7768,23 +7361,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nWe run practical, beginner-friendly AI sessions that help every student, whatever her stream.\n\nFor S.N. Sen B.V. P.G. College, we would like to offer:\n- Student seminars: AI literacy and digital skills for study and careers, with no coding background needed.\n- Faculty development: AI tools for planning lessons and supporting research.\n- Career readiness: employability-focused sessions on AI at work.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, official domain email",
-   "rank": 40
-  },
-  {
-   "id": "d-saaii-college-of-medical-science-and-technology-chaubepur",
-   "institution": "SAAII College of Medical Science and Technology, Chaubepur",
-   "name": "SAAII College of Medical Science and Technology, Chaubepur",
-   "city": "Kanpur",
-   "segment": "Technical",
-   "to": [
-    "saaiicollege@gmail.com"
-   ],
-   "hasPersonal": true,
-   "subject": "AI and skills training for students and faculty at SAAII College of Medical Science and Technology, Chaubepur",
-   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nMany technical institutes already teach the fundamentals; the gap we see is hands-on, current practice in AI and cloud.\n\nFor SAAII College of Medical Science and Technology, Chaubepur, we would like to offer:\n- Student bootcamps: applied AI and machine learning, generative-AI tooling, cloud and DevOps, with project work.\n- Faculty development: teaching with AI tools, curriculum updates and lab design for AI subjects.\n- Trainer support: industry trainers for labs, placement-preparation tracks and certification prep.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
-   "score": 7,
-   "why": "technical college, seen on college website",
-   "rank": 16
+   "rank": 39
   },
   {
    "id": "d-saraswati-b-ed-mahavidyalaya-rooma",
@@ -7801,7 +7378,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Saraswati B.Ed Mahavidyalaya, Rooma, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 41
+   "rank": 40
   },
   {
    "id": "d-saraswati-mahila-mahavidyalaya-vijay-nagar",
@@ -7817,7 +7394,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nWe run practical, beginner-friendly AI sessions that help every student, whatever her stream.\n\nFor Saraswati Mahila Mahavidyalaya, Vijay Nagar, we would like to offer:\n- Student seminars: AI literacy and digital skills for study and careers, with no coding background needed.\n- Faculty development: AI tools for planning lessons and supporting research.\n- Career readiness: employability-focused sessions on AI at work.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "degree college, official domain email, seen on college website",
-   "rank": 27
+   "rank": 26
   },
   {
    "id": "d-seth-sriniwas-agarwal-institute-of-management-csjmu-list",
@@ -7833,7 +7410,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nManagement graduates are now expected to use AI for analysis, marketing and decisions, not just to know about it.\n\nFor Seth Sriniwas Agarwal Institute of Management, we would like to offer:\n- Student workshops: AI for business analytics, marketing and HR, plus practical use of generative-AI tools.\n- Faculty development: bringing AI case studies and data-driven tools into management courses.\n- Placement support: AI-skilled profiles for recruiters, with resume and interview preparation.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "management or multi-course",
-   "rank": 42
+   "rank": 41
   },
   {
    "id": "d-shivlok-mahila-mahavidyalaya",
@@ -7849,7 +7426,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nWe run practical, beginner-friendly AI sessions that help every student, whatever her stream.\n\nFor Shivlok Mahila Mahavidyalaya, we would like to offer:\n- Student seminars: AI literacy and digital skills for study and careers, with no coding background needed.\n- Faculty development: AI tools for planning lessons and supporting research.\n- Career readiness: employability-focused sessions on AI at work.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "degree college, official domain email, seen on college website",
-   "rank": 28
+   "rank": 27
   },
   {
    "id": "d-subhash-degree-college",
@@ -7865,7 +7442,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Subhash Degree College, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 43
+   "rank": 42
   },
   {
    "id": "d-v-s-s-d-p-g-college",
@@ -7882,7 +7459,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor V.S.S.D. P.G. College, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "degree college, official domain email, seen on college website",
-   "rank": 29
+   "rank": 28
   },
   {
    "id": "d-vsef-institutions-group",
@@ -7935,7 +7512,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nManagement graduates are now expected to use AI for analysis, marketing and decisions, not just to know about it.\n\nFor Yashraj Institute of Professional Studies, we would like to offer:\n- Student workshops: AI for business analytics, marketing and HR, plus practical use of generative-AI tools.\n- Faculty development: bringing AI case studies and data-driven tools into management courses.\n- Placement support: AI-skilled profiles for recruiters, with resume and interview preparation.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "management or multi-course, official domain email",
-   "rank": 30
+   "rank": 29
   },
   {
    "id": "d-ambalika-institute-of-management-and-technology",
@@ -8557,7 +8134,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor D.N. (Deva Nagri) PG College, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 21
+   "rank": 20
   },
   {
    "id": "d-dewan-v-s-group-of-institutions-dewan-institute-of-management-studies",
@@ -8622,22 +8199,6 @@ window.DATA = {
    "score": 6,
    "why": "degree college, official domain email, seen on college website",
    "rank": 17
-  },
-  {
-   "id": "d-llrm-medical-college",
-   "institution": "LLRM Medical College",
-   "name": "LLRM Medical College",
-   "city": "Meerut",
-   "segment": "Health / paramedical",
-   "to": [
-    "principalllrm@gmail.com"
-   ],
-   "hasPersonal": true,
-   "subject": "AI and skills training for students and faculty at LLRM Medical College",
-   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nAI and data tools are increasingly part of health and allied-science training.\n\nFor LLRM Medical College, we would like to offer:\n- Student seminars: AI in health and allied sciences, with practical examples.\n- Faculty development: AI tools for teaching and documentation.\n- Career readiness: digital and AI skills for allied-health graduates.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
-   "score": 5,
-   "why": "specialised college, seen on college website, decision-maker or placement address",
-   "rank": 20
   },
   {
    "id": "d-mahaveer-university",
@@ -8788,7 +8349,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nWe run practical, beginner-friendly AI sessions that help every student, whatever her stream.\n\nFor Raghunath Girls' PG College (R.G. College), we would like to offer:\n- Student seminars: AI literacy and digital skills for study and careers, with no coding background needed.\n- Faculty development: AI tools for planning lessons and supporting research.\n- Career readiness: employability-focused sessions on AI at work.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 22
+   "rank": 21
   },
   {
    "id": "d-sardar-vallabhbhai-patel-university-of-agriculture-and-technology",
@@ -8821,7 +8382,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nWe run practical, beginner-friendly AI sessions that help every student, whatever her stream.\n\nFor Shaheed Mangal Pandey Government Girls PG College, we would like to offer:\n- Student seminars: AI literacy and digital skills for study and careers, with no coding background needed.\n- Faculty development: AI tools for planning lessons and supporting research.\n- Career readiness: employability-focused sessions on AI at work.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 23
+   "rank": 22
   },
   {
    "id": "d-shobhit-institute-of-engineering-and-technology-shobhit-university-meerut",
@@ -9153,7 +8714,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Government Post Graduate College, Noida, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 34
+   "rank": 33
   },
   {
    "id": "d-himt-group-of-institutions",
@@ -9170,22 +8731,6 @@ window.DATA = {
    "score": 8,
    "why": "management or multi-course, official domain email, seen on college website",
    "rank": 13
-  },
-  {
-   "id": "d-i-t-s-dental-college-hospital-and-research-centre",
-   "institution": "I.T.S Dental College, Hospital and Research Centre",
-   "name": "I.T.S Dental College, Hospital and Research Centre",
-   "city": "Noida",
-   "segment": "Health / paramedical",
-   "to": [
-    "dental.gn@its.edu.in"
-   ],
-   "hasPersonal": false,
-   "subject": "AI and skills training for students and faculty at I.T.S Dental College, Hospital and Research Centre",
-   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nAI and data tools are increasingly part of health and allied-science training.\n\nFor I.T.S Dental College, Hospital and Research Centre, we would like to offer:\n- Student seminars: AI in health and allied sciences, with practical examples.\n- Faculty development: AI tools for teaching and documentation.\n- Career readiness: digital and AI skills for allied-health graduates.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
-   "score": 5,
-   "why": "specialised college, official domain email, seen on college website",
-   "rank": 32
   },
   {
    "id": "d-i-t-s-engineering-college",
@@ -9332,7 +8877,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nWe run practical, beginner-friendly AI sessions that help every student, whatever her stream.\n\nFor Km. Mayawati Government Girls PG College, Badalpur, we would like to offer:\n- Student seminars: AI literacy and digital skills for study and careers, with no coding background needed.\n- Faculty development: AI tools for planning lessons and supporting research.\n- Career readiness: employability-focused sessions on AI at work.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, decision-maker or placement address",
-   "rank": 35
+   "rank": 34
   },
   {
    "id": "d-mangalmay-group-of-institutions",
@@ -9466,7 +9011,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nLegal education is starting to use AI for research, drafting and case analysis.\n\nFor Symbiosis Law School, Noida, we would like to offer:\n- Student seminars: AI for legal research and drafting, with the limits and ethics of using it.\n- Faculty development: AI tools for teaching, case preparation and academic writing.\n- Career readiness: AI and digital skills for law graduates entering practice.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 5,
    "why": "specialised college, official domain email, seen on college website",
-   "rank": 33
+   "rank": 32
   },
   {
    "id": "d-arya-kanya-degree-college",
@@ -9666,22 +9211,6 @@ window.DATA = {
    "rank": 9
   },
   {
-   "id": "d-motilal-nehru-medical-college",
-   "institution": "Motilal Nehru Medical College",
-   "name": "Motilal Nehru Medical College",
-   "city": "Prayagraj",
-   "segment": "Health / paramedical",
-   "to": [
-    "mlnmc1961@gmail.com"
-   ],
-   "hasPersonal": true,
-   "subject": "AI and skills training for students and faculty at Motilal Nehru Medical College",
-   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nAI and data tools are increasingly part of health and allied-science training.\n\nFor Motilal Nehru Medical College, we would like to offer:\n- Student seminars: AI in health and allied sciences, with practical examples.\n- Faculty development: AI tools for teaching and documentation.\n- Career readiness: digital and AI skills for allied-health graduates.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
-   "score": 3,
-   "why": "specialised college, seen on college website",
-   "rank": 23
-  },
-  {
    "id": "d-motilal-nehru-national-institute-of-technology-mnnit-allahabad",
    "institution": "Motilal Nehru National Institute of Technology (MNNIT) Allahabad",
    "name": "Motilal Nehru National Institute of Technology (MNNIT) Allahabad",
@@ -9876,7 +9405,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nWe run practical, beginner-friendly AI sessions that help every student, whatever her stream.\n\nFor Arya Mahila Post Graduate College, we would like to offer:\n- Student seminars: AI literacy and digital skills for study and careers, with no coding background needed.\n- Faculty development: AI tools for planning lessons and supporting research.\n- Career readiness: employability-focused sessions on AI at work.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 23
+   "rank": 22
   },
   {
    "id": "d-ashoka-institute-of-technology-and-management",
@@ -9976,7 +9505,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Dr. Ghanshyam Singh PG College, Soyepur, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 2,
    "why": "degree college",
-   "rank": 27
+   "rank": 26
   },
   {
    "id": "d-harish-chandra-post-graduate-college",
@@ -9993,22 +9522,6 @@ window.DATA = {
    "score": 6,
    "why": "degree college, official domain email, seen on college website",
    "rank": 17
-  },
-  {
-   "id": "d-heritage-institute-of-medical-sciences",
-   "institution": "Heritage Institute of Medical Sciences",
-   "name": "Heritage Institute of Medical Sciences",
-   "city": "Varanasi",
-   "segment": "Health / paramedical",
-   "to": [
-    "info@heritageims.com"
-   ],
-   "hasPersonal": false,
-   "subject": "AI and skills training for students and faculty at Heritage Institute of Medical Sciences",
-   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nAI and data tools are increasingly part of health and allied-science training.\n\nFor Heritage Institute of Medical Sciences, we would like to offer:\n- Student seminars: AI in health and allied sciences, with practical examples.\n- Faculty development: AI tools for teaching and documentation.\n- Career readiness: digital and AI skills for allied-health graduates.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
-   "score": 5,
-   "why": "specialised college, official domain email, seen on college website",
-   "rank": 22
   },
   {
    "id": "d-indian-institute-of-handloom-technology-varanasi",
@@ -10072,7 +9585,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Jagatpur PG College, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 2,
    "why": "degree college",
-   "rank": 28
+   "rank": 27
   },
   {
    "id": "d-kalika-dham-pg-college-sewapuri",
@@ -10220,7 +9733,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nWe run practical, beginner-friendly AI sessions that help every student, whatever her stream.\n\nFor Shri Agrasen Kanya PG College, we would like to offer:\n- Student seminars: AI literacy and digital skills for study and careers, with no coding background needed.\n- Faculty development: AI tools for planning lessons and supporting research.\n- Career readiness: employability-focused sessions on AI at work.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 24
+   "rank": 23
   },
   {
    "id": "d-sudhakar-mahila-pg-college",
@@ -10268,7 +9781,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nStudents in every stream, including arts, science and commerce, now need basic AI skills for study and for work.\n\nFor Udai Pratap Autonomous College, we would like to offer:\n- Student seminars: AI literacy for non-technical students, covering everyday tools, study skills and career use. No coding required.\n- Faculty development: using AI tools to plan lessons, prepare material and support research.\n- Career readiness: practical AI and digital skills that improve employability for all streams.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, decision-maker or placement address",
-   "rank": 25
+   "rank": 24
   },
   {
    "id": "d-vasant-kanya-mahavidyalaya-kamachha",
@@ -10300,7 +9813,7 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nWe run practical, beginner-friendly AI sessions that help every student, whatever her stream.\n\nFor Vasanta College for Women, Rajghat, we would like to offer:\n- Student seminars: AI literacy and digital skills for study and careers, with no coding background needed.\n- Faculty development: AI tools for planning lessons and supporting research.\n- Career readiness: employability-focused sessions on AI at work.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 4,
    "why": "degree college, seen on college website",
-   "rank": 26
+   "rank": 25
   }
  ],
  "calls": [
@@ -12177,242 +11690,8 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI sessions for trainee teachers, on lesson planning and classroom use. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c-all-india-institute-of-medical-sciences-aiims-gorakhpur",
-   "priority": 145,
-   "college": "All India Institute of Medical Sciences (AIIMS) Gorakhpur",
-   "district": "Gorakhpur",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "0551-2205501",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-anjali-college-of-pharmacy-and-science",
-   "priority": 146,
-   "college": "Anjali College of Pharmacy and Science",
-   "district": "Agra",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "+91-7351372222",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-arya-group-of-institutions-pharmacy-and-paramedical-nawabganj",
-   "priority": 147,
-   "college": "Arya Group of Institutions (Pharmacy and Paramedical), Nawabganj",
-   "district": "Bareilly",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "+91-9410788310",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-baba-raghav-das-medical-college",
-   "priority": 148,
-   "college": "Baba Raghav Das Medical College",
-   "district": "Gorakhpur",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "0551-2986084",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-ganga-sheel-school-of-nursing",
-   "priority": 149,
-   "college": "Ganga Sheel School of Nursing",
-   "district": "Bareilly",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "0581-2510119",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-heritage-institute-of-medical-sciences",
-   "priority": 150,
-   "college": "Heritage Institute of Medical Sciences",
-   "district": "Varanasi",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "0542-7111071",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-i-t-s-dental-college-hospital-and-research-centre",
-   "priority": 151,
-   "college": "I.T.S Dental College, Hospital and Research Centre",
-   "district": "Noida",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "7840001650",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-llrm-medical-college",
-   "priority": 152,
-   "college": "LLRM Medical College",
-   "district": "Meerut",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "0121-2760888",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-mahayogi-guru-gorakhnath-ayush-university",
-   "priority": 153,
-   "college": "Mahayogi Guru Gorakhnath AYUSH University",
-   "district": "Gorakhpur",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "+91 8810724948",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-motilal-nehru-medical-college",
-   "priority": 154,
-   "college": "Motilal Nehru Medical College",
-   "district": "Prayagraj",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "0532-2256507",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-r-k-group-of-institutions-r-k-institute-of-pharmacy",
-   "priority": 155,
-   "college": "R.K. Group of Institutions (R.K. Institute of Pharmacy)",
-   "district": "Bareilly",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "+91-97114 88078",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-rohilkhand-medical-college-hospital",
-   "priority": 156,
-   "college": "Rohilkhand Medical College & Hospital",
-   "district": "Bareilly",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "0581-2526011",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-s-n-medical-college",
-   "priority": 157,
-   "college": "S.N. Medical College",
-   "district": "Agra",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "0562-2260353",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-saaii-college-of-medical-sci-tech-chaubepur-kanpur",
-   "priority": 158,
-   "college": "SAAII COLLEGE OF MEDICAL SCI. TECH., CHAUBEPUR, KANPUR",
-   "district": "Kanpur Nagar",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "CHAUBEPUR",
-   "phone": "+91-8303151151",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-srms-college-of-nursing",
-   "priority": 159,
-   "college": "SRMS College of Nursing",
-   "district": "Bareilly",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "0581-2582702",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-srms-institute-of-medical-sciences",
-   "priority": 160,
-   "college": "SRMS Institute of Medical Sciences",
-   "district": "Bareilly",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "0581-2582030",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-santosh-deemed-to-be-university",
-   "priority": 161,
-   "college": "Santosh Deemed to be University",
-   "district": "Ghaziabad",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "0120-4933350",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
-   "id": "c-sri-ram-gopal-college-of-pharmacy",
-   "priority": 162,
-   "college": "Sri Ram Gopal College of Pharmacy",
-   "district": "Agra",
-   "segment": "Health / paramedical",
-   "segmentKey": "health",
-   "locality": "",
-   "phone": "+91-7017766011",
-   "phoneNote": "",
-   "extra": false,
-   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run AI and digital-skills sessions for allied-health students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
-  },
-  {
    "id": "c-arya-kanya-degree-college",
-   "priority": 163,
+   "priority": 145,
    "college": "Arya Kanya Degree College",
    "district": "Prayagraj",
    "segment": "Women's / girls' college",
@@ -12425,7 +11704,7 @@ window.DATA = {
   },
   {
    "id": "c-arya-mahila-post-graduate-college",
-   "priority": 164,
+   "priority": 146,
    "college": "Arya Mahila Post Graduate College",
    "district": "Varanasi",
    "segment": "Women's / girls' college",
@@ -12438,7 +11717,7 @@ window.DATA = {
   },
   {
    "id": "c-avadh-girls-degree-college",
-   "priority": 165,
+   "priority": 147,
    "college": "Avadh Girls' Degree College",
    "district": "Lucknow",
    "segment": "Women's / girls' college",
@@ -12451,7 +11730,7 @@ window.DATA = {
   },
   {
    "id": "c-brahaspati-mahila-mahavidyalaya-kidwai-nagar-kanpur",
-   "priority": 166,
+   "priority": 148,
    "college": "BRAHASPATI MAHILA MAHAVIDYALAYA, KIDWAI NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12464,7 +11743,7 @@ window.DATA = {
   },
   {
    "id": "c-baikunthi-devi-kanya-mahavidyalaya",
-   "priority": 167,
+   "priority": 149,
    "college": "Baikunthi Devi Kanya Mahavidyalaya",
    "district": "Agra",
    "segment": "Women's / girls' college",
@@ -12477,7 +11756,7 @@ window.DATA = {
   },
   {
    "id": "c-chandrakanti-ramawati-devi-arya-mahila-p-g-college",
-   "priority": 168,
+   "priority": 150,
    "college": "Chandrakanti Ramawati Devi Arya Mahila P.G. College",
    "district": "Gorakhpur",
    "segment": "Women's / girls' college",
@@ -12490,7 +11769,7 @@ window.DATA = {
   },
   {
    "id": "c-gura-devi-narendra-dwivedi-mahila-mahavidhyalaya-kanpur",
-   "priority": 169,
+   "priority": 151,
    "college": "GURA DEVI NARENDRA DWIVEDI MAHILA MAHAVIDHYALAYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12503,7 +11782,7 @@ window.DATA = {
   },
   {
    "id": "c-guru-govind-singh-mahila-mahavidyalaya-govind-nagar-kanpur",
-   "priority": 170,
+   "priority": 152,
    "college": "GURU GOVIND SINGH MAHILA MAHAVIDYALAYA,GOVIND NAGAR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12516,7 +11795,7 @@ window.DATA = {
   },
   {
    "id": "c-guru-nanak-girls-degree-college-sunder-nagar-kanpur",
-   "priority": 171,
+   "priority": 153,
    "college": "GURU NANAK GIRLS DEGREE COLLEGE,SUNDER NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12529,7 +11808,7 @@ window.DATA = {
   },
   {
    "id": "c-ginni-devi-modi-girls-pg-college-modinagar",
-   "priority": 172,
+   "priority": 154,
    "college": "Ginni Devi Modi Girls (PG) College, Modinagar",
    "district": "Ghaziabad",
    "segment": "Women's / girls' college",
@@ -12542,7 +11821,7 @@ window.DATA = {
   },
   {
    "id": "c-hamidia-girls-degree-college",
-   "priority": 173,
+   "priority": 155,
    "college": "Hamidia Girls Degree College",
    "district": "Prayagraj",
    "segment": "Women's / girls' college",
@@ -12555,7 +11834,7 @@ window.DATA = {
   },
   {
    "id": "c-isabella-thoburn-college",
-   "priority": 174,
+   "priority": 156,
    "college": "Isabella Thoburn College",
    "district": "Lucknow",
    "segment": "Women's / girls' college",
@@ -12568,7 +11847,7 @@ window.DATA = {
   },
   {
    "id": "c-ismail-national-mahila-pg-college",
-   "priority": 175,
+   "priority": 157,
    "college": "Ismail National Mahila PG College",
    "district": "Meerut",
    "segment": "Women's / girls' college",
@@ -12581,7 +11860,7 @@ window.DATA = {
   },
   {
    "id": "c-juhari-devi-girls-degree-college-kanpur",
-   "priority": 176,
+   "priority": 158,
    "college": "JUHARI DEVI GIRLS DEGREE COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12594,7 +11873,7 @@ window.DATA = {
   },
   {
    "id": "c-jagat-taran-girls-degree-college",
-   "priority": 177,
+   "priority": 159,
    "college": "Jagat Taran Girls Degree College",
    "district": "Prayagraj",
    "segment": "Women's / girls' college",
@@ -12607,7 +11886,7 @@ window.DATA = {
   },
   {
    "id": "c-jauwad-ali-shah-imambara-girls-p-g-college",
-   "priority": 178,
+   "priority": 160,
    "college": "Jauwad Ali Shah Imambara Girls P.G. College",
    "district": "Gorakhpur",
    "segment": "Women's / girls' college",
@@ -12620,7 +11899,7 @@ window.DATA = {
   },
   {
    "id": "c-k-k-girls-college-kidwai-nagar-kanpur",
-   "priority": 179,
+   "priority": 161,
    "college": "K.K. GIRLS COLLEGE, KIDWAI NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12633,7 +11912,7 @@ window.DATA = {
   },
   {
    "id": "c-k-r-laxmi-balika-mahavidyalaya-kakardahi-baghpur-kanpur-dehat",
-   "priority": 180,
+   "priority": 162,
    "college": "K.R. LAXMI BALIKA MAHAVIDYALAYA, KAKARDAHI, BAGHPUR, KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "Women's / girls' college",
@@ -12646,7 +11925,7 @@ window.DATA = {
   },
   {
    "id": "c-khalsa-girls-degree-college-harjinder-nagar-kanpur",
-   "priority": 181,
+   "priority": 163,
    "college": "KHALSA GIRLS DEGREE COLLEGE,HARJINDER NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12659,7 +11938,7 @@ window.DATA = {
   },
   {
    "id": "c-kanohar-lal-post-graduate-girls-college",
-   "priority": 182,
+   "priority": 164,
    "college": "Kanohar Lal Post Graduate Girls College",
    "district": "Meerut",
    "segment": "Women's / girls' college",
@@ -12672,7 +11951,7 @@ window.DATA = {
   },
   {
    "id": "c-kanya-mahavidyalaya-bhoor",
-   "priority": 183,
+   "priority": 165,
    "college": "Kanya Mahavidyalaya, Bhoor",
    "district": "Bareilly",
    "segment": "Women's / girls' college",
@@ -12685,7 +11964,7 @@ window.DATA = {
   },
   {
    "id": "c-km-mayawati-government-girls-pg-college-badalpur",
-   "priority": 184,
+   "priority": 166,
    "college": "Km. Mayawati Government Girls PG College, Badalpur",
    "district": "Noida",
    "segment": "Women's / girls' college",
@@ -12698,7 +11977,7 @@ window.DATA = {
   },
   {
    "id": "c-mahila-mahavidyalaya-kidwai-nagar-kanpur",
-   "priority": 185,
+   "priority": 167,
    "college": "MAHILA MAHAVIDYALAYA, KIDWAI NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12711,7 +11990,7 @@ window.DATA = {
   },
   {
    "id": "c-mohini-b-manwani-girls-d-c-avas-vikas-3-kanpur",
-   "priority": 186,
+   "priority": 168,
    "college": "MOHINI B. MANWANI GIRLS D/C,AVAS VIKAS-3,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12724,7 +12003,7 @@ window.DATA = {
   },
   {
    "id": "c-mihir-bhoj-girls-degree-college-dadri",
-   "priority": 187,
+   "priority": 169,
    "college": "Mihir Bhoj Girls Degree College, Dadri",
    "district": "Noida",
    "segment": "Women's / girls' college",
@@ -12737,7 +12016,7 @@ window.DATA = {
   },
   {
    "id": "c-ochhelal-suryaprasad-mahila-mahavidhyalaya-kanpur-dehat",
-   "priority": 188,
+   "priority": 170,
    "college": "OCHHELAL SURYAPRASAD MAHILA MAHAVIDHYALAYA, KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "Women's / girls' college",
@@ -12750,7 +12029,7 @@ window.DATA = {
   },
   {
    "id": "c-prakash-vidya-mandir-mahila-mahavidyalaya-dabauli-west-kanpur",
-   "priority": 189,
+   "priority": 171,
    "college": "PRAKASH VIDYA MANDIR MAHILA MAHAVIDYALAYA,DABAULI WEST,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12763,7 +12042,7 @@ window.DATA = {
   },
   {
    "id": "c-pt-ram-narayan-kanhaiya-lal-balika-d-c-nankari-kanpur",
-   "priority": 190,
+   "priority": 172,
    "college": "PT. RAM NARAYAN KANHAIYA LAL BALIKA D/C,NANKARI, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12776,7 +12055,7 @@ window.DATA = {
   },
   {
    "id": "c-ram-charan-ram-dulari-kanya-mahavidyalaya-kanpur",
-   "priority": 191,
+   "priority": 173,
    "college": "RAM CHARAN RAM DULARI KANYA MAHAVIDYALAYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12789,7 +12068,7 @@ window.DATA = {
   },
   {
    "id": "c-rama-devi-mahila-mahavidyala-jhijhak-kanpur-dehat",
-   "priority": 192,
+   "priority": 174,
    "college": "RAMA DEVI MAHILA MAHAVIDYALA JHIJHAK,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "Women's / girls' college",
@@ -12802,7 +12081,7 @@ window.DATA = {
   },
   {
    "id": "c-raghunath-girls-pg-college-r-g-college",
-   "priority": 193,
+   "priority": 175,
    "college": "Raghunath Girls' PG College (R.G. College)",
    "district": "Meerut",
    "segment": "Women's / girls' college",
@@ -12815,7 +12094,7 @@ window.DATA = {
   },
   {
    "id": "c-rajarshi-tandon-mahila-mahavidyalaya",
-   "priority": 194,
+   "priority": 176,
    "college": "Rajarshi Tandon Mahila Mahavidyalaya",
    "district": "Prayagraj",
    "segment": "Women's / girls' college",
@@ -12828,7 +12107,7 @@ window.DATA = {
   },
   {
    "id": "c-s-s-khanna-girls-degree-college",
-   "priority": 195,
+   "priority": 177,
    "college": "S.S. Khanna Girls Degree College",
    "district": "Prayagraj",
    "segment": "Women's / girls' college",
@@ -12841,7 +12120,7 @@ window.DATA = {
   },
   {
    "id": "c-saraswati-mahila-mahavidyalaya-vijay-nagar-kanpur",
-   "priority": 196,
+   "priority": 178,
    "college": "SARASWATI MAHILA MAHAVIDYALAYA, VIJAY NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12854,7 +12133,7 @@ window.DATA = {
   },
   {
    "id": "c-seth-gagan-das-smriti-samiti-girls-college-ratanpur-kanpur",
-   "priority": 197,
+   "priority": 179,
    "college": "SETH GAGAN DAS SMRITI SAMITI GIRLS COLLEGE,RATANPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12867,7 +12146,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-mannu-lal-kanya-mahavidyalaya-hanspur-billhaur-kanpur",
-   "priority": 198,
+   "priority": 180,
    "college": "SRI MANNU LAL KANYA MAHAVIDYALAYA, HANSPUR,BILLHAUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12880,7 +12159,7 @@ window.DATA = {
   },
   {
    "id": "c-sw-badan-singh-kushwaha-kanya-mahavidyalaya-ghatampur-kanpur",
-   "priority": 199,
+   "priority": 181,
    "college": "SW. BADAN SINGH KUSHWAHA KANYA MAHAVIDYALAYA, GHATAMPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12893,7 +12172,7 @@ window.DATA = {
   },
   {
    "id": "c-sw-k-d-s-s-mahila-sikshan-sansthan-lohari-kanpur-dehat",
-   "priority": 200,
+   "priority": 182,
    "college": "SW. K.D.S.S. MAHILA SIKSHAN SANSTHAN LOHARI,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "Women's / girls' college",
@@ -12906,7 +12185,7 @@ window.DATA = {
   },
   {
    "id": "c-sahu-ram-swaroop-mahila-mahavidyalaya",
-   "priority": 201,
+   "priority": 183,
    "college": "Sahu Ram Swaroop Mahila Mahavidyalaya",
    "district": "Bareilly",
    "segment": "Women's / girls' college",
@@ -12919,7 +12198,7 @@ window.DATA = {
   },
   {
    "id": "c-sanjay-memorial-women-s-college",
-   "priority": 202,
+   "priority": 184,
    "college": "Sanjay Memorial Women's College",
    "district": "Varanasi",
    "segment": "Women's / girls' college",
@@ -12932,7 +12211,7 @@ window.DATA = {
   },
   {
    "id": "c-sant-ram-krishn-kanya-mahavidyalaya",
-   "priority": 203,
+   "priority": 185,
    "college": "Sant Ram Krishn Kanya Mahavidyalaya",
    "district": "Agra",
    "segment": "Women's / girls' college",
@@ -12945,7 +12224,7 @@ window.DATA = {
   },
   {
    "id": "c-shaheed-mangal-pandey-government-girls-pg-college",
-   "priority": 204,
+   "priority": 186,
    "college": "Shaheed Mangal Pandey Government Girls PG College",
    "district": "Meerut",
    "segment": "Women's / girls' college",
@@ -12958,7 +12237,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-agrasen-kanya-pg-college",
-   "priority": 205,
+   "priority": 187,
    "college": "Shri Agrasen Kanya PG College",
    "district": "Varanasi",
    "segment": "Women's / girls' college",
@@ -12971,7 +12250,7 @@ window.DATA = {
   },
   {
    "id": "c-smt-b-d-jain-girls-p-g-college",
-   "priority": 206,
+   "priority": 188,
    "college": "Smt. B.D. Jain Girls P.G. College",
    "district": "Agra",
    "segment": "Women's / girls' college",
@@ -12984,7 +12263,7 @@ window.DATA = {
   },
   {
    "id": "c-sudhakar-mahila-pg-college",
-   "priority": 207,
+   "priority": 189,
    "college": "Sudhakar Mahila PG College",
    "district": "Varanasi",
    "segment": "Women's / girls' college",
@@ -12997,7 +12276,7 @@ window.DATA = {
   },
   {
    "id": "c-sunbeam-college-for-women-bhagwanpur",
-   "priority": 208,
+   "priority": 190,
    "college": "Sunbeam College for Women, Bhagwanpur",
    "district": "Varanasi",
    "segment": "Women's / girls' college",
@@ -13010,7 +12289,7 @@ window.DATA = {
   },
   {
    "id": "c-sunbeam-women-s-college-varuna",
-   "priority": 209,
+   "priority": 191,
    "college": "Sunbeam Women's College Varuna",
    "district": "Varanasi",
    "segment": "Women's / girls' college",
@@ -13023,7 +12302,7 @@ window.DATA = {
   },
   {
    "id": "c-vasant-kanya-mahavidyalaya-kamachha",
-   "priority": 210,
+   "priority": 192,
    "college": "Vasant Kanya Mahavidyalaya, Kamachha",
    "district": "Varanasi",
    "segment": "Women's / girls' college",
@@ -13036,7 +12315,7 @@ window.DATA = {
   },
   {
    "id": "c-vasanta-college-for-women-rajghat",
-   "priority": 211,
+   "priority": 193,
    "college": "Vasanta College for Women, Rajghat",
    "district": "Varanasi",
    "segment": "Women's / girls' college",
@@ -13049,7 +12328,7 @@ window.DATA = {
   },
   {
    "id": "c-veerangana-rani-avanti-bai-government-mahila-mahavidyalaya",
-   "priority": 212,
+   "priority": 194,
    "college": "Veerangana Rani Avanti Bai Government Mahila Mahavidyalaya",
    "district": "Bareilly",
    "segment": "Women's / girls' college",
@@ -13062,7 +12341,7 @@ window.DATA = {
   },
   {
    "id": "c-vidyavati-mukand-lal-girls-pg-college",
-   "priority": 213,
+   "priority": 195,
    "college": "Vidyavati Mukand Lal Girls (PG) College",
    "district": "Ghaziabad",
    "segment": "Women's / girls' college",
@@ -13075,7 +12354,7 @@ window.DATA = {
   },
   {
    "id": "c-a-n-d-n-n-m-mahavidyalaya-a-n-d-n-n-m-mahavidyalaya-kanpur",
-   "priority": 214,
+   "priority": 196,
    "college": "A.N.D.N.N.M. MAHAVIDYALAYA, A.N.D.N.N.M. MAHAVIDYALAYA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13088,7 +12367,7 @@ window.DATA = {
   },
   {
    "id": "c-a-n-g-ideal-group-of-institutions",
-   "priority": 215,
+   "priority": 197,
    "college": "A.N.G. Ideal Group of Institutions",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -13101,7 +12380,7 @@ window.DATA = {
   },
   {
    "id": "c-a-s-pg-college-mawana",
-   "priority": 216,
+   "priority": 198,
    "college": "A.S. PG College, Mawana",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -13114,7 +12393,7 @@ window.DATA = {
   },
   {
    "id": "c-abhinav-seva-sansthan-mahavidyalaya-rajeevpuram-kanpur",
-   "priority": 217,
+   "priority": 199,
    "college": "ABHINAV SEVA SANSTHAN MAHAVIDYALAYA, RAJEEVPURAM,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13127,7 +12406,7 @@ window.DATA = {
   },
   {
    "id": "c-ana-group-of-institutions",
-   "priority": 218,
+   "priority": 200,
    "college": "ANA Group of Institutions",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -13140,7 +12419,7 @@ window.DATA = {
   },
   {
    "id": "c-armapur-p-g-college-armapur-kanpur",
-   "priority": 219,
+   "priority": 201,
    "college": "ARMAPUR P.G. COLLEGE, ARMAPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13153,7 +12432,7 @@ window.DATA = {
   },
   {
    "id": "c-azad-mahavidyalaya-bari-bhitargaon-kanpur-nagar",
-   "priority": 220,
+   "priority": 202,
    "college": "AZAD MAHAVIDYALAYA, BARI, BHITARGAON, KANPUR NAGAR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13166,7 +12445,7 @@ window.DATA = {
   },
   {
    "id": "c-accurate-group-of-institutions",
-   "priority": 221,
+   "priority": 203,
    "college": "Accurate Group of Institutions",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -13179,7 +12458,7 @@ window.DATA = {
   },
   {
    "id": "c-agra-college",
-   "priority": 222,
+   "priority": 204,
    "college": "Agra College",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -13192,7 +12471,7 @@ window.DATA = {
   },
   {
    "id": "c-agra-public-group-of-education",
-   "priority": 223,
+   "priority": 205,
    "college": "Agra Public Group of Education",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -13205,7 +12484,7 @@ window.DATA = {
   },
   {
    "id": "c-allahabad-degree-college",
-   "priority": 224,
+   "priority": 206,
    "college": "Allahabad Degree College",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -13218,7 +12497,7 @@ window.DATA = {
   },
   {
    "id": "c-amity-university-uttar-pradesh",
-   "priority": 225,
+   "priority": 207,
    "college": "Amity University Uttar Pradesh",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -13231,7 +12510,7 @@ window.DATA = {
   },
   {
    "id": "c-ashoka-institute-of-technology-and-management",
-   "priority": 226,
+   "priority": 208,
    "college": "Ashoka Institute of Technology and Management",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -13244,7 +12523,7 @@ window.DATA = {
   },
   {
    "id": "c-axis-colleges",
-   "priority": 227,
+   "priority": 209,
    "college": "Axis Colleges",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13257,7 +12536,7 @@ window.DATA = {
   },
   {
    "id": "c-baba-baijnath-degree-college-patara-kanpur",
-   "priority": 228,
+   "priority": 210,
    "college": "BABA BAIJNATH DEGREE COLLEGE, PATARA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13270,7 +12549,7 @@ window.DATA = {
   },
   {
    "id": "c-brahmanand-p-g-college-kanpur",
-   "priority": 229,
+   "priority": 211,
    "college": "BRAHMANAND P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13283,7 +12562,7 @@ window.DATA = {
   },
   {
    "id": "c-brahmavart-p-g-college-mandhana-kanpur",
-   "priority": 230,
+   "priority": 212,
    "college": "BRAHMAVART P.G. COLLEGE, MANDHANA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13296,7 +12575,7 @@ window.DATA = {
   },
   {
    "id": "c-babasaheb-bhimrao-ambedkar-university-bbau",
-   "priority": 231,
+   "priority": 213,
    "college": "Babasaheb Bhimrao Ambedkar University (BBAU)",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -13309,7 +12588,7 @@ window.DATA = {
   },
   {
    "id": "c-banaras-hindu-university",
-   "priority": 232,
+   "priority": 214,
    "college": "Banaras Hindu University",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -13322,7 +12601,7 @@ window.DATA = {
   },
   {
    "id": "c-bapu-p-g-college-peppeganj",
-   "priority": 233,
+   "priority": 215,
    "college": "Bapu P.G. College, Peppeganj",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -13335,7 +12614,7 @@ window.DATA = {
   },
   {
    "id": "c-bareilly-college",
-   "priority": 234,
+   "priority": 216,
    "college": "Bareilly College",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -13348,7 +12627,7 @@ window.DATA = {
   },
   {
    "id": "c-bareilly-international-university",
-   "priority": 235,
+   "priority": 217,
    "college": "Bareilly International University",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -13361,7 +12640,7 @@ window.DATA = {
   },
   {
    "id": "c-bennett-university",
-   "priority": 236,
+   "priority": 218,
    "college": "Bennett University",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -13374,7 +12653,7 @@ window.DATA = {
   },
   {
    "id": "c-bhawani-prasad-pandey-p-g-college",
-   "priority": 237,
+   "priority": 219,
    "college": "Bhawani Prasad Pandey P.G. College",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -13387,7 +12666,7 @@ window.DATA = {
   },
   {
    "id": "c-buddha-degree-college-gida",
-   "priority": 238,
+   "priority": 220,
    "college": "Buddha Degree College, GIDA",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -13400,7 +12679,7 @@ window.DATA = {
   },
   {
    "id": "c-c-m-p-degree-college",
-   "priority": 239,
+   "priority": 221,
    "college": "C.M.P. Degree College",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -13413,7 +12692,7 @@ window.DATA = {
   },
   {
    "id": "c-cap-sukhwasi-singh-smarak-janta-mahavidyalaya-kanpur",
-   "priority": 240,
+   "priority": 222,
    "college": "CAP.SUKHWASI SINGH SMARAK JANTA MAHAVIDYALAYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13426,7 +12705,7 @@ window.DATA = {
   },
   {
    "id": "c-chandra-prabha-sharma-mahavidhyalaya-kanpur-dehat",
-   "priority": 241,
+   "priority": 223,
    "college": "CHANDRA PRABHA SHARMA MAHAVIDHYALAYA,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -13439,7 +12718,7 @@ window.DATA = {
   },
   {
    "id": "c-chandra-sekhar-azad-degree-college-jamu-kanpur",
-   "priority": 242,
+   "priority": 224,
    "college": "CHANDRA SEKHAR AZAD DEGREE COLLEGE, JAMU, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13452,7 +12731,7 @@ window.DATA = {
   },
   {
    "id": "c-chitra-degree-college-naubasta-kanpur",
-   "priority": 243,
+   "priority": 225,
    "college": "CHITRA DEGREE COLLEGE, NAUBASTA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13465,7 +12744,7 @@ window.DATA = {
   },
   {
    "id": "c-christ-deemed-to-be-university-delhi-ncr-campus",
-   "priority": 244,
+   "priority": 226,
    "college": "CHRIST (Deemed to be University), Delhi NCR Campus",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -13478,7 +12757,7 @@ window.DATA = {
   },
   {
    "id": "c-christ-church-p-g-college-kanpur",
-   "priority": 245,
+   "priority": 227,
    "college": "CHRIST CHURCH P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13491,7 +12770,7 @@ window.DATA = {
   },
   {
    "id": "c-city-model-college-bhailamau-kalpi-road-kanpur",
-   "priority": 246,
+   "priority": 228,
    "college": "CITY MODEL COLLEGE, BHAILAMAU, KALPI ROAD, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13504,7 +12783,7 @@ window.DATA = {
   },
   {
    "id": "c-college-swaroop-nagar-kanpur",
-   "priority": 247,
+   "priority": 229,
    "college": "COLLEGE, SWAROOP NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13517,7 +12796,7 @@ window.DATA = {
   },
   {
    "id": "c-csa-university-of-agriculture-technology",
-   "priority": 248,
+   "priority": 230,
    "college": "CSA University of Agriculture & Technology",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13530,7 +12809,7 @@ window.DATA = {
   },
   {
    "id": "c-csjm-university-csjmu",
-   "priority": 249,
+   "priority": 231,
    "college": "CSJM University (CSJMU)",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13543,7 +12822,7 @@ window.DATA = {
   },
   {
    "id": "c-csm-group-of-institutions",
-   "priority": 250,
+   "priority": 232,
    "college": "CSM Group of Institutions",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -13556,7 +12835,7 @@ window.DATA = {
   },
   {
    "id": "c-central-institute-of-higher-tibetan-studies-sarnath",
-   "priority": 251,
+   "priority": 233,
    "college": "Central Institute of Higher Tibetan Studies, Sarnath",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -13569,7 +12848,7 @@ window.DATA = {
   },
   {
    "id": "c-chaudhary-charan-singh-university",
-   "priority": 252,
+   "priority": 234,
    "college": "Chaudhary Charan Singh University",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -13582,7 +12861,7 @@ window.DATA = {
   },
   {
    "id": "c-constituent-government-college-richha-baheri-mjpru",
-   "priority": 253,
+   "priority": 235,
    "college": "Constituent Government College, Richha, Baheri (MJPRU)",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -13595,7 +12874,7 @@ window.DATA = {
   },
   {
    "id": "c-d-a-v-college-civil-lines-kanpur",
-   "priority": 254,
+   "priority": 236,
    "college": "D.A.V. COLLEGE,CIVIL LINES, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13608,7 +12887,7 @@ window.DATA = {
   },
   {
    "id": "c-d-a-v-p-g-college",
-   "priority": 255,
+   "priority": 237,
    "college": "D.A.V. P.G. College",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -13621,7 +12900,7 @@ window.DATA = {
   },
   {
    "id": "c-d-b-s-college-govind-nagar-kanpur",
-   "priority": 256,
+   "priority": 238,
    "college": "D.B.S. COLLEGE,GOVIND NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13634,7 +12913,7 @@ window.DATA = {
   },
   {
    "id": "c-d-d-u-government-degree-college-sahjanwa",
-   "priority": 257,
+   "priority": 239,
    "college": "D.D.U. Government Degree College, Sahjanwa",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -13647,7 +12926,7 @@ window.DATA = {
   },
   {
    "id": "c-d-g-college-kanpur",
-   "priority": 258,
+   "priority": 240,
    "college": "D.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13660,7 +12939,7 @@ window.DATA = {
   },
   {
    "id": "c-d-n-deva-nagri-pg-college",
-   "priority": 259,
+   "priority": 241,
    "college": "D.N. (Deva Nagri) PG College",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -13673,7 +12952,7 @@ window.DATA = {
   },
   {
    "id": "c-d-w-t-college-kanpur",
-   "priority": 260,
+   "priority": 242,
    "college": "D.W.T. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13686,7 +12965,7 @@ window.DATA = {
   },
   {
    "id": "c-dav-post-graduate-college",
-   "priority": 261,
+   "priority": 243,
    "college": "DAV Post Graduate College",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -13699,7 +12978,7 @@ window.DATA = {
   },
   {
    "id": "c-dayanand-danku-paraga-gyan-udai-maha-murlipur-kanpur",
-   "priority": 262,
+   "priority": 244,
    "college": "DAYANAND DANKU PARAGA GYAN UDAI MAHA.,MURLIPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13712,7 +12991,7 @@ window.DATA = {
   },
   {
    "id": "c-dayanand-deenanath-mahavidyalaya-ramaipur-kanpur",
-   "priority": 263,
+   "priority": 245,
    "college": "DAYANAND DEENANATH MAHAVIDYALAYA, RAMAIPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13725,7 +13004,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-govind-prasad-rani-devi-patel-mahavidyalaya-araul-kanpur",
-   "priority": 264,
+   "priority": 246,
    "college": "DR. GOVIND PRASAD RANI DEVI PATEL MAHAVIDYALAYA, ARAUL, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13738,7 +13017,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-harivansh-rai-bachchan-mahavidyalaya-kanpur-dehat",
-   "priority": 265,
+   "priority": 247,
    "college": "DR. HARIVANSH RAI BACHCHAN MAHAVIDYALAYA,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -13751,7 +13030,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-ram-manohar-lohia-mahavidyalaya-kalyanpur-kanpur",
-   "priority": 266,
+   "priority": 248,
    "college": "DR. RAM MANOHAR LOHIA MAHAVIDYALAYA, KALYANPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13764,7 +13043,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-ram-prakash-smarak-mahavidyalaya-paras-kanpur",
-   "priority": 267,
+   "priority": 249,
    "college": "DR. RAM PRAKASH SMARAK MAHAVIDYALAYA,PARAS, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13777,7 +13056,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-vishambhar-singh-pratap-singh-mahavidyalaya-tatiaganj-kanpur",
-   "priority": 268,
+   "priority": 250,
    "college": "DR.VISHAMBHAR SINGH PRATAP SINGH MAHAVIDYALAYA, TATIAGANJ, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13790,7 +13069,7 @@ window.DATA = {
   },
   {
    "id": "c-dayalbagh-educational-institute-deemed-university",
-   "priority": 269,
+   "priority": 251,
    "college": "Dayalbagh Educational Institute (Deemed University)",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -13803,7 +13082,7 @@ window.DATA = {
   },
   {
    "id": "c-deen-dayal-upadhyaya-gorakhpur-university",
-   "priority": 270,
+   "priority": 252,
    "college": "Deen Dayal Upadhyaya Gorakhpur University",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -13816,7 +13095,7 @@ window.DATA = {
   },
   {
    "id": "c-delhi-technical-campus",
-   "priority": 271,
+   "priority": 253,
    "college": "Delhi Technical Campus",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -13829,7 +13108,7 @@ window.DATA = {
   },
   {
    "id": "c-devprayag-institute-of-technical-studies",
-   "priority": 272,
+   "priority": 254,
    "college": "Devprayag Institute of Technical Studies",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -13842,7 +13121,7 @@ window.DATA = {
   },
   {
    "id": "c-dewan-v-s-group-of-institutions-dewan-institute-of-management-studies",
-   "priority": 273,
+   "priority": 255,
    "college": "Dewan V.S. Group of Institutions (Dewan Institute of Management Studies)",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -13855,7 +13134,7 @@ window.DATA = {
   },
   {
    "id": "c-digvijai-nath-p-g-college",
-   "priority": 274,
+   "priority": 256,
    "college": "Digvijai Nath P.G. College",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -13868,7 +13147,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-bhimrao-ambedkar-university",
-   "priority": 275,
+   "priority": 257,
    "college": "Dr. Bhimrao Ambedkar University",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -13881,7 +13160,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-ghanshyam-singh-pg-college-soyepur",
-   "priority": 276,
+   "priority": 258,
    "college": "Dr. Ghanshyam Singh PG College, Soyepur",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -13894,7 +13173,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-mps-group-of-institutions",
-   "priority": 277,
+   "priority": 259,
    "college": "Dr. MPS Group of Institutions",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -13907,7 +13186,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-ram-manohar-lohia-government-degree-college-aonla",
-   "priority": 278,
+   "priority": 260,
    "college": "Dr. Ram Manohar Lohia Government Degree College, Aonla",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -13920,7 +13199,7 @@ window.DATA = {
   },
   {
    "id": "c-ewing-christian-college",
-   "priority": 279,
+   "priority": 261,
    "college": "Ewing Christian College",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -13933,7 +13212,7 @@ window.DATA = {
   },
   {
    "id": "c-future-university",
-   "priority": 280,
+   "priority": 262,
    "college": "Future University",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -13946,7 +13225,7 @@ window.DATA = {
   },
   {
    "id": "c-g-s-v-degree-college-semarjhal-narwal-kanpur",
-   "priority": 281,
+   "priority": 263,
    "college": "G.S.V. DEGREE COLLEGE, SEMARJHAL, NARWAL, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13959,7 +13238,7 @@ window.DATA = {
   },
   {
    "id": "c-gautam-buddh-mahavidyalaya-sidharth-nagar-kanpur",
-   "priority": 282,
+   "priority": 264,
    "college": "GAUTAM BUDDH MAHAVIDYALAYA,SIDHARTH NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13972,7 +13251,7 @@ window.DATA = {
   },
   {
    "id": "c-gniot-group-of-institutions",
-   "priority": 283,
+   "priority": 265,
    "college": "GNIOT Group of Institutions",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -13985,7 +13264,7 @@ window.DATA = {
   },
   {
    "id": "c-galgotias-university",
-   "priority": 284,
+   "priority": 266,
    "college": "Galgotias University",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -13998,7 +13277,7 @@ window.DATA = {
   },
   {
    "id": "c-gautam-buddha-university",
-   "priority": 285,
+   "priority": 267,
    "college": "Gautam Buddha University",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14011,7 +13290,7 @@ window.DATA = {
   },
   {
    "id": "c-government-degree-college-faridpur",
-   "priority": 286,
+   "priority": 268,
    "college": "Government Degree College, Faridpur",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -14024,7 +13303,7 @@ window.DATA = {
   },
   {
    "id": "c-government-p-g-college-fatehabad-agra",
-   "priority": 287,
+   "priority": 269,
    "college": "Government P.G. College, Fatehabad (Agra)",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -14037,7 +13316,7 @@ window.DATA = {
   },
   {
    "id": "c-government-post-graduate-college-noida",
-   "priority": 288,
+   "priority": 270,
    "college": "Government Post Graduate College, Noida",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14050,7 +13329,7 @@ window.DATA = {
   },
   {
    "id": "c-halim-muslim-p-g-college-kanpur",
-   "priority": 289,
+   "priority": 271,
    "college": "HALIM MUSLIM P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14063,7 +13342,7 @@ window.DATA = {
   },
   {
    "id": "c-harsahai-p-g-mahavidyalaya-p-road-kanpur",
-   "priority": 290,
+   "priority": 272,
    "college": "HARSAHAI P.G. MAHAVIDYALAYA, P. ROAD,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14076,7 +13355,7 @@ window.DATA = {
   },
   {
    "id": "c-himt-group-of-institutions",
-   "priority": 291,
+   "priority": 273,
    "college": "HIMT Group of Institutions",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14089,7 +13368,7 @@ window.DATA = {
   },
   {
    "id": "c-hlm-group-of-institutions",
-   "priority": 292,
+   "priority": 274,
    "college": "HLM Group of Institutions",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14102,7 +13381,7 @@ window.DATA = {
   },
   {
    "id": "c-hrit-university",
-   "priority": 293,
+   "priority": 275,
    "college": "HRIT University",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14115,7 +13394,7 @@ window.DATA = {
   },
   {
    "id": "c-handia-post-graduate-college",
-   "priority": 294,
+   "priority": 276,
    "college": "Handia Post Graduate College",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -14128,7 +13407,7 @@ window.DATA = {
   },
   {
    "id": "c-harish-chandra-post-graduate-college",
-   "priority": 295,
+   "priority": 277,
    "college": "Harish Chandra Post Graduate College",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -14141,7 +13420,7 @@ window.DATA = {
   },
   {
    "id": "c-hemvati-nandan-bahuguna-government-pg-college-naini",
-   "priority": 296,
+   "priority": 278,
    "college": "Hemvati Nandan Bahuguna Government PG College, Naini",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -14154,7 +13433,7 @@ window.DATA = {
   },
   {
    "id": "c-i-t-s-mohan-nagar-ug-campus",
-   "priority": 297,
+   "priority": 279,
    "college": "I.T.S Mohan Nagar UG Campus",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14167,7 +13446,7 @@ window.DATA = {
   },
   {
    "id": "c-iamr-group-of-institutions-institute-of-advanced-management-and-research",
-   "priority": 298,
+   "priority": 280,
    "college": "IAMR Group of Institutions (Institute of Advanced Management and Research)",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14180,7 +13459,7 @@ window.DATA = {
   },
   {
    "id": "c-icar-indian-veterinary-research-institute-deemed-university-izatnagar",
-   "priority": 299,
+   "priority": 281,
    "college": "ICAR-Indian Veterinary Research Institute (Deemed University), Izatnagar",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -14193,7 +13472,7 @@ window.DATA = {
   },
   {
    "id": "c-iec-group-of-institutions",
-   "priority": 300,
+   "priority": 282,
    "college": "IEC Group of Institutions",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14206,7 +13485,7 @@ window.DATA = {
   },
   {
    "id": "c-iilm-university-greater-noida",
-   "priority": 301,
+   "priority": 283,
    "college": "IILM University, Greater Noida",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14219,7 +13498,7 @@ window.DATA = {
   },
   {
    "id": "c-iimt-group-of-colleges-greater-noida",
-   "priority": 302,
+   "priority": 284,
    "college": "IIMT Group of Colleges, Greater Noida",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14232,7 +13511,7 @@ window.DATA = {
   },
   {
    "id": "c-iimt-university",
-   "priority": 303,
+   "priority": 285,
    "college": "IIMT University",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -14245,7 +13524,7 @@ window.DATA = {
   },
   {
    "id": "c-inmantec-institutions-integrated-academy-of-management-and-technology",
-   "priority": 304,
+   "priority": 286,
    "college": "INMANTEC Institutions (Integrated Academy of Management and Technology)",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14258,7 +13537,7 @@ window.DATA = {
   },
   {
    "id": "c-indirapuram-institute-of-higher-studies",
-   "priority": 305,
+   "priority": 287,
    "college": "Indirapuram Institute of Higher Studies",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14271,7 +13550,7 @@ window.DATA = {
   },
   {
    "id": "c-institute-of-management-education-ime-sahibabad",
-   "priority": 306,
+   "priority": 288,
    "college": "Institute of Management Education (IME), Sahibabad",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14284,7 +13563,7 @@ window.DATA = {
   },
   {
    "id": "c-institute-of-management-studies-noida",
-   "priority": 307,
+   "priority": 289,
    "college": "Institute of Management Studies, Noida",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14297,7 +13576,7 @@ window.DATA = {
   },
   {
    "id": "c-institute-of-management-and-research-imr-ghaziabad",
-   "priority": 308,
+   "priority": 290,
    "college": "Institute of Management and Research (IMR), Ghaziabad",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14310,7 +13589,7 @@ window.DATA = {
   },
   {
    "id": "c-institute-of-professional-excellence-and-management-ipem",
-   "priority": 309,
+   "priority": 291,
    "college": "Institute of Professional Excellence and Management (IPEM)",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14323,7 +13602,7 @@ window.DATA = {
   },
   {
    "id": "c-institute-of-technology-and-management-itm-gida",
-   "priority": 310,
+   "priority": 292,
    "college": "Institute of Technology and Management (ITM), GIDA",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -14336,7 +13615,7 @@ window.DATA = {
   },
   {
    "id": "c-integral-university",
-   "priority": 311,
+   "priority": 293,
    "college": "Integral University",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -14349,7 +13628,7 @@ window.DATA = {
   },
   {
    "id": "c-invertis-university",
-   "priority": 312,
+   "priority": 294,
    "college": "Invertis University",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -14362,7 +13641,7 @@ window.DATA = {
   },
   {
    "id": "c-islamia-college-of-commerce",
-   "priority": 313,
+   "priority": 295,
    "college": "Islamia College of Commerce",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -14375,7 +13654,7 @@ window.DATA = {
   },
   {
    "id": "c-iswar-saran-degree-college",
-   "priority": 314,
+   "priority": 296,
    "college": "Iswar Saran Degree College",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -14388,7 +13667,7 @@ window.DATA = {
   },
   {
    "id": "c-jagran-college-of-arts-science-and-commerce-juhi-kanpur",
-   "priority": 315,
+   "priority": 297,
    "college": "JAGRAN COLLEGE OF ARTS, SCIENCE AND COMMERCE, JUHI, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14401,7 +13680,7 @@ window.DATA = {
   },
   {
    "id": "c-jai-shree-balaji-mahavidhyalaya-jaitapur-kanpur-dehat",
-   "priority": 316,
+   "priority": 298,
    "college": "JAI SHREE BALAJI MAHAVIDHYALAYA, JAITAPUR, KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -14414,7 +13693,7 @@ window.DATA = {
   },
   {
    "id": "c-janta-shiksha-sansthan-mahavidyalaya-ghatampur-kanpur",
-   "priority": 317,
+   "priority": 299,
    "college": "JANTA SHIKSHA SANSTHAN MAHAVIDYALAYA, GHATAMPUR ,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14427,7 +13706,7 @@ window.DATA = {
   },
   {
    "id": "c-jhaulal-gajodhar-prasad-mahavidyalaya-rasulabad-kanpur-dehat",
-   "priority": 318,
+   "priority": 300,
    "college": "JHAULAL GAJODHAR PRASAD MAHAVIDYALAYA, RASULABAD, KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -14440,7 +13719,7 @@ window.DATA = {
   },
   {
    "id": "c-jims-engineering-management-technical-campus-greater-noida",
-   "priority": 319,
+   "priority": 301,
    "college": "JIMS Engineering Management Technical Campus, Greater Noida",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14453,7 +13732,7 @@ window.DATA = {
   },
   {
    "id": "c-jwala-devi-vidyamandir-p-g-college-kanpur",
-   "priority": 320,
+   "priority": 302,
    "college": "JWALA DEVI VIDYAMANDIR P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14466,7 +13745,7 @@ window.DATA = {
   },
   {
    "id": "c-jagatpur-pg-college",
-   "priority": 321,
+   "priority": 303,
    "college": "Jagatpur PG College",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -14479,7 +13758,7 @@ window.DATA = {
   },
   {
    "id": "c-jyoti-college-of-management-science-technology",
-   "priority": 322,
+   "priority": 304,
    "college": "Jyoti College of Management Science & Technology",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -14492,7 +13771,7 @@ window.DATA = {
   },
   {
    "id": "c-k-l-s-college-raniya-kanpur",
-   "priority": 323,
+   "priority": 305,
    "college": "K.L.S. COLLEGE,RANIYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14505,7 +13784,7 @@ window.DATA = {
   },
   {
    "id": "c-k-p-group-of-institutions-kpgi-etmadpur",
-   "priority": 324,
+   "priority": 306,
    "college": "K.P. Group of Institutions (KPGI), Etmadpur",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -14518,7 +13797,7 @@ window.DATA = {
   },
   {
    "id": "c-k-p-higher-education-institute-jhalwa",
-   "priority": 325,
+   "priority": 307,
    "college": "K.P. Higher Education Institute, Jhalwa",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -14531,7 +13810,7 @@ window.DATA = {
   },
   {
    "id": "c-kamlesh-kumari-laxmi-kant-mahavidyalaya-kathara-kanpur",
-   "priority": 326,
+   "priority": 308,
    "college": "KAMLESH KUMARI LAXMI KANT MAHAVIDYALAYA,KATHARA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14544,7 +13823,7 @@ window.DATA = {
   },
   {
    "id": "c-kanchan-singh-mahavidyalaya-banipara-maharaj-kanpur",
-   "priority": 327,
+   "priority": 309,
    "college": "KANCHAN SINGH MAHAVIDYALAYA, BANIPARA MAHARAJ, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14557,7 +13836,7 @@ window.DATA = {
   },
   {
    "id": "c-kanpur-institute-of-higher",
-   "priority": 328,
+   "priority": 310,
    "college": "KANPUR INSTITUTE OF HIGHER",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14570,7 +13849,7 @@ window.DATA = {
   },
   {
    "id": "c-kanpur-vidya-mandir-p-g",
-   "priority": 329,
+   "priority": 311,
    "college": "KANPUR VIDYA MANDIR P.G.",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14583,7 +13862,7 @@ window.DATA = {
   },
   {
    "id": "c-kite-group-of-institutions",
-   "priority": 330,
+   "priority": 312,
    "college": "KITE Group of Institutions",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -14596,7 +13875,7 @@ window.DATA = {
   },
   {
    "id": "c-kalika-dham-pg-college-sewapuri",
-   "priority": 331,
+   "priority": 313,
    "college": "Kalika Dham PG College, Sewapuri",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -14609,7 +13888,7 @@ window.DATA = {
   },
   {
    "id": "c-kashi-institute-of-technology-incl-kashi-institute-of-pharmacy",
-   "priority": 332,
+   "priority": 314,
    "college": "Kashi Institute of Technology (incl. Kashi Institute of Pharmacy)",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -14622,7 +13901,7 @@ window.DATA = {
   },
   {
    "id": "c-khwaja-moinuddin-chishti-language-university",
-   "priority": 333,
+   "priority": 315,
    "college": "Khwaja Moinuddin Chishti Language University",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -14635,7 +13914,7 @@ window.DATA = {
   },
   {
    "id": "c-krishak-pg-college-mawana",
-   "priority": 334,
+   "priority": 316,
    "college": "Krishak PG College, Mawana",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -14648,7 +13927,7 @@ window.DATA = {
   },
   {
    "id": "c-kulbhaskar-ashram-pg-college",
-   "priority": 335,
+   "priority": 317,
    "college": "Kulbhaskar Ashram PG College",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -14661,7 +13940,7 @@ window.DATA = {
   },
   {
    "id": "c-lallu-singh-mahavidyalaya-imlipur-kanpur",
-   "priority": 336,
+   "priority": 318,
    "college": "LALLU SINGH MAHAVIDYALAYA,IMLIPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14674,7 +13953,7 @@ window.DATA = {
   },
   {
    "id": "c-ldc-institute-of-technical-studies",
-   "priority": 337,
+   "priority": 319,
    "college": "LDC Institute of Technical Studies",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -14687,7 +13966,7 @@ window.DATA = {
   },
   {
    "id": "c-lajpat-rai-pg-college-sahibabad",
-   "priority": 338,
+   "priority": 320,
    "college": "Lajpat Rai (PG) College, Sahibabad",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14700,7 +13979,7 @@ window.DATA = {
   },
   {
    "id": "c-lloyd-institute-of-management-and-technology",
-   "priority": 339,
+   "priority": 321,
    "college": "Lloyd Institute of Management and Technology",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14713,7 +13992,7 @@ window.DATA = {
   },
   {
    "id": "c-lucknow-christian-degree-college",
-   "priority": 340,
+   "priority": 322,
    "college": "Lucknow Christian Degree College",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -14726,7 +14005,7 @@ window.DATA = {
   },
   {
    "id": "c-lucknow-public-pg-college",
-   "priority": 341,
+   "priority": 323,
    "college": "Lucknow Public PG College",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -14739,7 +14018,7 @@ window.DATA = {
   },
   {
    "id": "c-m-m-h-college-ghaziabad",
-   "priority": 342,
+   "priority": 324,
    "college": "M.M.H. College, Ghaziabad",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14752,7 +14031,7 @@ window.DATA = {
   },
   {
    "id": "c-maa-gayatri-mahavidyalaya-khadesar-dham-kanpur",
-   "priority": 343,
+   "priority": 325,
    "college": "MAA GAYATRI MAHAVIDYALAYA, KHADESAR DHAM, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14765,7 +14044,7 @@ window.DATA = {
   },
   {
    "id": "c-maa-sheetala-devi-t-n-mahavidyalaya-araul-kanpur",
-   "priority": 344,
+   "priority": 326,
    "college": "MAA SHEETALA DEVI T. N. MAHAVIDYALAYA,ARAUL,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14778,7 +14057,7 @@ window.DATA = {
   },
   {
    "id": "c-manohar-lal-mahavidyalaya-jajmau-kanpur",
-   "priority": 345,
+   "priority": 327,
    "college": "MANOHAR LAL MAHAVIDYALAYA,JAJMAU,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14791,7 +14070,7 @@ window.DATA = {
   },
   {
    "id": "c-mata-vidyawati-ram-avtar-mahavidyalaya-kanpur",
-   "priority": 346,
+   "priority": 328,
    "college": "MATA VIDYAWATI RAM AVTAR MAHAVIDYALAYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14804,7 +14083,7 @@ window.DATA = {
   },
   {
    "id": "c-mulayam-singh-mahavidyalaya-sakarapur-yashoda-nagar-kanpur",
-   "priority": 347,
+   "priority": 329,
    "college": "MULAYAM SINGH MAHAVIDYALAYA, SAKARAPUR,YASHODA NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14817,7 +14096,7 @@ window.DATA = {
   },
   {
    "id": "c-mahadev-mahavidyalaya-pg-college-bariyasanpur",
-   "priority": 348,
+   "priority": 330,
    "college": "Mahadev Mahavidyalaya (PG College), Bariyasanpur",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -14830,7 +14109,7 @@ window.DATA = {
   },
   {
    "id": "c-mahant-avedyanath-government-degree-college-jungle-kauriya",
-   "priority": 349,
+   "priority": 331,
    "college": "Mahant Avedyanath Government Degree College, Jungle Kauriya",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -14843,7 +14122,7 @@ window.DATA = {
   },
   {
    "id": "c-maharana-pratap-mahavidyalaya-jungle-dhusar",
-   "priority": 350,
+   "priority": 332,
    "college": "Maharana Pratap Mahavidyalaya, Jungle Dhusar",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -14856,7 +14135,7 @@ window.DATA = {
   },
   {
    "id": "c-maharishi-university-of-information-technology-lucknow",
-   "priority": 351,
+   "priority": 333,
    "college": "Maharishi University of Information Technology, Lucknow",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -14869,7 +14148,7 @@ window.DATA = {
   },
   {
    "id": "c-mahatma-gandhi-kashi-vidyapith",
-   "priority": 352,
+   "priority": 334,
    "college": "Mahatma Gandhi Kashi Vidyapith",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -14882,7 +14161,7 @@ window.DATA = {
   },
   {
    "id": "c-mahatma-gandhi-p-g-college",
-   "priority": 353,
+   "priority": 335,
    "college": "Mahatma Gandhi P.G. College",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -14895,7 +14174,7 @@ window.DATA = {
   },
   {
    "id": "c-mahatma-jyotiba-phule-rohilkhand-university",
-   "priority": 354,
+   "priority": 336,
    "college": "Mahatma Jyotiba Phule Rohilkhand University",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -14908,7 +14187,7 @@ window.DATA = {
   },
   {
    "id": "c-mahaveer-university",
-   "priority": 355,
+   "priority": 337,
    "college": "Mahaveer University",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -14921,7 +14200,7 @@ window.DATA = {
   },
   {
    "id": "c-mahayogi-gorakhnath-university",
-   "priority": 356,
+   "priority": 338,
    "college": "Mahayogi Gorakhnath University",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -14934,7 +14213,7 @@ window.DATA = {
   },
   {
    "id": "c-major-dhyan-chand-sports-university",
-   "priority": 357,
+   "priority": 339,
    "college": "Major Dhyan Chand Sports University",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -14947,7 +14226,7 @@ window.DATA = {
   },
   {
    "id": "c-mangalmay-group-of-institutions",
-   "priority": 358,
+   "priority": 340,
    "college": "Mangalmay Group of Institutions",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14960,7 +14239,7 @@ window.DATA = {
   },
   {
    "id": "c-manyavar-kanshiram-government-degree-college-ghaziabad",
-   "priority": 359,
+   "priority": 341,
    "college": "Manyavar Kanshiram Government Degree College, Ghaziabad",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14973,7 +14252,7 @@ window.DATA = {
   },
   {
    "id": "c-meerut-college",
-   "priority": 360,
+   "priority": 342,
    "college": "Meerut College",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -14986,7 +14265,7 @@ window.DATA = {
   },
   {
    "id": "c-mewar-institute-of-management-vasundhara",
-   "priority": 361,
+   "priority": 343,
    "college": "Mewar Institute of Management, Vasundhara",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14999,7 +14278,7 @@ window.DATA = {
   },
   {
    "id": "c-microtek-group-of-institutions",
-   "priority": 362,
+   "priority": 344,
    "college": "Microtek Group of Institutions",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -15012,7 +14291,7 @@ window.DATA = {
   },
   {
    "id": "c-multanimal-modi-college-modinagar",
-   "priority": 363,
+   "priority": 345,
    "college": "Multanimal Modi College, Modinagar",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -15025,7 +14304,7 @@ window.DATA = {
   },
   {
    "id": "c-n-a-s-college",
-   "priority": 364,
+   "priority": 346,
    "college": "N.A.S. College",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -15038,7 +14317,7 @@ window.DATA = {
   },
   {
    "id": "c-naziri-mahavidhyalaya-kanpur",
-   "priority": 365,
+   "priority": 347,
    "college": "NAZIRI MAHAVIDHYALAYA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15051,7 +14330,7 @@ window.DATA = {
   },
   {
    "id": "c-naraina-group",
-   "priority": 366,
+   "priority": 348,
    "college": "Naraina Group",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15064,7 +14343,7 @@ window.DATA = {
   },
   {
    "id": "c-national-p-g-college",
-   "priority": 367,
+   "priority": 349,
    "college": "National P.G. College",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -15077,7 +14356,7 @@ window.DATA = {
   },
   {
    "id": "c-national-p-g-college-barhalganj",
-   "priority": 368,
+   "priority": 350,
    "college": "National P.G. College, Barhalganj",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -15090,7 +14369,7 @@ window.DATA = {
   },
   {
    "id": "c-national-sugar-institute-nsi",
-   "priority": 369,
+   "priority": 351,
    "college": "National Sugar Institute (NSI)",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15103,7 +14382,7 @@ window.DATA = {
   },
   {
    "id": "c-neelkanth-group-of-institutions",
-   "priority": 370,
+   "priority": 352,
    "college": "Neelkanth Group of Institutions",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -15116,7 +14395,7 @@ window.DATA = {
   },
   {
    "id": "c-nehru-gram-bharati-deemed-to-be-university",
-   "priority": 371,
+   "priority": 353,
    "college": "Nehru Gram Bharati (Deemed to be University)",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -15129,7 +14408,7 @@ window.DATA = {
   },
   {
    "id": "c-noida-international-university",
-   "priority": 372,
+   "priority": 354,
    "college": "Noida International University",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -15142,7 +14421,7 @@ window.DATA = {
   },
   {
    "id": "c-oxford-model-institute-of-advance-studies-shyam-nagar-kanpur",
-   "priority": 373,
+   "priority": 355,
    "college": "OXFORD MODEL INSTITUTE OF ADVANCE STUDIES,SHYAM NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15155,7 +14434,7 @@ window.DATA = {
   },
   {
    "id": "c-p-p-n-p-g-college-kanpur",
-   "priority": 374,
+   "priority": 356,
    "college": "P.P.N. P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15168,7 +14447,7 @@ window.DATA = {
   },
   {
    "id": "c-p-r-d-mahavidyalaya-jahangirabad-kanpur",
-   "priority": 375,
+   "priority": 357,
    "college": "P.R.D. MAHAVIDYALAYA,JAHANGIRABAD, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15181,7 +14460,7 @@ window.DATA = {
   },
   {
    "id": "c-patel-degree-college-aliyapur-sajeti-kanpur-nagar",
-   "priority": 376,
+   "priority": 358,
    "college": "PATEL DEGREE COLLEGE, ALIYAPUR, SAJETI, KANPUR NAGAR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15194,7 +14473,7 @@ window.DATA = {
   },
   {
    "id": "c-prachi-mahavidyalaya-naubasta-kanpur",
-   "priority": 377,
+   "priority": 359,
    "college": "PRACHI MAHAVIDYALAYA, NAUBASTA. KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15207,7 +14486,7 @@ window.DATA = {
   },
   {
    "id": "c-premwati-prakash-narayan-mahavidyalaya-kanpur-dehat",
-   "priority": 378,
+   "priority": 360,
    "college": "PREMWATI PRAKASH NARAYAN MAHAVIDYALAYA, KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -15220,7 +14499,7 @@ window.DATA = {
   },
   {
    "id": "c-pt-r-k-shukla-degree-college-kanpur",
-   "priority": 379,
+   "priority": 361,
    "college": "PT. R. K. SHUKLA DEGREE COLLEGE,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15233,7 +14512,7 @@ window.DATA = {
   },
   {
    "id": "c-pt-sahadev-prasad-trivedi-mahavidyalaya-ramaipur-kanpur",
-   "priority": 380,
+   "priority": 362,
    "college": "PT. SAHADEV PRASAD TRIVEDI MAHAVIDYALAYA,RAMAIPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15246,7 +14525,7 @@ window.DATA = {
   },
   {
    "id": "c-purushottam-sriram-degree-college-nandana-ghatampur-kanpur",
-   "priority": 381,
+   "priority": 363,
    "college": "PURUSHOTTAM SRIRAM DEGREE COLLEGE, NANDANA, GHATAMPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15259,7 +14538,7 @@ window.DATA = {
   },
   {
    "id": "c-pyare-lal-mahavidyalaya-araul-kanpur",
-   "priority": 382,
+   "priority": 364,
    "college": "PYARE LAL MAHAVIDYALAYA,ARAUL,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15272,7 +14551,7 @@ window.DATA = {
   },
   {
    "id": "c-prayag-institute-of-technology-and-management",
-   "priority": 383,
+   "priority": 365,
    "college": "Prayag Institute of Technology and Management",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -15285,7 +14564,7 @@ window.DATA = {
   },
   {
    "id": "c-prof-rajendra-singh-rajju-bhaiya-university",
-   "priority": 384,
+   "priority": 366,
    "college": "Prof. Rajendra Singh (Rajju Bhaiya) University",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -15298,7 +14577,7 @@ window.DATA = {
   },
   {
    "id": "c-pt-hari-sahay-p-g-college-jaiti",
-   "priority": 385,
+   "priority": 367,
    "college": "Pt. Hari Sahay P.G. College, Jaiti",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -15311,7 +14590,7 @@ window.DATA = {
   },
   {
    "id": "c-pujya-bhaurao-devras-p-g-college",
-   "priority": 386,
+   "priority": 368,
    "college": "Pujya Bhaurao Devras P.G. College",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15324,7 +14603,7 @@ window.DATA = {
   },
   {
    "id": "c-r-b-p-g-college",
-   "priority": 387,
+   "priority": 369,
    "college": "R.B. (P.G.) College",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -15337,7 +14616,7 @@ window.DATA = {
   },
   {
    "id": "c-r-g-mahavidyalaya-baghpur-kanpur-dehat",
-   "priority": 388,
+   "priority": 370,
    "college": "R.G. MAHAVIDYALAYA,BAGHPUR KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -15350,7 +14629,7 @@ window.DATA = {
   },
   {
    "id": "c-r-k-gupta-memorial-institute-of-technology-and-management",
-   "priority": 389,
+   "priority": 371,
    "college": "R.K. Gupta Memorial Institute of Technology and Management",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -15363,7 +14642,7 @@ window.DATA = {
   },
   {
    "id": "c-ram-sahay-rajkeeya-mahavidyalaya-bairi-shivrajpur-kanpur",
-   "priority": 390,
+   "priority": 372,
    "college": "RAM SAHAY RAJKEEYA MAHAVIDYALAYA BAIRI SHIVRAJPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15376,7 +14655,7 @@ window.DATA = {
   },
   {
    "id": "c-ramlal-hardevi-smriti-mahavidyalaya-patara-kanpur",
-   "priority": 391,
+   "priority": 373,
    "college": "RAMLAL HARDEVI SMRITI MAHAVIDYALAYA,PATARA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15389,7 +14668,7 @@ window.DATA = {
   },
   {
    "id": "c-roop-rani-sukhnandan-singh-mahavidyalaya-naubasta-kanpur",
-   "priority": 392,
+   "priority": 374,
    "college": "ROOP RANI SUKHNANDAN SINGH MAHAVIDYALAYA, NAUBASTA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15402,7 +14681,7 @@ window.DATA = {
   },
   {
    "id": "c-radha-govind-group-of-institutions",
-   "priority": 393,
+   "priority": 375,
    "college": "Radha Govind Group of Institutions",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -15415,7 +14694,7 @@ window.DATA = {
   },
   {
    "id": "c-raja-balwant-singh-r-b-s-college",
-   "priority": 394,
+   "priority": 376,
    "college": "Raja Balwant Singh (R.B.S.) College",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -15428,7 +14707,7 @@ window.DATA = {
   },
   {
    "id": "c-rajendra-prasad-post-graduate-college-meerganj",
-   "priority": 395,
+   "priority": 377,
    "college": "Rajendra Prasad Post Graduate College, Meerganj",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -15441,7 +14720,7 @@ window.DATA = {
   },
   {
    "id": "c-rajshree-group-of-institutions-rajshree-institute-of-management-technology",
-   "priority": 396,
+   "priority": 378,
    "college": "Rajshree Group of Institutions (Rajshree Institute of Management & Technology)",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -15454,7 +14733,7 @@ window.DATA = {
   },
   {
    "id": "c-rakshpal-bahadur-management-institute-rbmi-bareilly-campus",
-   "priority": 397,
+   "priority": 379,
    "college": "Rakshpal Bahadur Management Institute (RBMI), Bareilly Campus",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -15467,7 +14746,7 @@ window.DATA = {
   },
   {
    "id": "c-rama-university-kanpur",
-   "priority": 398,
+   "priority": 380,
    "college": "Rama University, Kanpur",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15480,7 +14759,7 @@ window.DATA = {
   },
   {
    "id": "c-s-j-mahavidyalaya-ramaipur-kanpur",
-   "priority": 399,
+   "priority": 381,
    "college": "S.J. MAHAVIDYALAYA, RAMAIPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15493,7 +14772,7 @@ window.DATA = {
   },
   {
    "id": "c-s-n-sen-b-v-p-g-college-kanpur",
-   "priority": 400,
+   "priority": 382,
    "college": "S.N. SEN B.V.P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15506,7 +14785,7 @@ window.DATA = {
   },
   {
    "id": "c-s-r-degree-college-gajpur",
-   "priority": 401,
+   "priority": 383,
    "college": "S.R. Degree College, Gajpur",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -15519,7 +14798,7 @@ window.DATA = {
   },
   {
    "id": "c-sant-viragi-baba-mahavidyalaya-srinagar-ghata-mpur-kanpur",
-   "priority": 402,
+   "priority": 384,
    "college": "SANT VIRAGI BABA MAHAVIDYALAYA,SRINAGAR,GHATA MPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15532,7 +14811,7 @@ window.DATA = {
   },
   {
    "id": "c-shahid-bhagat-singh-mahavidyalaya-bithoor-kanpur",
-   "priority": 403,
+   "priority": 385,
    "college": "SHAHID BHAGAT SINGH MAHAVIDYALAYA, BITHOOR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15545,7 +14824,7 @@ window.DATA = {
   },
   {
    "id": "c-shankaranand-mahavidyalaya-fufuwar-sarsaul-kanpur",
-   "priority": 404,
+   "priority": 386,
    "college": "SHANKARANAND MAHAVIDYALAYA, FUFUWAR, SARSAUL, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15558,7 +14837,7 @@ window.DATA = {
   },
   {
    "id": "c-sheat-group-of-institutions",
-   "priority": 405,
+   "priority": 387,
    "college": "SHEAT Group of Institutions",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -15571,7 +14850,7 @@ window.DATA = {
   },
   {
    "id": "c-shepa-institute-of-computer-science-and-technology",
-   "priority": 406,
+   "priority": 388,
    "college": "SHEPA - Institute of Computer Science and Technology",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -15584,7 +14863,7 @@ window.DATA = {
   },
   {
    "id": "c-shivlok-sadhanakaksh-d-college-meharban-singh-ka-purwa-kanpur",
-   "priority": 407,
+   "priority": 389,
    "college": "SHIVLOK SADHANAKAKSH D.COLLEGE, MEHARBAN SINGH KA PURWA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15597,7 +14876,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-jagwant-singh-bhadouria-degree-college-amour-kanpur",
-   "priority": 408,
+   "priority": 390,
    "college": "SHRI JAGWANT SINGH BHADOURIA DEGREE COLLEGE, AMOUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15610,7 +14889,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-radhey-krishna-m-d-mahavidyalaya-tiwaripur-sars-aul-kanpur",
-   "priority": 409,
+   "priority": 391,
    "college": "SHRI RADHEY KRISHNA M.D. MAHAVIDYALAYA,TIWARIPUR,SARS AUL,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15623,7 +14902,7 @@ window.DATA = {
   },
   {
    "id": "c-shyamji-ramji-degree-college-gauri-bhagwantpur-kanpur",
-   "priority": 410,
+   "priority": 392,
    "college": "SHYAMJI RAMJI DEGREE COLLEGE,GAURI BHAGWANTPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15636,7 +14915,7 @@ window.DATA = {
   },
   {
    "id": "c-smt-kripa-shukla-puttilal-mahavidyalaya-tisti-kanpur",
-   "priority": 411,
+   "priority": 393,
    "college": "SMT. KRIPA SHUKLA PUTTILAL MAHAVIDYALAYA,TISTI, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15649,7 +14928,7 @@ window.DATA = {
   },
   {
    "id": "c-sonamati-mahavidyalaya-nanamau-marg-billhaur-kanpur-nagar",
-   "priority": 412,
+   "priority": 394,
    "college": "SONAMATI MAHAVIDYALAYA,NANAMAU MARG,BILLHAUR,KANPUR NAGAR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15662,7 +14941,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-baba-ananadeswar-mahavidhyalaya-kanpur-dehat",
-   "priority": 413,
+   "priority": 395,
    "college": "SRI BABA ANANADESWAR MAHAVIDHYALAYA,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -15675,7 +14954,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-deen-dayal-kushwaha-mahavidyalaya-sambhalpur-kanpur",
-   "priority": 414,
+   "priority": 396,
    "college": "SRI DEEN DAYAL KUSHWAHA MAHAVIDYALAYA, SAMBHALPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15688,7 +14967,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-krishna-shikha-sansthan-ghatampur-kanpur",
-   "priority": 415,
+   "priority": 397,
    "college": "SRI KRISHNA SHIKHA SANSTHAN,GHATAMPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15701,7 +14980,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-narain-singh-mahavidyalaya-bhitargaon-ghatampur-kanpur",
-   "priority": 416,
+   "priority": 398,
    "college": "SRI NARAIN SINGH MAHAVIDYALAYA, BHITARGAON, GHATAMPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15714,7 +14993,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-omar-vaish-vidyapith-l-p-d-mahavidyalaya-kanpur",
-   "priority": 417,
+   "priority": 399,
    "college": "SRI OMAR VAISH VIDYAPITH L.P.D MAHAVIDYALAYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15727,7 +15006,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-p-l-yadav-mahavidyalaya-sunversa-kanpur-dehat",
-   "priority": 418,
+   "priority": 400,
    "college": "SRI P.L. YADAV MAHAVIDYALAYA,SUNVERSA, KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -15740,7 +15019,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-shakti-degree-college-shakhahari-ghatampur-kanpur",
-   "priority": 419,
+   "priority": 401,
    "college": "SRI SHAKTI DEGREE COLLEGE,SHAKHAHARI, GHATAMPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15753,7 +15032,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-thakur-ji-maharaj-mahavidyalaya-bilhaur-kanpur",
-   "priority": 420,
+   "priority": 402,
    "college": "SRI THAKUR JI MAHARAJ MAHAVIDYALAYA, BILHAUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15766,7 +15045,7 @@ window.DATA = {
   },
   {
    "id": "c-srm-institute-of-science-and-technology-delhi-ncr-campus-modinagar",
-   "priority": 421,
+   "priority": 403,
    "college": "SRM Institute of Science and Technology, Delhi-NCR Campus (Modinagar)",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -15779,7 +15058,7 @@ window.DATA = {
   },
   {
    "id": "c-subhash-degree-college-1420-y-block-kidwai-nagar-kanpur",
-   "priority": 422,
+   "priority": 404,
    "college": "SUBHASH DEGREE COLLEGE,1420- Y BLOCK,KIDWAI NAGAR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15792,7 +15071,7 @@ window.DATA = {
   },
   {
    "id": "c-suryapal-singh-anusuiya-mahavidyalaya-kanpur-dehat",
-   "priority": 423,
+   "priority": 405,
    "college": "SURYAPAL SINGH ANUSUIYA MAHAVIDYALAYA,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -15805,7 +15084,7 @@ window.DATA = {
   },
   {
    "id": "c-sw-badan-singh-kushwaha-m-v-makrandpur-kanpur",
-   "priority": 424,
+   "priority": 406,
    "college": "SW. BADAN SINGH KUSHWAHA M/V, MAKRANDPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15818,7 +15097,7 @@ window.DATA = {
   },
   {
    "id": "c-sw-narendra-singh-mahavidyalaya-gajner-kanpur",
-   "priority": 425,
+   "priority": 407,
    "college": "SW. NARENDRA SINGH MAHAVIDYALAYA,GAJNER, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15831,7 +15110,7 @@ window.DATA = {
   },
   {
    "id": "c-sam-higginbottom-university-of-agriculture-technology-and-sciences-shuats",
-   "priority": 426,
+   "priority": 408,
    "college": "Sam Higginbottom University of Agriculture, Technology and Sciences (SHUATS)",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -15844,7 +15123,7 @@ window.DATA = {
   },
   {
    "id": "c-sampurnanand-sanskrit-university",
-   "priority": 427,
+   "priority": 409,
    "college": "Sampurnanand Sanskrit University",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -15857,7 +15136,7 @@ window.DATA = {
   },
   {
    "id": "c-sardar-vallabhbhai-patel-university-of-agriculture-and-technology",
-   "priority": 428,
+   "priority": 410,
    "college": "Sardar Vallabhbhai Patel University of Agriculture and Technology",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -15870,7 +15149,7 @@ window.DATA = {
   },
   {
    "id": "c-school-of-management-sciences-sms-lucknow",
-   "priority": 429,
+   "priority": 411,
    "college": "School of Management Sciences (SMS), Lucknow",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -15883,7 +15162,7 @@ window.DATA = {
   },
   {
    "id": "c-shambhu-dayal-pg-college",
-   "priority": 430,
+   "priority": 412,
    "college": "Shambhu Dayal (PG) College",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -15896,7 +15175,7 @@ window.DATA = {
   },
   {
    "id": "c-sharda-university",
-   "priority": 431,
+   "priority": 413,
    "college": "Sharda University",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -15909,7 +15188,7 @@ window.DATA = {
   },
   {
    "id": "c-sharda-university-agra",
-   "priority": 432,
+   "priority": 414,
    "college": "Sharda University Agra",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -15922,7 +15201,7 @@ window.DATA = {
   },
   {
    "id": "c-sherwood-educational-group",
-   "priority": 433,
+   "priority": 415,
    "college": "Sherwood Educational Group",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -15935,7 +15214,7 @@ window.DATA = {
   },
   {
    "id": "c-shia-p-g-college",
-   "priority": 434,
+   "priority": 416,
    "college": "Shia P.G. College",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -15948,7 +15227,7 @@ window.DATA = {
   },
   {
    "id": "c-shiv-nadar-university",
-   "priority": 435,
+   "priority": 417,
    "college": "Shiv Nadar University",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -15961,7 +15240,7 @@ window.DATA = {
   },
   {
    "id": "c-shobhit-institute-of-engineering-and-technology-shobhit-university-meerut",
-   "priority": 436,
+   "priority": 418,
    "college": "Shobhit Institute of Engineering and Technology (Shobhit University), Meerut",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -15974,7 +15253,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-baldev-pg-college-baragaon",
-   "priority": 437,
+   "priority": 419,
    "college": "Shri Baldev PG College, Baragaon",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -15987,7 +15266,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-jai-narain-misra-p-g-college-kkc",
-   "priority": 438,
+   "priority": 420,
    "college": "Shri Jai Narain Misra P.G. College (KKC)",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -16000,7 +15279,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-megh-singh-degree-college",
-   "priority": 439,
+   "priority": 421,
    "college": "Shri Megh Singh Degree College",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -16013,7 +15292,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-ramswaroop-memorial-university-srmu",
-   "priority": 440,
+   "priority": 422,
    "college": "Shri Ramswaroop Memorial University (SRMU)",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -16026,7 +15305,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-siddhi-vinayak-group-of-institutions",
-   "priority": 441,
+   "priority": 423,
    "college": "Shri Siddhi Vinayak Group of Institutions",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -16039,7 +15318,7 @@ window.DATA = {
   },
   {
    "id": "c-shyama-prasad-mukherji-government-degree-college",
-   "priority": 442,
+   "priority": 424,
    "college": "Shyama Prasad Mukherji Government Degree College",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -16052,7 +15331,7 @@ window.DATA = {
   },
   {
    "id": "c-st-andrew-s-college",
-   "priority": 443,
+   "priority": 425,
    "college": "St. Andrew's College",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -16065,7 +15344,7 @@ window.DATA = {
   },
   {
    "id": "c-st-john-s-college",
-   "priority": 444,
+   "priority": 426,
    "college": "St. John's College",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -16078,7 +15357,7 @@ window.DATA = {
   },
   {
    "id": "c-sunderdeep-group-of-institutions",
-   "priority": 445,
+   "priority": 427,
    "college": "Sunderdeep Group of Institutions",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -16091,7 +15370,7 @@ window.DATA = {
   },
   {
    "id": "c-swami-vivekanand-subharti-university",
-   "priority": 446,
+   "priority": 428,
    "college": "Swami Vivekanand Subharti University",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -16104,7 +15383,7 @@ window.DATA = {
   },
   {
    "id": "c-translam-group-of-institutions",
-   "priority": 447,
+   "priority": 429,
    "college": "Translam Group of Institutions",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -16117,7 +15396,7 @@ window.DATA = {
   },
   {
    "id": "c-u-p-rajarshi-tandon-open-university",
-   "priority": 448,
+   "priority": 430,
    "college": "U.P. Rajarshi Tandon Open University",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -16130,7 +15409,7 @@ window.DATA = {
   },
   {
    "id": "c-udai-pratap-autonomous-college",
-   "priority": 449,
+   "priority": 431,
    "college": "Udai Pratap Autonomous College",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -16143,7 +15422,7 @@ window.DATA = {
   },
   {
    "id": "c-unique-institute-of-management-and-technology-modinagar",
-   "priority": 450,
+   "priority": 432,
    "college": "Unique Institute of Management and Technology, Modinagar",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -16156,7 +15435,7 @@ window.DATA = {
   },
   {
    "id": "c-united-university",
-   "priority": 451,
+   "priority": 433,
    "college": "United University",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -16169,7 +15448,7 @@ window.DATA = {
   },
   {
    "id": "c-university-of-allahabad",
-   "priority": 452,
+   "priority": 434,
    "college": "University of Allahabad",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -16182,7 +15461,7 @@ window.DATA = {
   },
   {
    "id": "c-university-of-lucknow",
-   "priority": 453,
+   "priority": 435,
    "college": "University of Lucknow",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -16195,7 +15474,7 @@ window.DATA = {
   },
   {
    "id": "c-uttam-group-of-institutions",
-   "priority": 454,
+   "priority": 436,
    "college": "Uttam Group of Institutions",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -16208,7 +15487,7 @@ window.DATA = {
   },
   {
    "id": "c-v-s-s-d-p-g-college-kanpur",
-   "priority": 455,
+   "priority": 437,
    "college": "V.S.S.D. P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -16221,7 +15500,7 @@ window.DATA = {
   },
   {
    "id": "c-vsef-institutions-group",
-   "priority": 456,
+   "priority": 438,
    "college": "VSEF institutions / group",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -16234,7 +15513,7 @@ window.DATA = {
   },
   {
    "id": "c-veer-bahadur-singh-government-degree-college-campierganj",
-   "priority": 457,
+   "priority": 439,
    "college": "Veer Bahadur Singh Government Degree College, Campierganj",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -16247,7 +15526,7 @@ window.DATA = {
   },
   {
    "id": "c-venkateshwara-group-of-institutions-nh-58-meerut-campus",
-   "priority": 458,
+   "priority": 440,
    "college": "Venkateshwara Group of Institutions (NH-58 Meerut campus)",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -16260,7 +15539,7 @@ window.DATA = {
   },
   {
    "id": "c-vidya-university-vidya-knowledge-park",
-   "priority": 459,
+   "priority": 441,
    "college": "Vidya University (Vidya Knowledge Park)",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -16273,7 +15552,7 @@ window.DATA = {
   },
   {
    "id": "c-vision-group-of-institutions",
-   "priority": 460,
+   "priority": 442,
    "college": "Vision Group of Institutions",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -16293,22 +15572,6 @@ window.DATA = {
     {
      "platform": "facebook",
      "url": "https://www.facebook.com/agrapublicgroup",
-     "check": false
-    }
-   ]
-  },
-  {
-   "institution": "Anjali College of Pharmacy and Science",
-   "city": "Agra",
-   "links": [
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/acpsagra",
-     "check": false
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/acpsagra/",
      "check": false
     }
    ]
@@ -16394,27 +15657,6 @@ window.DATA = {
     {
      "platform": "youtube",
      "url": "https://www.youtube.com/channel/UCfTNC64Tn9cjd018kQkxwTA",
-     "check": false
-    }
-   ]
-  },
-  {
-   "institution": "S.N. Medical College",
-   "city": "Agra",
-   "links": [
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/profile.php?id=100084699480635&rdid=fJ7UrmD8rLAEQCpW&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1B23cpxZAB%2F",
-     "check": true
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/snmc_agra",
-     "check": false
-    },
-    {
-     "platform": "x",
-     "url": "https://x.com/snmc_agra",
      "check": false
     }
    ]
@@ -16514,17 +15756,6 @@ window.DATA = {
     {
      "platform": "x",
      "url": "https://twitter.com/anainstitutions",
-     "check": false
-    }
-   ]
-  },
-  {
-   "institution": "Arya Group of Institutions (Pharmacy and Paramedical), Nawabganj",
-   "city": "Bareilly",
-   "links": [
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/profile.php?id=61559124300511",
      "check": false
     }
    ]
@@ -16728,22 +15959,6 @@ window.DATA = {
    ]
   },
   {
-   "institution": "R.K. Group of Institutions (R.K. Institute of Pharmacy)",
-   "city": "Bareilly",
-   "links": [
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/RKInstituteofPharmacy",
-     "check": false
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/rkipinsta/",
-     "check": false
-    }
-   ]
-  },
-  {
    "institution": "Rajshree Group of Institutions (Rajshree Institute of Management & Technology)",
    "city": "Bareilly",
    "links": [
@@ -16853,22 +16068,6 @@ window.DATA = {
     {
      "platform": "linkedin",
      "url": "https://www.linkedin.com/school/srms-institutions/",
-     "check": false
-    }
-   ]
-  },
-  {
-   "institution": "SRMS College of Nursing",
-   "city": "Bareilly",
-   "links": [
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/srmscollegeofnursing/",
-     "check": false
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/srms.ims/",
      "check": false
     }
    ]
@@ -17534,37 +16733,6 @@ window.DATA = {
    ]
   },
   {
-   "institution": "Santosh Deemed to be University",
-   "city": "Ghaziabad",
-   "links": [
-    {
-     "platform": "linkedin",
-     "url": "https://www.linkedin.com/school/santosh-university-ghaziabad",
-     "check": false
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/santoshuniversity_",
-     "check": false
-    },
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/people/Santosh-Deemed-to-be-University/61555549810054/",
-     "check": false
-    },
-    {
-     "platform": "x",
-     "url": "https://x.com/SantoshUniv",
-     "check": false
-    },
-    {
-     "platform": "youtube",
-     "url": "https://www.youtube.com/channel/UCZY1sFujg7WX_TgcpIoBNzQ",
-     "check": false
-    }
-   ]
-  },
-  {
    "institution": "Shambhu Dayal (PG) College",
    "city": "Ghaziabad",
    "links": [
@@ -17640,22 +16808,6 @@ window.DATA = {
      "platform": "youtube",
      "url": "https://www.youtube.com/@vmlgcollegeghaziabad9498",
      "check": false
-    }
-   ]
-  },
-  {
-   "institution": "Baba Raghav Das Medical College",
-   "city": "Gorakhpur",
-   "links": [
-    {
-     "platform": "x",
-     "url": "https://x.com/Brdgkp",
-     "check": false
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/brd_medical_college",
-     "check": true
     }
    ]
   },
@@ -18296,27 +17448,6 @@ window.DATA = {
     {
      "platform": "youtube",
      "url": "https://www.youtube.com/channel/UC03XHJR0rh4t9MwwojbbiaA",
-     "check": false
-    }
-   ]
-  },
-  {
-   "institution": "SAAII College of Medical Science and Technology, Chaubepur",
-   "city": "Kanpur",
-   "links": [
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/saaiicollege",
-     "check": false
-    },
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/saaiicollege",
-     "check": false
-    },
-    {
-     "platform": "youtube",
-     "url": "https://www.youtube.com/channel/UC_GGr2AFsE3KUDqq6yTvbFQ",
      "check": false
     }
    ]
@@ -19844,37 +18975,6 @@ window.DATA = {
    ]
   },
   {
-   "institution": "I.T.S Dental College, Hospital and Research Centre",
-   "city": "Noida",
-   "links": [
-    {
-     "platform": "linkedin",
-     "url": "https://www.linkedin.com/school/itsdentalgn/",
-     "check": false
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/itsdentalgn/",
-     "check": false
-    },
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/ITSDentalgn",
-     "check": false
-    },
-    {
-     "platform": "x",
-     "url": "https://twitter.com/itsdental_gn",
-     "check": false
-    },
-    {
-     "platform": "youtube",
-     "url": "https://www.youtube.com/channel/UCC322Qi2wen-gDZcS35HcuA",
-     "check": false
-    }
-   ]
-  },
-  {
    "institution": "I.T.S Engineering College",
    "city": "Noida",
    "links": [
@@ -20598,27 +19698,6 @@ window.DATA = {
    ]
   },
   {
-   "institution": "Motilal Nehru Medical College",
-   "city": "Prayagraj",
-   "links": [
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/p/Motilal-Nehru-Medical-College-Prayagraj-100069326681385/",
-     "check": false
-    },
-    {
-     "platform": "x",
-     "url": "https://x.com/mlnmcprayagraj/",
-     "check": false
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/explore/locations/1018391598/motilal-nehru-medical-college/",
-     "check": true
-    }
-   ]
-  },
-  {
    "institution": "Nehru Gram Bharati (Deemed to be University)",
    "city": "Prayagraj",
    "links": [
@@ -21033,37 +20112,6 @@ window.DATA = {
      "platform": "youtube",
      "url": "https://www.youtube.com/channel/UCnJH1unx_6VlTNoF876gmFQ",
      "check": true
-    }
-   ]
-  },
-  {
-   "institution": "Heritage Institute of Medical Sciences",
-   "city": "Varanasi",
-   "links": [
-    {
-     "platform": "linkedin",
-     "url": "https://www.linkedin.com/company/heritageims",
-     "check": false
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/himsmedicine/",
-     "check": false
-    },
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/heritageims",
-     "check": false
-    },
-    {
-     "platform": "x",
-     "url": "https://twitter.com/himsmedicine",
-     "check": false
-    },
-    {
-     "platform": "youtube",
-     "url": "https://www.youtube.com/@heritageims",
-     "check": false
     }
    ]
   },

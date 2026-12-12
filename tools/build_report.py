@@ -158,6 +158,11 @@ TEMPLATES = {
              "+91 91319 72687 | hr@deepsetuai.in\n+91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
 }
 
+# Medical, dental, nursing, pharmacy and paramedical colleges are not approached (user decision).
+# The CSV rows stay; they are only left out of everything that is built from them.
+MEDICAL = re.compile(r"\bmedical\b|nursing|\bdental\b|paramedical", re.I)
+
+
 def classify_csjmu(raw):
     u = raw.upper()
     if re.search(r"LAW|VIDHI", u): return "law"
@@ -237,6 +242,8 @@ def phone_for(raw):
 def main():
     master = list(csv.DictReader(open("outreach_master.csv", encoding="utf-8")))
     csjmu = list(csv.DictReader(open("kanpur_csjmu_names.csv", encoding="utf-8")))
+    master = [r for r in master if not MEDICAL.search(r["institution"])]
+    csjmu = [r for r in csjmu if not MEDICAL.search(r["institution_raw"])]
     by_inst = OrderedDict()
     for r in master:
         by_inst.setdefault(r["institution"], []).append(r)
@@ -263,7 +270,7 @@ def main():
     city_inst = Counter(rs[0]["city"] for rs in by_inst.values())
     role_count = Counter(r["role"] for r in master)
     cs_seg = Counter(classify_csjmu(r["institution_raw"]) for r in csjmu)
-    pc0 = list(csv.DictReader(open("placement_contacts.csv", encoding="utf-8")))
+    pc0 = [r for r in csv.DictReader(open("placement_contacts.csv", encoding="utf-8")) if not MEDICAL.search(r["institution"])]
     cs_dehat = sum(1 for r in csjmu if r["district"] == "Kanpur Dehat")
 
     story = []
@@ -339,7 +346,7 @@ def main():
                      P(desc + (f". {pers} personal-mail address(es)." if pers else ""))])
     story.append(tbl(rows, [42 * mm, 15 * mm, 24 * mm, 11 * mm, 30 * mm, 53 * mm]))
 
-    pc = list(csv.DictReader(open("placement_contacts.csv", encoding="utf-8")))
+    pc = pc0
     conf_rank = {"high": 0, "medium": 1, "low": 2, "none": 3}
     pc.sort(key=lambda r: (r["city"], r["institution"], conf_rank.get(r["confidence"], 9)))
     story += [PageBreak(), Paragraph("6. Placement and additional contacts found", H1),

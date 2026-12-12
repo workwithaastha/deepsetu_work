@@ -89,7 +89,7 @@ Live at https://workwithaastha.github.io/deepsetu_work/ (GitHub Pages, source `m
 | `contacts.html` | Search, filter, sort, copy emails, CSV export |
 | `drafts.html` | Draft per college; copy recipients, subject, body, follow-up, WhatsApp and Hindi text. **Copy with bold** bolds the college name, bullet headings and "free first discussion" (rules in `js/drafts.js`) |
 | `tracker.html` | Top 20 per city, send status, 7-day follow-up reminder (`localStorage` key `ds-send`) |
-| `call-sheet.html` | 460 colleges, script, status, notes, follow-up date (`ds-calls`). Says when a phone number needs confirming |
+| `call-sheet.html` | 442 colleges, script, status, notes, follow-up date (`ds-calls`). Says when a phone number needs confirming |
 | `social.html` | Official social pages |
 
 Notes and statuses save in one browser only and do not sync. Export CSV for a copy. Light and dark theme is saved per device (`ds-theme`). Ranking is a heuristic on college type and address quality, not a measure of interest.
@@ -106,10 +106,10 @@ Tests: a jsdom smoke test and an axe-core accessibility check were run from a te
 
 ## Current numbers
 
-- 452 emails across 288 institutions in 10 cities (108 free-mail). One draft per institution.
-- 460 colleges on the call sheet; 289 with a phone number.
-- Social pages for 209 institutions.
-- Kanpur: 57 college profiles, 80 emails (25 high, 8 medium, 16 low, 31 unverified), 53 with a phone.
+- 433 emails across 272 institutions in 10 cities (99 free-mail). One draft per institution.
+- 442 colleges on the call sheet; 271 with a phone number.
+- Social pages for 198 institutions.
+- Kanpur: 56 college profiles, 79 emails (25 high, 8 medium, 16 low, 31 unverified), 53 with a phone.
 - Lucknow after the second round: 63 emails, 34 colleges with a draft.
 - Send plan: 100 colleges, 93 `high` and 7 `medium` official-domain addresses. IIT, IIIT, IIM and NIT are left out.
 
@@ -140,6 +140,7 @@ Still to do by the user: send a test to a Gmail address and confirm SPF, DKIM an
 - Brand name for all outreach: **DeepSetu AI Technologies**. Sender name spelling confirmed: **Astha Shuka**.
 - Draft only, no sending. The user reviews.
 - First audience: Kanpur and Lucknow, all colleges, including personal-mail contacts from the user's own PDF, flagged as such.
+- **Medical colleges are left out** (medical, dental, nursing, pharmacy, paramedical, AYUSH), 12 Dec 2026. CSV rows are kept; `medical()` in `tools/build_site_data.py` and `MEDICAL` in `tools/build_report.py` filter them.
 - Scope per district: likely buyers (universities, engineering, management, computer applications, larger PG colleges).
 - Public hosting chosen after the user was warned that a static site cannot restrict access.
 - No privacy page on the website.
