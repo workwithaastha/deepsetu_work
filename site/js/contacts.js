@@ -81,12 +81,17 @@
     if (!s.length) return DS.toast("Tick some rows first");
     DS.copy(s.join(", "), e.currentTarget, "Copied " + s.length + " emails");
   });
-  $("export").addEventListener("click", function () {
+  function exportRows(list, name) {
     var head = ["Institution", "City", "College type", "Email", "Role", "Confidence", "Address type", "Source", "Source URL", "Note"];
-    DS.downloadCSV("deepsetu-contacts.csv", [head].concat(visible.map(function (c) {
+    DS.downloadCSV(name, [head].concat(list.map(function (c) {
       return [c.institution, c.city, c.segment, c.email, c.role, c.confidence, c.personal ? "Gmail/Yahoo" : "Official domain", c.source, c.sourceUrl, c.note];
     })));
+  }
+  $("export").addEventListener("click", function () {
+    if (!visible.length) return DS.toast("Nothing to export");
+    exportRows(visible, DS.fileName("deepsetu-contacts", [q.value, fCity.value, fSeg.value, fRole.value, fConf.value, fKind.value]));
   });
+  $("export-all").addEventListener("click", function () { exportRows(D.contacts, "deepsetu-contacts.csv"); });
   $("reset").addEventListener("click", function () {
     q.value = ""; [fCity, fSeg, fRole, fConf, fKind].forEach(function (s) { s.value = ""; }); render();
   });

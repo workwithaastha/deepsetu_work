@@ -91,13 +91,20 @@
 
   [fCity, fSeg, fStatus, fTop, fDue].forEach(function (c) { c.addEventListener("change", render); });
   q.addEventListener("input", DS.debounce(render, 150));
-  $("export").addEventListener("click", function () {
+  function exportRows(rows, name) {
     var head = ["City", "Rank", "Institution", "Emails", "Why", "Status", "Date sent", "Notes"];
-    DS.downloadCSV("deepsetu-send-tracker.csv", [head].concat(ordered.map(function (d) {
+    DS.downloadCSV(name, [head].concat(rows.map(function (d) {
       var r = rec(d.id);
       return [d.city, d.rank, d.institution, d.to.join(", "), d.why, r.status, r.sent, r.notes];
     })));
+  }
+  $("export").addEventListener("click", function () {
+    if (!shown.length) return DS.toast("Nothing to export");
+    exportRows(shown, DS.fileName("deepsetu-send-tracker", [q.value, fCity.value, fSeg.value, fStatus.value, fDue.checked ? "due" : ""]));
   });
+  $("export-all").addEventListener("click", function () { exportRows(ordered, "deepsetu-send-tracker.csv"); });
+  $("backup").addEventListener("click", DS.backup);
+  $("restore").addEventListener("click", DS.restore);
   $("clear").addEventListener("click", function () {
     if (!window.confirm("Delete all saved send marks in this browser? Export first if you want a copy.")) return;
     store = {}; persist(); render(); DS.toast("Marks cleared");

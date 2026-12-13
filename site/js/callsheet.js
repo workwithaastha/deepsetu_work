@@ -96,13 +96,20 @@
   [fSeg, fDist, fStatus, fPhone, fDue].forEach(function (c) { c.addEventListener("change", render); });
   q.addEventListener("input", DS.debounce(render, 150));
   $("copy-script").addEventListener("click", function (e) { DS.copy(currentScript(), e.currentTarget, "Copied script"); });
-  $("export").addEventListener("click", function () {
+  function exportRows(rows, name) {
     var head = ["Priority", "College", "District", "Type", "Locality", "Phone", "Phone note", "Status", "Call date", "Spoke to", "Designation", "Official email given", "Follow-up date", "Notes"];
-    DS.downloadCSV("deepsetu-call-sheet.csv", [head].concat(D.calls.map(function (c) {
+    DS.downloadCSV(name, [head].concat(rows.map(function (c) {
       var r = store[c.id] || {};
       return [c.priority, c.college, c.district, c.segment, c.locality, c.phone, c.phoneNote, r.status || "Not called", r.date || "", r.spoke || "", r.role || "", r.email || "", r.follow || "", r.notes || ""];
     })));
+  }
+  $("export").addEventListener("click", function () {
+    if (!shown.length) return DS.toast("Nothing to export");
+    exportRows(shown, DS.fileName("deepsetu-call-sheet", [q.value, fDist.value, fSeg.value, fStatus.value, fDue.checked ? "due" : ""]));
   });
+  $("export-all").addEventListener("click", function () { exportRows(D.calls, "deepsetu-call-sheet.csv"); });
+  $("backup").addEventListener("click", DS.backup);
+  $("restore").addEventListener("click", DS.restore);
   $("clear").addEventListener("click", function () {
     if (!window.confirm("Delete all saved call notes in this browser? Export first if you want a copy.")) return;
     store = {}; persist(); render(); DS.toast("Notes cleared");

@@ -89,6 +89,88 @@
     setTimeout(function () { URL.revokeObjectURL(url); }, 500);
   }
 
+  // "deepsetu-x.csv" for everything, "deepsetu-x-kanpur-technical.csv" for a filtered export.
+  function fileName(base, filters) {
+    var tail = filters.filter(Boolean).join(" ").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    return base + (tail ? "-" + tail : "") + ".csv";
+  }
+
+  // Backup and restore of the marks and notes kept in this browser.
+  var SECTIONS = {
+    "ds-send": { list: "drafts", blank: "Not sent", fields: ["status", "sent", "notes"] },
+    "ds-calls": { list: "calls", blank: "Not called", fields: ["status", "date", "spoke", "role", "email", "next", "follow", "notes"] }
+  };
+
+  function load(key) {
+    try { return JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (e) { return {}; }
+  }
+
+  // Keeps only known colleges and known text fields, and drops records nobody filled in.
+  function clean(key, saved) {
+    var spec = SECTIONS[key], out = {};
+    if (!saved || typeof saved !== "object") return out;
+    window.DATA[spec.list].forEach(function (item) {
+      if (!Object.prototype.hasOwnProperty.call(saved, item.id)) return;
+      var from = saved[item.id], rec = {}, used = false;
+      if (!from || typeof from !== "object") return;
+      spec.fields.forEach(function (f) {
+        rec[f] = typeof from[f] === "string" ? from[f].slice(0, 2000) : "";
+        if (rec[f] && rec[f] !== spec.blank) used = true;
+      });
+      rec.status = rec.status || spec.blank;
+      if (used) out[item.id] = rec;
+    });
+    return out;
+  }
+
+  function backup() {
+    var data = { app: "deepsetu-hub", version: 1, saved: new Date().toISOString() };
+    Object.keys(SECTIONS).forEach(function (key) { data[key] = clean(key, load(key)); });
+    var url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: "application/json" }));
+    var a = h("a", { href: url, download: "deepsetu-backup-" + data.saved.slice(0, 10) + ".json" });
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 500);
+    toast("Backup downloaded");
+  }
+
+  // Returns the number of records written, or -1 if the text is not a backup or the user cancels.
+  function applyBackup(text) {
+    var data;
+    try { data = JSON.parse(text); } catch (e) { data = null; }
+    if (!data || data.app !== "deepsetu-hub" || data.version !== 1) { toast("That is not a DeepSetu backup file"); return -1; }
+    var found = {}, total = 0;
+    Object.keys(SECTIONS).forEach(function (key) {
+      found[key] = clean(key, data[key]);
+      total += Object.keys(found[key]).length;
+    });
+    if (!total) { toast("The backup has no marks or notes"); return -1; }
+    if (!window.confirm("Restore " + Object.keys(found["ds-send"]).length + " tracker marks and " +
+        Object.keys(found["ds-calls"]).length + " call notes? Marks for the same college are replaced. Others are kept.")) return -1;
+    try {
+      Object.keys(SECTIONS).forEach(function (key) {
+        var now = load(key);
+        Object.keys(found[key]).forEach(function (id) { now[id] = found[key][id]; });
+        localStorage.setItem(key, JSON.stringify(now));
+      });
+    } catch (e) { toast("Could not save in this browser"); return -1; }
+    return total;
+  }
+
+  function restore() {
+    var input = h("input", { type: "file", accept: ".json,application/json" });
+    input.addEventListener("change", function () {
+      var file = input.files[0];
+      if (!file) return;
+      if (file.size > 2e6) return toast("That file is too large to be a backup");
+      var reader = new FileReader();
+      reader.onload = function () { if (applyBackup(String(reader.result)) > 0) window.location.reload(); };
+      reader.readAsText(file);
+    });
+    input.click();
+  }
+
   function uniq(arr) { return Array.from(new Set(arr)).sort(); }
   function fillSelect(sel, values, allLabel) {
     sel.appendChild(h("option", { value: "", text: allLabel }));
@@ -113,5 +195,5 @@
   // Fill a message template. split/join avoids "$" being treated specially in names.
   function fill(template, college) { return template.split("{college}").join(college); }
 
-  window.DS = { fill: fill, h: h, copy: copy, toast: toast, downloadCSV: downloadCSV, uniq: uniq, fillSelect: fillSelect, debounce: debounce };
+  window.DS = { fill: fill, h: h, copy: copy, toast: toast, downloadCSV: downloadCSV, uniq: uniq, fileName: fileName, backup: backup, restore: restore, applyBackup: applyBackup, fillSelect: fillSelect, debounce: debounce };
 })();

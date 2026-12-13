@@ -38,21 +38,26 @@
     $("count").textContent = visible.length + " of " + D.social.length + " institutions";
   }
 
-  function flat() {
+  function flat(list, links) {
     var out = [];
-    visible.forEach(function (s) {
-      linksOf(s).forEach(function (l) { out.push([s.institution, s.city, NAMES[l.platform] || l.platform, l.url, l.check ? "check" : "official"]); });
+    list.forEach(function (s) {
+      links(s).forEach(function (l) { out.push([s.institution, s.city, NAMES[l.platform] || l.platform, l.url, l.check ? "check" : "official"]); });
     });
     return out;
   }
 
   $("copy-visible").addEventListener("click", function (e) {
-    var list = flat();
+    var list = flat(visible, linksOf);
     if (!list.length) return DS.toast("Nothing to copy");
     DS.copy(list.map(function (r) { return r[3]; }).join("\n"), e.currentTarget, "Copied " + list.length + " links");
   });
+  var HEAD = [["Institution", "City", "Platform", "URL", "Status"]];
   $("export").addEventListener("click", function () {
-    DS.downloadCSV("deepsetu-social-pages.csv", [["Institution", "City", "Platform", "URL", "Status"]].concat(flat()));
+    if (!visible.length) return DS.toast("Nothing to export");
+    DS.downloadCSV(DS.fileName("deepsetu-social-pages", [q.value, fCity.value, fPlat.value]), HEAD.concat(flat(visible, linksOf)));
+  });
+  $("export-all").addEventListener("click", function () {
+    DS.downloadCSV("deepsetu-social-pages.csv", HEAD.concat(flat(D.social, function (s) { return s.links; })));
   });
   fCity.addEventListener("change", render);
   fPlat.addEventListener("change", render);
