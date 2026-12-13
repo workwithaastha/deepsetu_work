@@ -2,7 +2,7 @@
 
 Read this first. It tells you what this repo is, what is safe to do, where things stand and how to rebuild them.
 
-Last updated: 2026-12-10.
+Last updated: 2026-12-14.
 
 ## What this is
 
@@ -14,20 +14,26 @@ DeepSetu AI Technologies (https://deepsetuai.in) trains students and colleges in
 
 ## Where things stand
 
-- Research, drafts, website, Kanpur team pack and a first-week send plan are done.
-- **No outreach mail has been sent from this project.** The next step belongs to the team: send one test mail, then start the plan on Monday 14 December 2026.
-- Suggested next work, only if the user asks: recheck `low` and `unverified` addresses before mailing them; the same team pack for other cities; more districts after the first replies show which college types answer.
+- **Outreach has started.** On 14 December 2026 the user sent 14 mails from hr@deepsetuai.in, each with a brochure made for that college: all 8 Kanpur technical colleges and all 6 Kanpur mixed-group colleges.
+- **Ready, not yet confirmed sent:** 5 Kanpur management colleges (`pdf/mail/Kanpur_Management/`).
+- **Record of sends:** `pdf/mail/sent_log.csv` (local). Check it before preparing mail, so nobody is mailed twice.
+- **Next:** watch for replies and bounced mails; follow up on 21 December 2026 with those who have not replied; phone calls are planned for later (user's choice). Then the remaining Kanpur types (general, women's, agriculture, industry, unknown).
+- `pdf/mail/restore_14_sent.json` marks the 14 as sent in the website tracker (Tracker, Restore). Restore it once, before adding notes to those colleges.
 
 ## Hard rules
 
-1. **Never send email.** Draft only. A human sends after checking the recipients.
+1. **Never send email.** Prepare mail files; a human sends them. The user wants one mail at a time, after they confirm it.
 2. **Do not harvest personal contacts.** Collect institutional or college-published addresses (info@, admission@, placement@, principal@, director@). Do not search for individuals' personal Gmail, Yahoo or LinkedIn details. Names of office-holders may be used for greetings only, taken from official sources.
 3. **Keep data files local.** This repo is **public**. Commit only `site/`, `index.html`, `tools/` and docs. CSVs, Excel files, `pdf/` and `discovered_raw.txt` are in `.gitignore`. Note that `site/data/data.js` is generated from the CSVs and is public.
 4. **Label confidence.** Contacts from the directory PDF are `unverified`. Third-party listings are `low` or `medium`. Only an official college page earns `high`.
 5. **No personal mobiles of staff** in any file. Mobiles that a college publishes as its office or helpline number are allowed.
 6. **The connected Gmail connector is a personal account** (not hr@deepsetuai.in). Do not create drafts there for real outreach.
 7. Do not add a permission rule to `.claude/settings.local.json` for yourself. The user adds permission rules.
-8. Commit or push only when the user asks.
+8. **Always commit and push to GitHub `main`** after every change, without being asked (user rule, 14 Dec 2026).
+9. **No co-author or other attribution lines** in commit messages (user rule, 14 Dec 2026).
+10. **Keep this file current.** Update it whenever the work, the rules or the files change.
+
+Because pushing is automatic, add files by name (never `git add -A`) and check `git status` first: rule 3 still applies.
 
 ## Files
 
@@ -41,6 +47,10 @@ DeepSetu AI Technologies (https://deepsetuai.in) trains students and colleges in
 | `tools/build_report.py` | yes | CSVs to `pdf/DeepSetu_Outreach_Analysis.pdf`. Also holds the email and message templates, call scripts, college-type rules and older Kanpur phone numbers |
 | `tools/build_kanpur_pdf.py` | yes | Kanpur team pack: `pdf/DeepSetu_Kanpur_Colleges.pdf` and `DeepSetu_Kanpur_Colleges.xlsx`. Needs Microsoft Edge |
 | `tools/build_send_plan.py` | yes | `DeepSetu_First_Week_Plan.xlsx`: best 100 colleges, 20 a day for five days |
+| `tools/build_brochure.py` | yes | One brochure for one college (6 pages for technical and mixed, 5 for others). Needs `logo_dark_alpha.png`, `logo_light.png` and Microsoft Edge |
+| `tools/build_mail.py` | yes | One `.eml` per college with its brochure attached, for a city and type, plus `recipients.csv` |
+| `logo_dark_alpha.png`, `logo_light.png`, `icon_alpha.png` | yes | Company logos |
+| `site/img/` | yes | Small logo copies used by the website |
 | `tools/import_districts.py` | yes | Validates district research JSON and merges it into the CSVs. Holds the list of unsafe college domains |
 | `tools/crawl_emails.py` | yes | Crawler for published emails. The auto-mode safety check blocked running it, so it has not been used |
 | `outreach_master.csv` | no | 52 addresses, 31 institutions, from the directory PDF |
@@ -79,20 +89,43 @@ To add a district: write `<district>.json` (format in the header of `tools/impor
 
 To add or change contacts: edit `outreach_master.csv` or `placement_contacts.csv`, rebuild, then commit `site/data/data.js`.
 
+## Sending a batch
+
+```powershell
+# City and college type as shown on the website, e.g. Kanpur Technical, Kanpur "Mixed / group"
+uv run --with pillow --with segno --with reportlab python tools/build_mail.py Kanpur Management
+```
+
+It writes `pdf/mail/<City>_<Type>/`: the brochures, one mail file per college, `recipients.csv` and a zip. Rebuilding replaces the folder's mail files.
+
+1. Check `recipients.csv`; open the college website for any `low` or `unverified` address. Check the domain has a mail server (`nslookup -type=mx domain`).
+2. Show the user one mail and wait for their confirmation.
+3. The user imports the `.eml` into **Drafts** in webmail (More, Import messages), checks it and presses Send.
+4. Add the college to `pdf/mail/sent_log.csv`.
+
+Recipients: placement office in To, head of the institute in CC, else the best official address. `ADDRESS` in the script overrides an address that cannot receive mail; `NAMES` tidies directory labels that would read badly. Keep it near 20 mails a day.
+
+## The brochure
+
+Cover (logo, college name, headline by college type), proposal, teaching areas and formats, then for technical and mixed colleges a 10-day faculty programme and project ideas, and last how we work and contacts with clickable Call, WhatsApp, Email and Website buttons. Decisions: no "Prepared for" label, no photos (the ones in the company proposal may show another organisation's classes), no fees, clients or trainer numbers, closing line "Let's have a first discussion". Technical headline: "Bridging your classrooms to real AI and cloud work".
+
 ## The website (`site/`)
 
-Live at https://workwithaastha.github.io/deepsetu_work/ (GitHub Pages, source `main`, path `/`).
+Live at https://workwithaastha.github.io/deepsetu_work/ (GitHub Pages, source `main`, path `/`). Navy and gold company brand: sidebar on wide screens, top bar on phones.
 
 | Page | What it does |
 |---|---|
 | `index.html` | Counts and brochure downloads |
 | `contacts.html` | Search, filter, sort, copy emails, CSV export |
 | `drafts.html` | Draft per college; copy recipients, subject, body, follow-up, WhatsApp and Hindi text. **Copy with bold** bolds the college name, bullet headings and "free first discussion" (rules in `js/drafts.js`) |
-| `tracker.html` | Top 20 per city, send status, 7-day follow-up reminder (`localStorage` key `ds-send`) |
+| `tracker.html` | Filter by city, college type and status; 7-day follow-up reminder (`localStorage` key `ds-send`) |
 | `call-sheet.html` | 442 colleges, script, status, notes, follow-up date (`ds-calls`). Says when a phone number needs confirming |
 | `social.html` | Official social pages |
 
-Notes and statuses save in one browser only and do not sync. Export CSV for a copy. Light and dark theme is saved per device (`ds-theme`). Ranking is a heuristic on college type and address quality, not a measure of interest.
+- Every list page has **Export shown** (follows the filters) and **Export all**.
+- Tracker and call sheet exports have the same 13 columns: college, city or district, type, emails, phone, email status, date sent, days since sent, follow-up date, follow-up due, notes, call status, call date. The user chose these; keep message text and ranking details out.
+- **Backup** and **Restore** (tracker and call sheet) save marks and notes to a JSON file and load it elsewhere. Restore accepts only known colleges and text fields.
+- Marks save in one browser only and do not sync between people.
 
 Rules for editing the site:
 
@@ -102,7 +135,7 @@ Rules for editing the site:
 - Every page has `noindex`. Keep it. `robots.txt` disallows everything.
 - Respect `prefers-reduced-motion` and keep labels and focus outlines.
 
-Tests: a jsdom smoke test and an axe-core accessibility check were run from a temporary folder before publishing. They are **not committed**, so write equivalent checks after changing page scripts. To confirm a deploy: `gh api repos/workwithaastha/deepsetu_work/pages/builds/latest --jq '.status + " " + .commit'`.
+Tests: page scripts have been checked with temporary jsdom scripts and headless Edge screenshots. They are **not committed**, so write equivalent checks after changing page scripts. The accessibility check has not been rerun since the restyle. To confirm a deploy: `gh run list --limit 2`, then check the live file. Pushes made close together cancel the earlier deploy, and the Pages build API can then report `errored` even though the newest run succeeds.
 
 ## Current numbers
 
@@ -132,13 +165,17 @@ Still to do by the user: send a test to a Gmail address and confirm SPF, DKIM an
 - **CSJMU list names** cut or merged in the source are marked `*` in the Kanpur pack.
 - **Unsafe college domains** (spam, casino or unrelated redirects) are listed in `tools/import_districts.py`. Do not link to them.
 - **Analyst PDF** profiles and drafts still cover Kanpur and Lucknow only.
+- **Brochure claims to confirm:** the 10-day programme was written for another university; deliverables, day split and trainer screening must be true in practice.
+- **WhatsApp button** assumes +91 91319 72687 is on WhatsApp.
 - **User housekeeping:** delete the IIT Kanpur test draft in the personal Gmail; remove the crawler permission rule from `.claude/settings.local.json`.
 - **Website checklist:** not done: manual screen-reader and real-phone check; response headers (GitHub Pages cannot set HSTS or frame blocking); monitoring.
 
 ## Decisions so far
 
 - Brand name for all outreach: **DeepSetu AI Technologies**. Sender name spelling confirmed: **Astha Shuka**.
-- Draft only, no sending. The user reviews.
+- Draft only, no sending by the agent. The user reviews and sends.
+- Order of outreach: Kanpur technical, then mixed groups, then management.
+- Brochures are attached to the first mail.
 - First audience: Kanpur and Lucknow, all colleges, including personal-mail contacts from the user's own PDF, flagged as such.
 - **Medical colleges are left out** (medical, dental, nursing, pharmacy, paramedical, AYUSH), 12 Dec 2026. CSV rows are kept; `medical()` in `tools/build_site_data.py` and `MEDICAL` in `tools/build_report.py` filter them.
 - Scope per district: likely buyers (universities, engineering, management, computer applications, larger PG colleges).
