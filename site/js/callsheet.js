@@ -96,20 +96,19 @@
   [fSeg, fDist, fStatus, fPhone, fDue].forEach(function (c) { c.addEventListener("change", render); });
   q.addEventListener("input", DS.debounce(render, 150));
   $("copy-script").addEventListener("click", function (e) { DS.copy(currentScript(), e.currentTarget, "Copied script"); });
-  // Each row carries the call notes and the email marks for the same college.
+  // Each row carries the call status and the email marks of the same college.
   function exportRows(rows, name) {
-    var head = ["Priority", "College", "District", "Type", "Locality", "Phone", "Phone note", "Call status", "Call date",
-      "Spoke to", "Designation", "Official email given", "Call follow-up date", "Call notes",
-      "Emails", "Email status", "Date sent", "Days since sent", "Email follow-up date", "Email notes", "Exported on"];
+    var head = ["College", "District", "College type", "Emails", "Phone", "Email status", "Date sent", "Days since sent",
+      "Follow-up date", "Follow-up due", "Notes", "Call status", "Call date"];
     var drafts = {}, sent = {};
     D.drafts.forEach(function (d) { drafts[d.name] = d; drafts[d.institution] = d; });
     try { sent = JSON.parse(localStorage.getItem("ds-send") || "{}") || {}; } catch (e) { sent = {}; }
     DS.downloadCSV(name, [head].concat(rows.map(function (c) {
       var r = store[c.id] || {}, d = drafts[c.college], m = (d && sent[d.id]) || {};
-      return [c.priority, c.college, c.district, c.segment, c.locality, c.phone, c.phoneNote, r.status || "Not called",
-        r.date || "", r.spoke || "", r.role || "", r.email || "", r.follow || "", r.notes || "",
-        d ? d.to.join(", ") : "", d ? m.status || "Not sent" : "No email on file", m.sent || "",
-        DS.daysSince(m.sent), DS.addDays(m.sent, 7), m.notes || "", today()];
+      var overdue = m.status === "Sent" && DS.daysSince(m.sent) >= 7;
+      return [c.college, c.district, c.segment, d ? d.to.join(", ") : "", c.phone,
+        d ? m.status || "Not sent" : "No email on file", m.sent || "", DS.daysSince(m.sent), DS.addDays(m.sent, 7),
+        overdue ? "Yes" : "", m.notes || "", r.status || "Not called", r.date || ""];
     })));
   }
   $("export").addEventListener("click", function () {
