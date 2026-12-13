@@ -14,11 +14,10 @@ DeepSetu AI Technologies (https://deepsetuai.in) trains students and colleges in
 
 ## Where things stand
 
-- **Outreach has started.** On 14 December 2026 the user sent 14 mails from hr@deepsetuai.in, each with a brochure made for that college: all 8 Kanpur technical colleges and all 6 Kanpur mixed-group colleges.
-- **Ready, not yet confirmed sent:** 5 Kanpur management colleges (`pdf/mail/Kanpur_Management/`).
+- **Outreach has started.** On 14 December 2026 the user sent 19 mails from hr@deepsetuai.in, each with a brochure made for that college: all 8 Kanpur technical, 6 mixed-group and 5 management colleges.
 - **Record of sends:** `pdf/mail/sent_log.csv` (local). Check it before preparing mail, so nobody is mailed twice.
 - **Next:** watch for replies and bounced mails; follow up on 21 December 2026 with those who have not replied; phone calls are planned for later (user's choice). Then the remaining Kanpur types (general, women's, agriculture, industry, unknown).
-- `pdf/mail/restore_14_sent.json` marks the 14 as sent in the website tracker (Tracker, Restore). Restore it once, before adding notes to those colleges.
+- `pdf/mail/restore_19_sent.json` marks all 19 as sent in the website tracker (Tracker, Restore). Restore it once, before adding notes to those colleges.
 
 ## Hard rules
 
