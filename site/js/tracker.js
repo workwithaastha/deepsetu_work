@@ -4,7 +4,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var KEY = "ds-send";
   var STATUSES = ["Not sent", "Sent", "Followed up", "Replied", "Meeting set", "Not interested", "Replied NO", "Bounced"];
-  var q = $("q"), fCity = $("f-city"), fStatus = $("f-status"), fTop = $("f-top"), fDue = $("f-due"), list = $("list");
+  var q = $("q"), fCity = $("f-city"), fStatus = $("f-status"), fSeg = $("f-seg"), fTop = $("f-top"), fDue = $("f-due"), list = $("list");
 
   var store = {};
   try { store = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { store = {}; }
@@ -20,6 +20,7 @@
 
   DS.fillSelect(fCity, DS.uniq(D.drafts.map(function (d) { return d.city; })), "All cities");
   DS.fillSelect(fStatus, STATUSES, "All statuses");
+  DS.fillSelect(fSeg, DS.uniq(D.drafts.map(function (d) { return d.segment; })), "All types");
   var ordered = D.drafts.slice().sort(function (a, b) { return a.city.localeCompare(b.city) || a.rank - b.rank; });
 
   function card(d) {
@@ -63,7 +64,9 @@
     if (t && d.institution.toLowerCase().indexOf(t) === -1) return false;
     if (fCity.value && d.city !== fCity.value) return false;
     if (fStatus.value && r.status !== fStatus.value) return false;
-    if (fTop.checked && d.rank > 20 && !t) return false;
+    if (fSeg.value && d.segment !== fSeg.value) return false;
+    // Picking a type shows all of its colleges, not only those in a city's top 20.
+    if (fTop.checked && d.rank > 20 && !t && !fSeg.value) return false;
     if (fDue.checked && !due(r)) return false;
     return true;
   }
@@ -86,7 +89,7 @@
     $("count").textContent = shown.length + " of " + D.drafts.length + " colleges";
   }
 
-  [fCity, fStatus, fTop, fDue].forEach(function (c) { c.addEventListener("change", render); });
+  [fCity, fSeg, fStatus, fTop, fDue].forEach(function (c) { c.addEventListener("change", render); });
   q.addEventListener("input", DS.debounce(render, 150));
   $("export").addEventListener("click", function () {
     var head = ["City", "Rank", "Institution", "Emails", "Why", "Status", "Date sent", "Notes"];
