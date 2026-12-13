@@ -95,6 +95,16 @@
     return base + (tail ? "-" + tail : "") + ".csv";
   }
 
+  // Dates are "YYYY-MM-DD" from the date inputs; empty stays empty.
+  function addDays(date, n) {
+    var t = Date.parse(date || "");
+    return isNaN(t) ? "" : new Date(t + n * 864e5).toISOString().slice(0, 10);
+  }
+  function daysSince(date) {
+    var t = Date.parse(date || "");
+    return isNaN(t) ? "" : Math.floor((Date.parse(new Date().toISOString().slice(0, 10)) - t) / 864e5);
+  }
+
   // Backup and restore of the marks and notes kept in this browser.
   var SECTIONS = {
     "ds-send": { list: "drafts", blank: "Not sent", fields: ["status", "sent", "notes"] },
@@ -195,5 +205,5 @@
   // Fill a message template. split/join avoids "$" being treated specially in names.
   function fill(template, college) { return template.split("{college}").join(college); }
 
-  window.DS = { fill: fill, h: h, copy: copy, toast: toast, downloadCSV: downloadCSV, uniq: uniq, fileName: fileName, backup: backup, restore: restore, applyBackup: applyBackup, fillSelect: fillSelect, debounce: debounce };
+  window.DS = { fill: fill, h: h, copy: copy, toast: toast, downloadCSV: downloadCSV, uniq: uniq, fileName: fileName, addDays: addDays, daysSince: daysSince, backup: backup, restore: restore, applyBackup: applyBackup, fillSelect: fillSelect, debounce: debounce };
 })();

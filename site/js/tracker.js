@@ -91,11 +91,20 @@
 
   [fCity, fSeg, fStatus, fTop, fDue].forEach(function (c) { c.addEventListener("change", render); });
   q.addEventListener("input", DS.debounce(render, 150));
+  // Each row carries the email marks and whatever the call sheet holds for the same college.
   function exportRows(rows, name) {
-    var head = ["City", "Rank", "Institution", "Emails", "Why", "Status", "Date sent", "Notes"];
+    var head = ["City", "Rank", "College", "College type", "Emails", "Phone", "Email status", "Date sent", "Days since sent",
+      "Follow-up date", "Follow-up due", "Notes", "Call status", "Call date", "Spoke to", "Designation",
+      "Official email given", "Call follow-up date", "Call notes", "Email subject", "Email message", "Why in this order", "Exported on"];
+    var calls = {}, saved = {};
+    D.calls.forEach(function (c) { calls[c.college] = c; });
+    try { saved = JSON.parse(localStorage.getItem("ds-calls") || "{}") || {}; } catch (e) { saved = {}; }
     DS.downloadCSV(name, [head].concat(rows.map(function (d) {
-      var r = rec(d.id);
-      return [d.city, d.rank, d.institution, d.to.join(", "), d.why, r.status, r.sent, r.notes];
+      var r = rec(d.id), c = calls[d.name] || calls[d.institution] || {}, k = saved[c.id] || {};
+      return [d.city, d.rank, d.name, d.segment, d.to.join(", "), c.phone || "", r.status, r.sent,
+        DS.daysSince(r.sent), DS.addDays(r.sent, 7), due(r) ? "Yes" : "", r.notes,
+        k.status || "Not called", k.date || "", k.spoke || "", k.role || "", k.email || "", k.follow || "", k.notes || "",
+        d.subject, d.body, d.why, today()];
     })));
   }
   $("export").addEventListener("click", function () {
