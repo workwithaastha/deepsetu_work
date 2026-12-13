@@ -20,6 +20,8 @@ SENDER = "Astha Shuka <hr@deepsetuai.in>"
 ATTACHED = "I have attached a short brochure prepared for {name}."
 # Directory labels that would read badly in a letter or on a cover.
 NAMES = {"VSEF institutions / group": "VSEF Group of Institutions"}
+# Where the listed address cannot receive mail: the one on the college's own website.
+ADDRESS = {"Yashraj Institute of Professional Studies": "yashrajcollege@gmail.com"}
 
 
 def data():
@@ -103,10 +105,13 @@ def main(city, segment):
             sys.exit(f"No brochure for {draft['name']}")
         contacts = [c for c in d["contacts"] if c["institution"] == draft["institution"]]
         to, cc = recipients(contacts)
+        level = {c["email"]: c["confidence"] for c in contacts}
+        if draft["name"] in ADDRESS:
+            to, cc = ADDRESS[draft["name"]], None
+            level[to] = "high"
         path = folder / f"{number:02d}_{slug}.eml"
         path.write_bytes(bytes(message(draft, to, cc, pdf)))
         files.append(path)
-        level = {c["email"]: c["confidence"] for c in contacts}
         rows.append([number, draft["name"], to, level[to], cc or "", level.get(cc, ""), path.name])
         print(f"{number}. {draft['name']}\n   To: {to} ({level[to]})" + (f"\n   Cc: {cc} ({level[cc]})" if cc else ""))
 
