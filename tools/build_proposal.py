@@ -93,6 +93,7 @@ with your college to develop students' technical abilities and improve their emp
     total = len(pages) + 1
     contact = f"""<div class="contact"><div>
 <h3>Let's have a first discussion</h3>
+<p><b>DeepSetu AI Technologies</b></p>
 <p>+91 91319 72687 &nbsp; hr@deepsetuai.in</p>
 <div class="buttons"><a href="tel:+919131972687">Call</a><a href="https://wa.me/919131972687">WhatsApp</a>
 <a href="{MAIL}">Email</a><a href="{brochure.SITE}">Website</a></div>
