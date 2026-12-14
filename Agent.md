@@ -47,6 +47,7 @@ Because pushing is automatic, add files by name (never `git add -A`) and check `
 | `tools/build_kanpur_pdf.py` | yes | Kanpur team pack: `pdf/DeepSetu_Kanpur_Colleges.pdf` and `DeepSetu_Kanpur_Colleges.xlsx`. Needs Microsoft Edge |
 | `tools/build_send_plan.py` | yes | `DeepSetu_First_Week_Plan.xlsx`: best 100 colleges, 20 a day for five days |
 | `tools/build_brochure.py` | yes | One brochure for one college (6 pages for technical and mixed, 5 for others). Needs `logo_dark_alpha.png`, `logo_light.png` and Microsoft Edge |
+| `tools/build_proposal.py` | yes | The common training and placement proposal (same for every college): `pdf/DeepSetu_Training_Placement_Proposal.pdf`, 4 pages |
 | `tools/build_mail.py` | yes | One `.eml` per college with its brochure attached, for a city and type, plus `recipients.csv` |
 | `logo_dark_alpha.png`, `logo_light.png`, `icon_alpha.png` | yes | Company logos |
 | `site/img/` | yes | Small logo copies used by the website |
@@ -107,6 +108,10 @@ Recipients: placement office in To, head of the institute in CC, else the best o
 ## The brochure
 
 Cover (logo, college name, headline by college type), proposal, teaching areas and formats, then for technical and mixed colleges a 10-day faculty programme and project ideas, and last how we work and contacts with clickable Call, WhatsApp, Email and Website buttons. Decisions: no "Prepared for" label, no photos (the ones in the company proposal may show another organisation's classes), no fees, clients or trainer numbers, closing line "Let's have a first discussion". Technical headline: "Bridging your classrooms to real AI and cloud work".
+
+## The common proposal
+
+For 2nd to 4th year students, shared with any college (user's content, 14 Dec 2026): five programmes, 3 months on campus, technical Rs 1,500 per student per month, placement Rs 2,000 per student paid once, fees negotiable, free online soft skills training, certificates, pre and post assessment. The user confirmed the trainers previously taught at LPU, Chitkara University, Amity University and UPES Dehradun.
 
 ## The website (`site/`)
 
