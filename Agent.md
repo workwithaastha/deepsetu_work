@@ -48,6 +48,7 @@ Because pushing is automatic, add files by name (never `git add -A`) and check `
 | `tools/build_send_plan.py` | yes | `DeepSetu_First_Week_Plan.xlsx`: best 100 colleges, 20 a day for five days |
 | `tools/build_brochure.py` | yes | One brochure for one college (6 pages for technical and mixed, 5 for others). Needs `logo_dark_alpha.png`, `logo_light.png` and Microsoft Edge |
 | `tools/build_proposal.py` | yes | The common training and placement proposal (same for every college): `pdf/DeepSetu_Training_Placement_Proposal.pdf`, 4 pages |
+| `tools/build_quotation.py` | yes | Quotation template `DeepSetu_Quotation_Template.xlsx` (local): fill the yellow cells, totals calculate, save as PDF. GST 0 until the company's status is confirmed |
 | `tools/build_mail.py` | yes | One `.eml` per college with its brochure attached, for a city and type, plus `recipients.csv` |
 | `logo_dark_alpha.png`, `logo_light.png`, `icon_alpha.png` | yes | Company logos |
 | `site/img/` | yes | Small logo copies used by the website |
