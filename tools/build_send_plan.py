@@ -1,106 +1,106 @@
-"""Build a five-day send plan for the best 100 colleges, as an Excel file for the team.
+"""Make a day-by-day send plan for the mail drafts in pdf/mail/.
 
-Usage: uv run --with openpyxl python tools/build_send_plan.py [first Monday, YYYY-MM-DD]
-Reads site/data/data.js (run build_site_data.py first). Nothing is sent. The output is gitignored.
+Usage: python tools/build_send_plan.py [start-date YYYY-MM-DD] [per-day]
+Writes pdf/mail/send_plan.csv, pdf/mail/send_plan.md and site/data/plan.js (college names only, for the site). Sundays are skipped. Mails to one
+organisation's domain are never sent on the same day (free mail domains are exempt).
+Nothing is sent: a human imports each day's files into Drafts and presses Send.
 """
-import datetime
+import csv
+import datetime as dt
 import json
-import os
-import re
+import pathlib
 import sys
 
-from openpyxl import Workbook
-from openpyxl.styles import Alignment, Font, PatternFill
+import build_mail
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "DeepSetu_First_Week_Plan.xlsx")
-PER_DAY, DAYS = 20, 5
-TRUST = {"high": 0, "medium": 1}
-# National institutes run their own training; they are not a first-week target.
-SKIP = re.compile(r"\b(IIT|IIIT|IIM|NIT)\b|Indian Institute of|National Institute of Technology", re.I)
-
-
-def role_order(role):
-    for i, pattern in enumerate(("placement|tnp|training", "director|principal|dean", "registrar|info|general")):
-        if re.search(pattern, role, re.I):
-            return i
-    return 3
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+MAIL = ROOT / "pdf" / "mail"
+FREE = {"gmail.com", "yahoo.com", "yahoo.co.in", "rediffmail.com"}
+CITIES = ["Kanpur", "Lucknow", "Ghaziabad", "Noida", "Varanasi", "Prayagraj", "Meerut", "Gorakhpur", "Bareilly", "Agra"]
+TYPES = ["Technical", "Mixed", "Management", "General", "Women's", "Industry", "Education", "Law", "Unknown"]
+# Kanpur colleges already mailed on 14 December are in Kanpur_Technical, _Mixed and _Management: leave them out.
+SENT = {"Kanpur_Technical", "Kanpur_Mixed", "Kanpur_Management", "Proposal_Kanpur"}
 
 
-def pick(data):
-    """The colleges with a trustworthy official-domain address, best first, one per address domain."""
-    contacts = {}
-    for c in data["contacts"]:
-        if not c["personal"] and c["confidence"] in TRUST:
-            contacts.setdefault(c["institution"], []).append(c)
-    chosen, domains = [], set()
-    for d in sorted(data["drafts"], key=lambda d: (-d["score"], d["rank"], d["city"])):
-        rows = contacts.get(d["institution"])
-        if not rows or SKIP.search(d["name"]):
+def rank(folder):
+    city, kind = folder.split("_", 1)
+    return CITIES.index(city), TYPES.index(kind) if kind in TYPES else 99
+
+
+def main(start, per_day):
+    items = []
+    for folder in sorted((p for p in MAIL.iterdir() if p.is_dir() and p.name not in SENT and "_" in p.name),
+                         key=lambda p: rank(p.name)):
+        with open(folder / "recipients.csv", encoding="utf-8-sig") as f:
+            for row in csv.DictReader(f):
+                city, kind = folder.name.split("_", 1)
+                items.append({"city": city, "type": kind, "college": row["College"], "to": row["To"],
+                              "cc": row["Cc"], "file": f"{folder.name}/{row['Mail file']}",
+                              "domain": row["To"].split("@")[1]})
+    queue, day, plan = list(items), start, []
+    used = {}  # domain -> last day used
+    while queue:
+        if day.weekday() == 6:
+            day += dt.timedelta(days=1)
             continue
-        best = min(rows, key=lambda c: (TRUST[c["confidence"]], role_order(c["role"]), c["email"]))
-        domain = best["email"].split("@")[1]
-        if domain in domains:
-            continue
-        domains.add(domain)
-        chosen.append((d, best))
-        if len(chosen) == PER_DAY * DAYS:
-            break
-    return chosen
+        today = []
+        # Shared-domain mails go first, so they do not pile up at the end of the plan.
+        count = {}
+        for it in queue:
+            count[it["domain"]] = count.get(it["domain"], 0) + 1
+        shared = [it for it in queue if count[it["domain"]] > 1 and it["domain"] not in FREE]
+        for it in shared + [x for x in queue if x not in shared]:
+            if len(today) == per_day:
+                break
+            last = used.get(it["domain"])
+            if it["domain"] not in FREE and last and (day - last).days < 1:
+                continue
+            today.append(it)
+            queue.remove(it)
+            used[it["domain"]] = day
+        plan += [(day, it) for it in today]
+        day += dt.timedelta(days=1)
 
-
-def main(start):
-    with open(os.path.join(ROOT, "site", "data", "data.js"), encoding="utf-8") as f:
-        text = f.read()
-    data = json.loads(text[text.index("{"):text.rindex("}") + 1])
-    phones = {c["college"]: c["phone"] for c in data["calls"] if c["phone"]}
-
-    wb = Workbook()
-    ws = wb.active
-    ws.title = "Send plan"
-    ws.append(["Day", "Date", "No.", "College", "City", "Type", "Send to", "Confidence", "Subject", "Message",
-               "Phone", "Follow up on", "Sent?", "Reply", "Notes"])
-    chosen = pick(data)
-    for i, (d, c) in enumerate(chosen):
-        day = start + datetime.timedelta(days=i // PER_DAY)
-        ws.append([day.strftime("%A"), day, i + 1, d["name"], d["city"], d["segment"], c["email"], c["confidence"],
-                   d["subject"], d["body"], phones.get(d["name"], ""), day + datetime.timedelta(days=7), "", "", ""])
-    for row in ws.iter_rows():
-        for cell in row:
-            if isinstance(cell.value, str) and cell.value.startswith("="):
-                cell.data_type = "s"  # never let collected text run as a formula
-            if isinstance(cell.value, datetime.date):
-                cell.number_format = "DD MMM"
-            cell.alignment = Alignment(vertical="top", wrap_text=cell.column_letter != "J")
-    for cell in ws[1]:
-        cell.font = Font(bold=True)
-        cell.fill = PatternFill("solid", fgColor="DDDDDD")
-    for letter, width in zip("ABCDEFGHIJKLMNO", (11, 9, 5, 44, 12, 22, 36, 11, 44, 40, 24, 12, 7, 20, 24)):
-        ws.column_dimensions[letter].width = width
-    for r in range(2, ws.max_row + 1):
-        ws.row_dimensions[r].height = 30  # keeps long messages from stretching the rows
-    ws.freeze_panes = "E2"
-    ws.auto_filter.ref = ws.dimensions
-
-    rules = wb.create_sheet("Before sending")
-    for line in ["Send from hr@deepsetuai.in, one college per mail. Do not use BCC lists.",
-                 "Day 1: first send one test to your own Gmail. Open 'Show original' and check SPF, DKIM and DMARC say PASS.",
-                 "Spread the 20 mails over the day. Attach nothing in the first mail.",
-                 "Open the college website for any 'medium' address before sending.",
-                 "If more than 3 mails bounce in a day, stop and check the addresses.",
-                 "If a college asks you to stop, mark it and never mail it again.",
-                 "Follow up once, after 7 days, only if there was no reply."]:
-        rules.append([line])
-    rules.column_dimensions["A"].width = 110
-    wb.save(OUT)
-    print(f"{len(chosen)} colleges from {start:%d %b %Y}:", dict(__import__("collections").Counter(d["city"] for d, _ in chosen)))
-    print("confidence:", dict(__import__("collections").Counter(c["confidence"] for _, c in chosen)))
+    with open(MAIL / "send_plan.csv", "w", newline="", encoding="utf-8-sig") as f:
+        out = csv.writer(f)
+        out.writerow(["Day", "Date", "No", "City", "Type", "College", "To", "Cc", "Mail file", "Sent"])
+        days = sorted({d for d, _ in plan})
+        for d, it in plan:
+            n = [x for x in plan if x[0] == d].index((d, it)) + 1
+            out.writerow([days.index(d) + 1, f"{d:%a %d %b %Y}", n, it["city"], it["type"], it["college"],
+                          it["to"], it["cc"], it["file"], ""])
+    lines = [f"# Send plan: {len(plan)} mails over {len(days)} days ({per_day} a day, no Sundays)", "",
+             "Brochure only. Send a college its proposal only after it replies.", "",
+             "| Day | Date | Mails | Cities and types |", "|---|---|---|---|"]
+    for i, d in enumerate(days, 1):
+        todays = [it for x, it in plan if x == d]
+        groups = []
+        for it in todays:
+            g = f"{it['city']} {it['type']}"
+            if g not in groups:
+                groups.append(g)
+        names = [it["city"] + " " + it["type"] for it in todays]
+        parts = ", ".join("%s (%d)" % (g, names.count(g)) for g in groups)
+        lines.append("| %d | %s | %d | %s |" % (i, d.strftime("%a %d %b"), len(todays), parts))
+    lines += ["", "Follow-up on Mon 21 Dec 2026: the 19 Kanpur colleges mailed on 14 Dec, those with no reply."]
+    # The site shows names, never addresses. Ids match the tracker's, so marks line up.
+    ids = {build_mail.NAMES.get(d["name"], d["name"]): d["id"] for d in build_mail.data()["drafts"]}
+    with open(MAIL / "sent_log.csv", encoding="utf-8-sig") as f:
+        followup = [r["College"] for r in csv.DictReader(f) if r["Sent on"]]
+    site = {"perDay": per_day, "days": [
+        {"n": i, "date": f"{d:%Y-%m-%d}", "colleges": [
+            {"id": ids.get(it["college"], ""), "name": it["college"], "city": it["city"], "type": it["type"]}
+            for x, it in plan if x == d]} for i, d in enumerate(days, 1)],
+        "followup": {"date": "2026-12-21", "colleges": [
+            {"id": ids.get(n, ""), "name": n} for n in followup]}}
+    missing = [c["name"] for day in site["days"] for c in day["colleges"] if not c["id"]]
+    if missing:
+        sys.exit(f"No tracker id for: {missing}")
+    (ROOT / "site" / "data" / "plan.js").write_text("window.PLAN = " + json.dumps(site, ensure_ascii=False) + ";\n", encoding="utf-8")
+    (MAIL / "send_plan.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print("\n".join(lines))
 
 
 if __name__ == "__main__":
-    if len(sys.argv) > 1:
-        first = datetime.date.fromisoformat(sys.argv[1])
-    else:
-        today = datetime.date.today()
-        first = today + datetime.timedelta(days=7 - today.weekday())  # next Monday
-    main(first)
+    s = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else dt.date(2026, 12, 19)
+    main(s, int(sys.argv[2]) if len(sys.argv) > 2 else 20)

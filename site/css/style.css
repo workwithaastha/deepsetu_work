@@ -223,3 +223,7 @@ footer { max-width: var(--maxw); margin: 0 auto; padding: 0 16px 30px; color: va
 }
 @media print { body { padding-left: 0; } }
 @media (prefers-reduced-motion: reduce) { .linkcard { transition: none; } .linkcard:hover { transform: none; } }
+
+/* Send plan */
+.plan-list { margin: 10px 0 0; padding-left: 22px; }
+.plan-list li { margin: 4px 0; }

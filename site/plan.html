@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>Send plan | DeepSetu Outreach Hub</title>
+<meta name="description" content="Day-by-day plan for sending the college emails.">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">DeepSetu AI Technologies<small>College outreach hub</small></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Dashboard</a>
+      <a href="contacts.html">Contacts</a>
+      <a href="drafts.html">Email drafts</a>
+      <a href="plan.html" aria-current="page">Send plan</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="call-sheet.html">Call sheet</a>
+      <a href="social.html">Social pages</a>
+    </nav>
+    <button class="theme-btn" id="theme-btn" type="button">Dark mode</button>
+  </div>
+</header>
+<main id="main">
+<h1>Send plan</h1>
+<p class="lead">Which colleges to email each day. First mails carry only the brochure; send a college its proposal after it replies. The same college is never mailed twice in one day. Marks here are the same as in the Tracker and save in this browser only.</p>
+<div class="toolbar" role="group" aria-label="Plan actions">
+  <div class="actions">
+    <button class="btn primary" type="button" id="export">Export plan</button>
+    <button class="btn" type="button" id="backup">Backup</button>
+    <button class="btn" type="button" id="restore">Restore</button>
+    <span class="count" id="count" aria-live="polite"></span>
+  </div>
+</div>
+<div id="followup"></div>
+<div id="list"></div>
+</main>
+<footer>Internal working tool. Nothing here is sent automatically. Import each day's mail files into the Drafts folder, check them, and press Send yourself.</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data/data.js"></script>
+<script src="data/plan.js"></script>
+<script src="js/plan.js"></script>
+</body>
+</html>
