@@ -22,7 +22,13 @@ ATTACHED = "I have attached a short brochure prepared for {name}."
 NAMES = {"VSEF institutions / group": "VSEF Group of Institutions",
          "Goel Institute / Goel Group": "Goel Group of Institutions",
          "Shri Ramswaroop Memorial group / SRMBS": "Shri Ramswaroop Memorial Group of Institutions",
-         "Babu Banarasi Das (BBD) group": "Babu Banarasi Das Group of Institutions"}
+         "Babu Banarasi Das (BBD) group": "Babu Banarasi Das Group of Institutions",
+         "I.T.S - Institute of Technology & Science / School of Management, Mohan Nagar (PG)": "I.T.S School of Management, Mohan Nagar",
+         "Kashi Institute of Technology (incl. Kashi Institute of Pharmacy)": "Kashi Institute of Technology",
+         "ICAR-Indian Veterinary Research Institute (Deemed University), Izatnagar": "ICAR-Indian Veterinary Research Institute, Izatnagar",
+         "Rajshree Group of Institutions (Rajshree Institute of Management & Technology)": "Rajshree Group of Institutions",
+         "IAMR Group of Institutions (Institute of Advanced Management and Research)": "IAMR Group of Institutions",
+         "INMANTEC Institutions (Integrated Academy of Management and Technology)": "INMANTEC Institutions"}
 # Where the listed address cannot receive mail: the one on the college's own website.
 ADDRESS = {"Yashraj Institute of Professional Studies": "yashrajcollege@gmail.com"}
 
