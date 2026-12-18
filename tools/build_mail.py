@@ -19,7 +19,10 @@ ROOT = brochure.ROOT
 SENDER = "Astha Shuka <hr@deepsetuai.in>"
 ATTACHED = "I have attached a short brochure prepared for {name}."
 # Directory labels that would read badly in a letter or on a cover.
-NAMES = {"VSEF institutions / group": "VSEF Group of Institutions"}
+NAMES = {"VSEF institutions / group": "VSEF Group of Institutions",
+         "Goel Institute / Goel Group": "Goel Group of Institutions",
+         "Shri Ramswaroop Memorial group / SRMBS": "Shri Ramswaroop Memorial Group of Institutions",
+         "Babu Banarasi Das (BBD) group": "Babu Banarasi Das Group of Institutions"}
 # Where the listed address cannot receive mail: the one on the college's own website.
 ADDRESS = {"Yashraj Institute of Professional Studies": "yashrajcollege@gmail.com"}
 
