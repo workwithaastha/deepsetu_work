@@ -1,6 +1,7 @@
 """Build a brochure addressed to one college: 6 pages for technical and mixed colleges, 5 for others.
 
 Usage: uv run --with pillow --with segno python tools/build_brochure.py "Ajay Kumar Garg Engineering College"
+       uv run --with pillow --with segno python tools/build_brochure.py --common   (no college name; pdf/DeepSetu_Brochure_Common.pdf)
 Reads site/data/data.js (run build_site_data.py first) and the logo PNGs in the project root.
 Renders with headless Edge into pdf/. Nothing is sent.
 """
@@ -286,7 +287,7 @@ or API usage, if any, is charged separately.</p>""")
 {ticks(NEXT)}</div>""")
 
     total = len(pages) + 1
-    mail = f"mailto:hr@deepsetuai.in?subject={quote('Training enquiry from ' + name)}"
+    mail = f"mailto:hr@deepsetuai.in?subject={quote('Training enquiry from ' + name if name else 'Training enquiry')}"
     links = [(2, "Our proposal"), (3, "What we teach")]
     if seg in FDP_SEGMENTS:
         links.append((4, "10-day programme"))
@@ -310,13 +311,12 @@ or API usage, if any, is charged separately.</p>""")
 </section>""" for n, body in enumerate(pages, 2))
 
     return f"""<!DOCTYPE html>
-<html lang="en"><meta charset="utf-8"><title>DeepSetu AI Technologies: {escape(name)}</title>
+<html lang="en"><meta charset="utf-8"><title>DeepSetu AI Technologies{": " + escape(name) if name else ""}</title>
 <style>{CSS}</style>
 <section class="page" id="p1">
   <div class="hero">
     <img class="logo" src="{assets['dark']}" alt="DeepSetu AI Technologies">
-    <p class="college" style="font-size:{size}pt">{escape(name)}</p>
-    <p class="city">{escape(college['city'])}</p>
+    {f'<p class="college" style="font-size:{size}pt">{escape(name)}</p><p class="city">{escape(college["city"])}</p>' if name else ''}
     <h1>{HEADLINE[seg]}</h1>
     {SWOOSH}
   </div>
@@ -350,9 +350,12 @@ def build(college, out):
 def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
-    college = load_college(sys.argv[1])
+    if sys.argv[1] == "--common":
+        college, slug = {"name": "", "city": "", "segment": "Mixed / group"}, "Common"
+    else:
+        college = load_college(sys.argv[1])
+        slug = re.sub(r"[^A-Za-z0-9]+", "_", college["name"]).strip("_")
     os.makedirs(ROOT / "pdf", exist_ok=True)
-    slug = re.sub(r"[^A-Za-z0-9]+", "_", college["name"]).strip("_")
     out = ROOT / "pdf" / f"DeepSetu_Brochure_{slug}.pdf"
     out.unlink(missing_ok=True)
     build(college, out)

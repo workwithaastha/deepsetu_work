@@ -49,6 +49,7 @@ Because pushing is automatic, add files by name (never `git add -A`) and check `
 | `tools/build_brochure.py` | yes | One brochure for one college (6 pages for technical and mixed, 5 for others). Needs `logo_dark_alpha.png`, `logo_light.png` and Microsoft Edge |
 | `tools/build_proposal.py` | yes | The common training and placement proposal (same for every college): `pdf/DeepSetu_Training_Placement_Proposal.pdf`, 4 pages |
 | `tools/build_proposal_mail.py` | yes | Follow-up mails with the common proposal attached, one per college in `pdf/mail/sent_log.csv` (same To and Cc): `pdf/mail/Proposal_Kanpur/` (19 `.eml`, `recipients.csv`, zip). Drafts only, a human sends them |
+| `tools/build_common_mail.py` | yes | One mail with the common brochure (`build_brochure.py --common`) and the common proposal attached, for any single address: `pdf/mail/Common_<address>.eml` |
 | `tools/build_quotation.py` | yes | Quotation template `DeepSetu_Quotation_Template.xlsx` (local): fill the yellow cells, totals calculate, save as PDF. GST 0 until the company's status is confirmed |
 | `tools/build_mail.py` | yes | One `.eml` per college with its brochure attached, for a city and type, plus `recipients.csv` |
 | `logo_dark_alpha.png`, `logo_light.png`, `icon_alpha.png` | yes | Company logos |
