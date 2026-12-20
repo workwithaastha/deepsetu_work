@@ -16,7 +16,9 @@ from urllib.parse import urlsplit, urlunsplit
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CITY = {"lucknow": "Lucknow", "noida": "Noida", "ghaziabad": "Ghaziabad", "prayagraj": "Prayagraj", "varanasi": "Varanasi",
         "agra": "Agra", "meerut": "Meerut", "gorakhpur": "Gorakhpur", "bareilly": "Bareilly",
-        "mathura": "Mathura", "moradabad": "Moradabad", "aligarh": "Aligarh"}
+        "mathura": "Mathura", "moradabad": "Moradabad", "aligarh": "Aligarh",
+        "jhansi": "Jhansi", "muzaffarnagar": "Muzaffarnagar", "saharanpur": "Saharanpur", "sultanpur": "Sultanpur",
+        "ayodhya": "Ayodhya", "amethi": "Amethi", "raebareli": "Raebareli"}
 # Hand-collected rows exist for these cities, so an import only adds to them.
 ADD_ONLY = {"Lucknow"}
 TYPES = {"tech", "mgmt", "general", "mixed", "women", "law", "edu", "health"}
