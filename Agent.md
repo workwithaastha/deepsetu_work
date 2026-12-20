@@ -49,6 +49,7 @@ Because pushing is automatic, add files by name (never `git add -A`) and check `
 | `tools/build_brochure.py` | yes | One brochure for one college (6 pages for technical and mixed, 5 for others). Needs `logo_dark_alpha.png`, `logo_light.png` and Microsoft Edge |
 | `tools/build_proposal.py` | yes | The common training and placement proposal (same for every college): `pdf/DeepSetu_Training_Placement_Proposal.pdf`, 4 pages |
 | `tools/build_proposal_mail.py` | yes | Follow-up mails with the common proposal attached, one per college in `pdf/mail/sent_log.csv` (same To and Cc): `pdf/mail/Proposal_Kanpur/` (19 `.eml`, `recipients.csv`, zip). Drafts only, a human sends them |
+| `tools/build_followup_mail.py` | yes | Follow-up mails to the colleges of a city already mailed (from `sent_log.csv`, skips any with a reply noted), their own brochure attached: `pdf/mail/Followup/<City>/` |
 | `tools/build_send_plan.py` | yes | Day-by-day send plan: `pdf/mail/send_plan.csv`, `send_plan.md` and `site/data/plan.js` (names only). `python tools/build_send_plan.py 2026-12-19 20` (start date, mails a day). Sundays skipped; one college never twice in a day. Shown on the site page `plan.html` |
 | `tools/build_kanpur_directory.py` | yes | Branded directory of Kanpur colleges (name, email, phone, mailed): `pdf/DeepSetu_Kanpur_College_Directory.pdf`, 5 pages, gitignored |
 | `tools/build_common_mail.py` | yes | One mail with the common brochure (`build_brochure.py --common`) and the common proposal attached, for any single address: `pdf/mail/Common_<address>.eml` |
