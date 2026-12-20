@@ -16,7 +16,7 @@ import build_mail
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MAIL = ROOT / "pdf" / "mail"
 FREE = {"gmail.com", "yahoo.com", "yahoo.co.in", "rediffmail.com"}
-CITIES = ["Kanpur", "Lucknow", "Ghaziabad", "Noida", "Varanasi", "Prayagraj", "Meerut", "Gorakhpur", "Bareilly", "Agra"]
+CITIES = ["Kanpur", "Lucknow", "Ghaziabad", "Noida", "Varanasi", "Prayagraj", "Meerut", "Gorakhpur", "Bareilly", "Agra", "Mathura", "Moradabad", "Aligarh"]
 TYPES = ["Technical", "Mixed", "Management", "General", "Women's", "Industry", "Education", "Law", "Unknown"]
 # Kanpur colleges already mailed on 14 December are in Kanpur_Technical, _Mixed and _Management: leave them out.
 SENT = {"Kanpur_Technical", "Kanpur_Mixed", "Kanpur_Management", "Proposal_Kanpur"}
