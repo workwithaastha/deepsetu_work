@@ -18,7 +18,7 @@ from build_report import SIGN
 PDFS = [m.ROOT / "pdf" / "DeepSetu_Brochure_Common.pdf", m.ROOT / "pdf" / "DeepSetu_Training_Placement_Proposal.pdf"]
 TEXT = """Dear {greet},
 
-I am writing from DeepSetu AI Technologies, which provides AI, software and cloud training for students and colleges, and supplies screened trainers.
+I am writing from DeepSetu AI Technologies Pvt. Ltd, which provides AI, software and cloud training for students and colleges, and supplies screened trainers.
 
 I have attached two documents{forcollege}:
 - Brochure: what we teach, how we work and a sample 10-day faculty programme.

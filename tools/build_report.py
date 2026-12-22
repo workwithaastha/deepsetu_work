@@ -122,7 +122,7 @@ def tailored_email(name, seg):
     hook, bullets = PITCH[seg]
     body = [f"Subject: AI and skills training for students and faculty at {name}", "",
             "Dear Sir/Madam,", "",
-            "Greetings from DeepSetu AI Technologies. We train students and colleges in AI, software and cloud, "
+            "Greetings from DeepSetu AI Technologies Pvt. Ltd. We train students and colleges in AI, software and cloud, "
             "and supply experienced trainers to institutes and companies.", "",
             hook, "", f"For {name}, we would like to offer:"]
     body += [f"- {b}" for b in bullets]
@@ -146,7 +146,7 @@ TEMPLATES = {
                 "We would love to hear from you soon. Let's connect and know more: https://deepsetuai.in",
     "hindi": "विषय: {college} के विद्यार्थियों और शिक्षकों के लिए AI एवं कौशल प्रशिक्षण\n\n"
              "आदरणीय महोदय/महोदया,\n\n"
-             "DeepSetu AI Technologies की ओर से नमस्कार। हम विद्यार्थियों और कॉलेजों को AI, सॉफ़्टवेयर, क्लाउड, "
+             "DeepSetu AI Technologies Pvt. Ltd की ओर से नमस्कार। हम विद्यार्थियों और कॉलेजों को AI, सॉफ़्टवेयर, क्लाउड, "
              "एप्टीट्यूड और सॉफ़्ट स्किल्स का प्रशिक्षण देते हैं, और संस्थानों को अनुभवी प्रशिक्षक उपलब्ध कराते हैं।\n\n"
              "{college} के लिए हमारा प्रस्ताव:\n"
              "- विद्यार्थियों के लिए कार्यशाला, बूटकैंप और अतिथि व्याख्यान\n"
