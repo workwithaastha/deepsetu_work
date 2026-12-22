@@ -1,7 +1,7 @@
 """Make ready-to-import mail files, one per college, with its brochure attached.
 
 Usage: uv run --with pillow --with segno --with reportlab python tools/build_mail.py Kanpur Technical
-Writes pdf/mail/<City>_<Type>/*.eml, one zip of them, and recipients.csv. Nothing is sent:
+Writes pdf/mail/<City>/<Type>/*.eml, one zip of them, and recipients.csv. Nothing is sent:
 import the zip into the Drafts folder of hr@deepsetuai.in, check each mail, and press Send.
 """
 import csv
@@ -99,7 +99,7 @@ def main(city, segment):
                     key=lambda x: x["rank"])
     if not chosen:
         sys.exit(f"No colleges for {city} / {segment}")
-    folder = ROOT / "pdf" / "mail" / f"{city}_{segment.split()[0]}"
+    folder = ROOT / "pdf" / "mail" / city / segment.split()[0]
     folder.mkdir(parents=True, exist_ok=True)
     for old in folder.glob("*.eml"):
         old.unlink()

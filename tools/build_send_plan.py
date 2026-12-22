@@ -19,24 +19,26 @@ FREE = {"gmail.com", "yahoo.com", "yahoo.co.in", "rediffmail.com"}
 CITIES = ["Kanpur", "Lucknow", "Ghaziabad", "Noida", "Varanasi", "Prayagraj", "Meerut", "Gorakhpur", "Bareilly", "Agra", "Mathura", "Moradabad", "Aligarh",
           "Jhansi", "Muzaffarnagar", "Saharanpur", "Sultanpur", "Ayodhya", "Amethi", "Raebareli"]
 TYPES = ["Technical", "Mixed", "Management", "General", "Women's", "Industry", "Education", "Law", "Unknown"]
-# Kanpur colleges already mailed on 14 December are in Kanpur_Technical, _Mixed and _Management: leave them out.
-SENT = {"Kanpur_Technical", "Kanpur_Mixed", "Kanpur_Management", "Proposal_Kanpur"}
+# Kanpur colleges already mailed on 14 December are in Kanpur/Technical, Mixed and Management: leave them out.
+SENT = {"Kanpur/Technical", "Kanpur/Mixed", "Kanpur/Management"}
 
 
 def rank(folder):
-    city, kind = folder.split("_", 1)
+    city, kind = folder.split("/")
     return CITIES.index(city), TYPES.index(kind) if kind in TYPES else 99
 
 
 def main(start, per_day):
     items = []
-    for folder in sorted((p for p in MAIL.iterdir() if p.is_dir() and p.name not in SENT and "_" in p.name),
-                         key=lambda p: rank(p.name)):
+    folders = [f"{c.name}/{k.name}" for c in MAIL.iterdir() if c.is_dir() and c.name in CITIES
+               for k in c.iterdir() if k.is_dir() and (k / "recipients.csv").exists()]
+    for name in sorted((f for f in folders if f not in SENT), key=rank):
+        folder = MAIL / name
+        city, kind = name.split("/")
         with open(folder / "recipients.csv", encoding="utf-8-sig") as f:
             for row in csv.DictReader(f):
-                city, kind = folder.name.split("_", 1)
                 items.append({"city": city, "type": kind, "college": row["College"], "to": row["To"],
-                              "cc": row["Cc"], "file": f"{folder.name}/{row['Mail file']}",
+                              "cc": row["Cc"], "file": f"{name}/{row['Mail file']}",
                               "domain": row["To"].split("@")[1]})
     queue, day, plan = list(items), start, []
     used = {}  # domain -> last day used

@@ -23,7 +23,7 @@ def main(city):
     mine = {x["name"] for x in map(m.readable, (x for x in d["drafts"] if x["city"] == city))}
     with open(m.ROOT / "pdf" / "mail" / "sent_log.csv", encoding="utf-8-sig") as f:
         sent = [r for r in csv.DictReader(f) if r["Sent on"] and not r["Reply"].strip()]
-    brochures = sorted((m.ROOT / "pdf" / "mail").glob(f"{city}_*/*.eml"))
+    brochures = sorted((m.ROOT / "pdf" / "mail").glob(f"{city}/*/*.eml"))
     attached = {}
     for path in brochures:
         from email import message_from_bytes, policy
