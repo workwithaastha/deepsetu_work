@@ -20,8 +20,8 @@ CITIES = ["Kanpur", "Lucknow", "Ghaziabad", "Noida", "Varanasi", "Prayagraj", "M
           "Jhansi", "Muzaffarnagar", "Saharanpur", "Sultanpur", "Ayodhya", "Amethi", "Raebareli",
           "Mainpuri", "Banda", "Hapur", "Rampur", "Azamgarh", "Jaunpur"]
 TYPES = ["Technical", "Mixed", "Management", "General", "Women's", "Industry", "Education", "Law", "Unknown"]
-# Kanpur colleges already mailed on 14 December are in Kanpur/Technical, Mixed and Management: leave them out.
-SENT = {"Kanpur/Technical", "Kanpur/Mixed", "Kanpur/Management"}
+# Colleges already mailed (pdf/mail/sent_log.csv) are left out of the plan by name.
+SENT = set()
 
 
 def rank(folder):
@@ -31,6 +31,8 @@ def rank(folder):
 
 def main(start, per_day):
     items = []
+    with open(MAIL / "sent_log.csv", encoding="utf-8-sig") as f:
+        mailed = {build_mail.NAMES.get(r["College"], r["College"]) for r in csv.DictReader(f) if r["Sent on"]}
     folders = [f"{c.name}/{k.name}" for c in MAIL.iterdir() if c.is_dir() and c.name in CITIES
                for k in c.iterdir() if k.is_dir() and (k / "recipients.csv").exists()]
     for name in sorted((f for f in folders if f not in SENT), key=rank):
@@ -38,6 +40,8 @@ def main(start, per_day):
         city, kind = name.split("/")
         with open(folder / "recipients.csv", encoding="utf-8-sig") as f:
             for row in csv.DictReader(f):
+                if row["College"] in mailed:
+                    continue
                 items.append({"city": city, "type": kind, "college": row["College"], "to": row["To"],
                               "cc": row["Cc"], "file": f"{name}/{row['Mail file']}",
                               "domain": row["To"].split("@")[1]})

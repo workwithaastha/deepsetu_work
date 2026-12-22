@@ -4,7 +4,7 @@ Usage: python tools/import_districts.py <folder with <district>.json files>
 
 Each file is a list of {name, type, website, phone, emails[], social[]}. Entries are validated,
 so a bad email or a link on the wrong domain is dropped and reported rather than published.
-Re-running replaces earlier rows for the same districts, except ADD_ONLY cities.
+Imports only add: rows already held for a district are kept, and a college already held gains only new emails.
 """
 import csv
 import json
@@ -19,9 +19,9 @@ CITY = {"lucknow": "Lucknow", "noida": "Noida", "ghaziabad": "Ghaziabad", "praya
         "mathura": "Mathura", "moradabad": "Moradabad", "aligarh": "Aligarh",
         "jhansi": "Jhansi", "muzaffarnagar": "Muzaffarnagar", "saharanpur": "Saharanpur", "sultanpur": "Sultanpur",
         "ayodhya": "Ayodhya", "amethi": "Amethi", "raebareli": "Raebareli",
-        "azamgarh": "Azamgarh", "mainpuri": "Mainpuri", "banda": "Banda", "hapur": "Hapur", "rampur": "Rampur", "jaunpur": "Jaunpur"}
+        "azamgarh": "Azamgarh", "kanpur": "Kanpur", "mainpuri": "Mainpuri", "banda": "Banda", "hapur": "Hapur", "rampur": "Rampur", "jaunpur": "Jaunpur"}
 # Hand-collected rows exist for these cities, so an import only adds to them.
-ADD_ONLY = {"Lucknow"}
+ADD_ONLY = set(CITY.values())  # from 22 Dec 2026 every import only adds: earlier rows are kept
 TYPES = {"tech", "mgmt", "general", "mixed", "women", "law", "edu", "health"}
 HOSTS = {"linkedin": ("linkedin.com",), "instagram": ("instagram.com",), "facebook": ("facebook.com", "fb.com"),
          "x": ("x.com", "twitter.com"), "youtube": ("youtube.com", "youtu.be")}
