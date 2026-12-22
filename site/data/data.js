@@ -1,13 +1,13 @@
 window.DATA = {
  "meta": {
   "social": 198,
-  "cities": 20,
-  "contacts": 464,
-  "institutions": 294,
+  "cities": 26,
+  "contacts": 473,
+  "institutions": 300,
   "personal": 99,
-  "calls": 464,
+  "calls": 470,
   "callsWithPhone": 271,
-  "drafts": 294,
+  "drafts": 300,
   "noEmail": 13
  },
  "contacts": [
@@ -394,6 +394,30 @@ window.DATA = {
    "sourceUrl": "https://www.indiacustomercare.com/dr-rammanohar-lohia-avadh-university-contact-no-9120348354",
    "note": "From a listing site; confirm first.",
    "segment": "Mixed / group"
+  },
+  {
+   "institution": "Rajkiya Engineering College, Azamgarh",
+   "city": "Azamgarh",
+   "email": "office@gecazamgarh.ac.in",
+   "role": "info",
+   "personal": false,
+   "confidence": "low",
+   "source": "third-party listing",
+   "sourceUrl": "https://collegedunia.com/college/28228-rajkiya-engineering-college-rec-gorakhpur",
+   "note": "From a listing site; confirm first.",
+   "segment": "Technical"
+  },
+  {
+   "institution": "Rajkiya Engineering College, Banda",
+   "city": "Banda",
+   "email": "director@recbanda.ac.in",
+   "role": "director",
+   "personal": false,
+   "confidence": "high",
+   "source": "official website",
+   "sourceUrl": "https://www.recbanda.ac.in/",
+   "note": "Published on the college's own website.",
+   "segment": "Technical"
   },
   {
    "institution": "ANA Group of Institutions",
@@ -1750,6 +1774,42 @@ window.DATA = {
    "sourceUrl": "https://www.indiascienceandtechnology.gov.in/hi/innovations/incubators/suyash-institute-information-technology-gorakhpur",
    "note": "From a listing site; confirm first.",
    "segment": "Technical"
+  },
+  {
+   "institution": "Monad University",
+   "city": "Hapur",
+   "email": "admissions@monad.edu.in",
+   "role": "admission",
+   "personal": false,
+   "confidence": "high",
+   "source": "official website",
+   "sourceUrl": "https://www.monad.edu.in/",
+   "note": "Published on the college's own website.",
+   "segment": "Mixed / group"
+  },
+  {
+   "institution": "Monad University",
+   "city": "Hapur",
+   "email": "info@monad.edu.in",
+   "role": "info",
+   "personal": false,
+   "confidence": "high",
+   "source": "official website",
+   "sourceUrl": "https://www.monad.edu.in/",
+   "note": "Published on the college's own website.",
+   "segment": "Mixed / group"
+  },
+  {
+   "institution": "Veer Bahadur Singh Purvanchal University",
+   "city": "Jaunpur",
+   "email": "registrar@vbspu.ac.in",
+   "role": "registrar",
+   "personal": false,
+   "confidence": "low",
+   "source": "third-party listing",
+   "sourceUrl": "https://www.questionpaper.in/universities/state-university/vbs-purvanchal-university",
+   "note": "From a listing site; confirm first.",
+   "segment": "Mixed / group"
   },
   {
    "institution": "Bundelkhand Institute of Engineering and Technology",
@@ -3492,6 +3552,30 @@ window.DATA = {
    "segment": "Unknown"
   },
   {
+   "institution": "Rajkiya Engineering College, Mainpuri",
+   "city": "Mainpuri",
+   "email": "director@recmainpuri.in",
+   "role": "director",
+   "personal": false,
+   "confidence": "high",
+   "source": "official website",
+   "sourceUrl": "https://www.recmainpuri.ac.in/contact",
+   "note": "Published on the college's own website.",
+   "segment": "Technical"
+  },
+  {
+   "institution": "Rajkiya Engineering College, Mainpuri",
+   "city": "Mainpuri",
+   "email": "tpo@recmainpuri.in",
+   "role": "placement",
+   "personal": false,
+   "confidence": "high",
+   "source": "official website",
+   "sourceUrl": "https://www.recmainpuri.ac.in/contact",
+   "note": "Published on the college's own website.",
+   "segment": "Technical"
+  },
+  {
    "institution": "BSA College of Engineering and Technology",
    "city": "Mathura",
    "email": "info@bsacet.org",
@@ -5100,6 +5184,30 @@ window.DATA = {
    "segment": "Technical"
   },
   {
+   "institution": "Mohammad Ali Jauhar University",
+   "city": "Rampur",
+   "email": "administrativeofficer@jauharuniversity.edu.in",
+   "role": "administration",
+   "personal": false,
+   "confidence": "high",
+   "source": "official website",
+   "sourceUrl": "https://jauharuniversity.edu.in/contact-us.aspx",
+   "note": "Published on the college's own website.",
+   "segment": "Mixed / group"
+  },
+  {
+   "institution": "Mohammad Ali Jauhar University",
+   "city": "Rampur",
+   "email": "registrar@jauharuniversity.edu.in",
+   "role": "registrar",
+   "personal": false,
+   "confidence": "high",
+   "source": "official website",
+   "sourceUrl": "https://jauharuniversity.edu.in/",
+   "note": "Published on the college's own website.",
+   "segment": "Mixed / group"
+  },
+  {
    "institution": "Glocal University",
    "city": "Saharanpur",
    "email": "admission@theglocaluniversity.in",
@@ -6034,6 +6142,38 @@ window.DATA = {
    "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies Pvt. Ltd. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nYour institutions serve a range of streams, and AI skills now matter for technical and non-technical students alike.\n\nFor Dr. Rammanohar Lohia Avadh University, we would like to offer:\n- Student programmes: advanced AI, software and cloud tracks for technical streams, and AI literacy sessions for the rest.\n- Faculty development: AI-assisted teaching and research methods across departments.\n- Trainer support: industry trainers placed with your campuses for a term or a semester.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies Pvt. Ltd\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
    "score": 6,
    "why": "management or multi-course, official domain email",
+   "rank": 1
+  },
+  {
+   "id": "d-rajkiya-engineering-college-azamgarh",
+   "institution": "Rajkiya Engineering College, Azamgarh",
+   "name": "Rajkiya Engineering College, Azamgarh",
+   "city": "Azamgarh",
+   "segment": "Technical",
+   "to": [
+    "office@gecazamgarh.ac.in"
+   ],
+   "hasPersonal": false,
+   "subject": "AI and skills training for students and faculty at Rajkiya Engineering College, Azamgarh",
+   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies Pvt. Ltd. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nMany technical institutes already teach the fundamentals; the gap we see is hands-on, current practice in AI and cloud.\n\nFor Rajkiya Engineering College, Azamgarh, we would like to offer:\n- Student bootcamps: applied AI and machine learning, generative-AI tooling, cloud and DevOps, with project work.\n- Faculty development: teaching with AI tools, curriculum updates and lab design for AI subjects.\n- Trainer support: industry trainers for labs, placement-preparation tracks and certification prep.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies Pvt. Ltd\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
+   "score": 7,
+   "why": "technical college, official domain email",
+   "rank": 1
+  },
+  {
+   "id": "d-rajkiya-engineering-college-banda",
+   "institution": "Rajkiya Engineering College, Banda",
+   "name": "Rajkiya Engineering College, Banda",
+   "city": "Banda",
+   "segment": "Technical",
+   "to": [
+    "director@recbanda.ac.in"
+   ],
+   "hasPersonal": false,
+   "subject": "AI and skills training for students and faculty at Rajkiya Engineering College, Banda",
+   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies Pvt. Ltd. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nMany technical institutes already teach the fundamentals; the gap we see is hands-on, current practice in AI and cloud.\n\nFor Rajkiya Engineering College, Banda, we would like to offer:\n- Student bootcamps: applied AI and machine learning, generative-AI tooling, cloud and DevOps, with project work.\n- Faculty development: teaching with AI tools, curriculum updates and lab design for AI subjects.\n- Trainer support: industry trainers for labs, placement-preparation tracks and certification prep.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies Pvt. Ltd\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
+   "score": 11,
+   "why": "technical college, official domain email, seen on college website, decision-maker or placement address",
    "rank": 1
   },
   {
@@ -7213,6 +7353,39 @@ window.DATA = {
    "score": 5,
    "why": "technical college",
    "rank": 14
+  },
+  {
+   "id": "d-monad-university",
+   "institution": "Monad University",
+   "name": "Monad University",
+   "city": "Hapur",
+   "segment": "Mixed / group",
+   "to": [
+    "info@monad.edu.in",
+    "admissions@monad.edu.in"
+   ],
+   "hasPersonal": false,
+   "subject": "AI and skills training for students and faculty at Monad University",
+   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies Pvt. Ltd. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nYour institutions serve a range of streams, and AI skills now matter for technical and non-technical students alike.\n\nFor Monad University, we would like to offer:\n- Student programmes: advanced AI, software and cloud tracks for technical streams, and AI literacy sessions for the rest.\n- Faculty development: AI-assisted teaching and research methods across departments.\n- Trainer support: industry trainers placed with your campuses for a term or a semester.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies Pvt. Ltd\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
+   "score": 8,
+   "why": "management or multi-course, official domain email, seen on college website",
+   "rank": 1
+  },
+  {
+   "id": "d-veer-bahadur-singh-purvanchal-university",
+   "institution": "Veer Bahadur Singh Purvanchal University",
+   "name": "Veer Bahadur Singh Purvanchal University",
+   "city": "Jaunpur",
+   "segment": "Mixed / group",
+   "to": [
+    "registrar@vbspu.ac.in"
+   ],
+   "hasPersonal": false,
+   "subject": "AI and skills training for students and faculty at Veer Bahadur Singh Purvanchal University",
+   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies Pvt. Ltd. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nYour institutions serve a range of streams, and AI skills now matter for technical and non-technical students alike.\n\nFor Veer Bahadur Singh Purvanchal University, we would like to offer:\n- Student programmes: advanced AI, software and cloud tracks for technical streams, and AI literacy sessions for the rest.\n- Faculty development: AI-assisted teaching and research methods across departments.\n- Trainer support: industry trainers placed with your campuses for a term or a semester.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies Pvt. Ltd\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
+   "score": 6,
+   "why": "management or multi-course, official domain email",
+   "rank": 1
   },
   {
    "id": "d-bundelkhand-institute-of-engineering-and-technology",
@@ -8588,6 +8761,23 @@ window.DATA = {
    "score": 2,
    "why": "degree college",
    "rank": 34
+  },
+  {
+   "id": "d-rajkiya-engineering-college-mainpuri",
+   "institution": "Rajkiya Engineering College, Mainpuri",
+   "name": "Rajkiya Engineering College, Mainpuri",
+   "city": "Mainpuri",
+   "segment": "Technical",
+   "to": [
+    "tpo@recmainpuri.in",
+    "director@recmainpuri.in"
+   ],
+   "hasPersonal": false,
+   "subject": "AI and skills training for students and faculty at Rajkiya Engineering College, Mainpuri",
+   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies Pvt. Ltd. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nMany technical institutes already teach the fundamentals; the gap we see is hands-on, current practice in AI and cloud.\n\nFor Rajkiya Engineering College, Mainpuri, we would like to offer:\n- Student bootcamps: applied AI and machine learning, generative-AI tooling, cloud and DevOps, with project work.\n- Faculty development: teaching with AI tools, curriculum updates and lab design for AI subjects.\n- Trainer support: industry trainers for labs, placement-preparation tracks and certification prep.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies Pvt. Ltd\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
+   "score": 11,
+   "why": "technical college, official domain email, seen on college website, decision-maker or placement address",
+   "rank": 1
   },
   {
    "id": "d-bsa-college-of-engineering-and-technology",
@@ -10059,6 +10249,23 @@ window.DATA = {
    "rank": 1
   },
   {
+   "id": "d-mohammad-ali-jauhar-university",
+   "institution": "Mohammad Ali Jauhar University",
+   "name": "Mohammad Ali Jauhar University",
+   "city": "Rampur",
+   "segment": "Mixed / group",
+   "to": [
+    "registrar@jauharuniversity.edu.in",
+    "administrativeofficer@jauharuniversity.edu.in"
+   ],
+   "hasPersonal": false,
+   "subject": "AI and skills training for students and faculty at Mohammad Ali Jauhar University",
+   "body": "Dear Sir/Madam,\n\nGreetings from DeepSetu AI Technologies Pvt. Ltd. We train students and colleges in AI, software and cloud, and supply experienced trainers to institutes and companies.\n\nYour institutions serve a range of streams, and AI skills now matter for technical and non-technical students alike.\n\nFor Mohammad Ali Jauhar University, we would like to offer:\n- Student programmes: advanced AI, software and cloud tracks for technical streams, and AI literacy sessions for the rest.\n- Faculty development: AI-assisted teaching and research methods across departments.\n- Trainer support: industry trainers placed with your campuses for a term or a semester.\n\nWe offer these as a workshop, bootcamp, guest lecture or semester course. Our trainers are screened through a call, a demo session and a document check.\n\nWe would love to hear from you as soon as possible. Let's connect, get to know what your students need, and explore what we can do together. A free first discussion by call or meeting is all it takes. More about us: https://deepsetuai.in\n\nWarm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies Pvt. Ltd\n+91 91319 72687 | hr@deepsetuai.in\nCompany: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
+   "score": 8,
+   "why": "management or multi-course, official domain email, seen on college website",
+   "rank": 1
+  },
+  {
    "id": "d-glocal-university",
    "institution": "Glocal University",
    "name": "Glocal University",
@@ -11396,8 +11603,47 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
-   "id": "c-rameshwaram-institute-of-technology-and-management",
+   "id": "c-rajkiya-engineering-college-azamgarh",
    "priority": 66,
+   "college": "Rajkiya Engineering College, Azamgarh",
+   "district": "Azamgarh",
+   "segment": "Technical",
+   "segmentKey": "tech",
+   "locality": "",
+   "phone": "",
+   "phoneNote": "",
+   "extra": false,
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+  },
+  {
+   "id": "c-rajkiya-engineering-college-banda",
+   "priority": 67,
+   "college": "Rajkiya Engineering College, Banda",
+   "district": "Banda",
+   "segment": "Technical",
+   "segmentKey": "tech",
+   "locality": "",
+   "phone": "",
+   "phoneNote": "",
+   "extra": false,
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+  },
+  {
+   "id": "c-rajkiya-engineering-college-mainpuri",
+   "priority": 68,
+   "college": "Rajkiya Engineering College, Mainpuri",
+   "district": "Mainpuri",
+   "segment": "Technical",
+   "segmentKey": "tech",
+   "locality": "",
+   "phone": "",
+   "phoneNote": "",
+   "extra": false,
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run applied AI, software and cloud training for technical colleges. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+  },
+  {
+   "id": "c-rameshwaram-institute-of-technology-and-management",
+   "priority": 69,
    "college": "Rameshwaram Institute of Technology and Management",
    "district": "Lucknow",
    "segment": "Technical",
@@ -11410,7 +11656,7 @@ window.DATA = {
   },
   {
    "id": "c-srms-college-of-engineering-technology",
-   "priority": 67,
+   "priority": 70,
    "college": "SRMS College of Engineering & Technology",
    "district": "Bareilly",
    "segment": "Technical",
@@ -11423,7 +11669,7 @@ window.DATA = {
   },
   {
    "id": "c-srms-college-of-engineering-technology-research",
-   "priority": 68,
+   "priority": 71,
    "college": "SRMS College of Engineering, Technology & Research",
    "district": "Bareilly",
    "segment": "Technical",
@@ -11436,7 +11682,7 @@ window.DATA = {
   },
   {
    "id": "c-shambhunath-institute-of-engineering-and-technology",
-   "priority": 69,
+   "priority": 72,
    "college": "Shambhunath Institute of Engineering and Technology",
    "district": "Prayagraj",
    "segment": "Technical",
@@ -11449,7 +11695,7 @@ window.DATA = {
   },
   {
    "id": "c-sir-chhotu-ram-institute-of-engineering-and-technology-scriet-ccs-university",
-   "priority": 70,
+   "priority": 73,
    "college": "Sir Chhotu Ram Institute of Engineering and Technology (SCRIET), CCS University",
    "district": "Meerut",
    "segment": "Technical",
@@ -11462,7 +11708,7 @@ window.DATA = {
   },
   {
    "id": "c-suyash-institute-of-information-technology",
-   "priority": 71,
+   "priority": 74,
    "college": "Suyash Institute of Information Technology",
    "district": "Gorakhpur",
    "segment": "Technical",
@@ -11475,7 +11721,7 @@ window.DATA = {
   },
   {
    "id": "c-united-college-of-engineering-and-research",
-   "priority": 72,
+   "priority": 75,
    "college": "United College of Engineering and Research",
    "district": "Prayagraj",
    "segment": "Technical",
@@ -11488,7 +11734,7 @@ window.DATA = {
   },
   {
    "id": "c-united-college-of-engineering-and-research-greater-noida",
-   "priority": 73,
+   "priority": 76,
    "college": "United College of Engineering and Research, Greater Noida",
    "district": "Noida",
    "segment": "Technical",
@@ -11501,7 +11747,7 @@ window.DATA = {
   },
   {
    "id": "c-united-institute-of-technology",
-   "priority": 74,
+   "priority": 77,
    "college": "United Institute of Technology",
    "district": "Prayagraj",
    "segment": "Technical",
@@ -11514,7 +11760,7 @@ window.DATA = {
   },
   {
    "id": "c-aastha-institute-of-professional-studies-kanpur",
-   "priority": 75,
+   "priority": 78,
    "college": "AASTHA INSTITUTE OF PROFESSIONAL STUDIES,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Management",
@@ -11527,7 +11773,7 @@ window.DATA = {
   },
   {
    "id": "c-allen-house-business-school-176-b-rooma-kanpur",
-   "priority": 76,
+   "priority": 79,
    "college": "ALLEN HOUSE BUSINESS SCHOOL,176(B) ROOMA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Management",
@@ -11540,7 +11786,7 @@ window.DATA = {
   },
   {
    "id": "c-apollo-institute-of-professional-studies-vill-sundhela-block-sarsaul-kanpur-nagar",
-   "priority": 77,
+   "priority": 80,
    "college": "APOLLO INSTITUTE OF PROFESSIONAL STUDIES, VILL SUNDHELA, BLOCK-SARSAUL, KANPUR NAGAR",
    "district": "Kanpur Nagar",
    "segment": "Management",
@@ -11553,7 +11799,7 @@ window.DATA = {
   },
   {
    "id": "c-army-institute-of-management-and-technology",
-   "priority": 78,
+   "priority": 81,
    "college": "Army Institute of Management and Technology",
    "district": "Noida",
    "segment": "Management",
@@ -11566,7 +11812,7 @@ window.DATA = {
   },
   {
    "id": "c-aryan-institute-of-management-and-computer-studies",
-   "priority": 79,
+   "priority": 82,
    "college": "Aryan Institute of Management and Computer Studies",
    "district": "Agra",
    "segment": "Management",
@@ -11579,7 +11825,7 @@ window.DATA = {
   },
   {
    "id": "c-asian-school-of-business-noida",
-   "priority": 80,
+   "priority": 83,
    "college": "Asian School of Business, Noida",
    "district": "Noida",
    "segment": "Management",
@@ -11592,7 +11838,7 @@ window.DATA = {
   },
   {
    "id": "c-bhagwati-institute-of-management-and-technology-bimt",
-   "priority": 81,
+   "priority": 84,
    "college": "Bhagwati Institute of Management and Technology (BIMT)",
    "district": "Meerut",
    "segment": "Management",
@@ -11605,7 +11851,7 @@ window.DATA = {
   },
   {
    "id": "c-birla-institute-of-management-technology",
-   "priority": 82,
+   "priority": 85,
    "college": "Birla Institute of Management Technology",
    "district": "Noida",
    "segment": "Management",
@@ -11618,7 +11864,7 @@ window.DATA = {
   },
   {
    "id": "c-dayanand-academy-of-management-studies-govind-nagar-kanpur",
-   "priority": 83,
+   "priority": 86,
    "college": "DAYANAND ACADEMY OF MANAGEMENT STUDIES,GOVIND NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Management",
@@ -11631,7 +11877,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-virendra-swarup-institute-of-prof-studies-kidwai-ngr-kanpur",
-   "priority": 84,
+   "priority": 87,
    "college": "DR.VIRENDRA SWARUP INSTITUTE OF PROF. STUDIES,KIDWAI NGR., KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Management",
@@ -11644,7 +11890,7 @@ window.DATA = {
   },
   {
    "id": "c-g-l-bajaj-institute-of-management-and-research",
-   "priority": 85,
+   "priority": 88,
    "college": "G.L. Bajaj Institute of Management and Research",
    "district": "Noida",
    "segment": "Management",
@@ -11657,7 +11903,7 @@ window.DATA = {
   },
   {
    "id": "c-i-t-s-institute-of-technology-science-school-of-management-mohan-nagar-pg",
-   "priority": 86,
+   "priority": 89,
    "college": "I.T.S - Institute of Technology & Science / School of Management, Mohan Nagar (PG)",
    "district": "Ghaziabad",
    "segment": "Management",
@@ -11670,7 +11916,7 @@ window.DATA = {
   },
   {
    "id": "c-ision-college-of-management-hathipur-maharajpur-kanpur",
-   "priority": 87,
+   "priority": 90,
    "college": "ISION COLLEGE OF MANAGEMENT, HATHIPUR, MAHARAJPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Management",
@@ -11683,7 +11929,7 @@ window.DATA = {
   },
   {
    "id": "c-institute-of-hotel-tourism-management-dbrau",
-   "priority": 88,
+   "priority": 91,
    "college": "Institute of Hotel & Tourism Management, DBRAU",
    "district": "Agra",
    "segment": "Management",
@@ -11696,7 +11942,7 @@ window.DATA = {
   },
   {
    "id": "c-institute-of-management-studies-ims-ghaziabad",
-   "priority": 89,
+   "priority": 92,
    "college": "Institute of Management Studies (IMS) Ghaziabad",
    "district": "Ghaziabad",
    "segment": "Management",
@@ -11709,7 +11955,7 @@ window.DATA = {
   },
   {
    "id": "c-institute-of-management-studies-bhu",
-   "priority": 90,
+   "priority": 93,
    "college": "Institute of Management Studies, BHU",
    "district": "Varanasi",
    "segment": "Management",
@@ -11722,7 +11968,7 @@ window.DATA = {
   },
   {
    "id": "c-institute-of-management-technology-ghaziabad",
-   "priority": 91,
+   "priority": 94,
    "college": "Institute of Management Technology, Ghaziabad",
    "district": "Ghaziabad",
    "segment": "Management",
@@ -11735,7 +11981,7 @@ window.DATA = {
   },
   {
    "id": "c-jaipuria-institute-of-management-indirapuram",
-   "priority": 92,
+   "priority": 95,
    "college": "Jaipuria Institute of Management, Indirapuram",
    "district": "Ghaziabad",
    "segment": "Management",
@@ -11748,7 +11994,7 @@ window.DATA = {
   },
   {
    "id": "c-jaipuria-institute-of-management-lucknow",
-   "priority": 93,
+   "priority": 96,
    "college": "Jaipuria Institute of Management, Lucknow",
    "district": "Lucknow",
    "segment": "Management",
@@ -11761,7 +12007,7 @@ window.DATA = {
   },
   {
    "id": "c-jaipuria-institute-of-management-noida",
-   "priority": 94,
+   "priority": 97,
    "college": "Jaipuria Institute of Management, Noida",
    "district": "Noida",
    "segment": "Management",
@@ -11774,7 +12020,7 @@ window.DATA = {
   },
   {
    "id": "c-jeevandeep-institute-of-management-and-technology",
-   "priority": 95,
+   "priority": 98,
    "college": "Jeevandeep Institute of Management and Technology",
    "district": "Varanasi",
    "segment": "Management",
@@ -11787,7 +12033,7 @@ window.DATA = {
   },
   {
    "id": "c-kipm-college-of-management-gida",
-   "priority": 96,
+   "priority": 99,
    "college": "KIPM College of Management, GIDA",
    "district": "Gorakhpur",
    "segment": "Management",
@@ -11800,7 +12046,7 @@ window.DATA = {
   },
   {
    "id": "c-khandelwal-college-of-management-science-technology-kcmt",
-   "priority": 97,
+   "priority": 100,
    "college": "Khandelwal College of Management Science & Technology (KCMT)",
    "district": "Bareilly",
    "segment": "Management",
@@ -11813,7 +12059,7 @@ window.DATA = {
   },
   {
    "id": "c-lotus-institute-of-management",
-   "priority": 98,
+   "priority": 101,
    "college": "Lotus Institute of Management",
    "district": "Bareilly",
    "segment": "Management",
@@ -11826,7 +12072,7 @@ window.DATA = {
   },
   {
    "id": "c-maharana-pratap-college-of-professional-studies-kanpur",
-   "priority": 99,
+   "priority": 102,
    "college": "MAHARANA PRATAP COLLEGE OF PROFESSIONAL STUDIES,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Management",
@@ -11839,7 +12085,7 @@ window.DATA = {
   },
   {
    "id": "c-mp-institute-of-management-and-computer-application",
-   "priority": 100,
+   "priority": 103,
    "college": "MP Institute of Management and Computer Application",
    "district": "Varanasi",
    "segment": "Management",
@@ -11852,7 +12098,7 @@ window.DATA = {
   },
   {
    "id": "c-motilal-nehru-institute-of-research-and-business-administration-monirba",
-   "priority": 101,
+   "priority": 104,
    "college": "Motilal Nehru Institute of Research and Business Administration (MONIRBA)",
    "district": "Prayagraj",
    "segment": "Management",
@@ -11865,7 +12111,7 @@ window.DATA = {
   },
   {
    "id": "c-pt-b-g-dixit-college-of-edu-professional-mang-kanpur",
-   "priority": 102,
+   "priority": 105,
    "college": "PT. B.G.DIXIT COLLEGE OF EDU. PROFESSIONAL MANG.,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Management",
@@ -11878,7 +12124,7 @@ window.DATA = {
   },
   {
    "id": "c-pt-deen-dayal-upadhyay-management-college",
-   "priority": 103,
+   "priority": 106,
    "college": "Pt. Deen Dayal Upadhyay Management College",
    "district": "Meerut",
    "segment": "Management",
@@ -11891,7 +12137,7 @@ window.DATA = {
   },
   {
    "id": "c-raj-school-of-management-and-sciences",
-   "priority": 104,
+   "priority": 107,
    "college": "Raj School of Management and Sciences",
    "district": "Varanasi",
    "segment": "Management",
@@ -11904,7 +12150,7 @@ window.DATA = {
   },
   {
    "id": "c-raja-balwant-singh-management-technical-campus-rbsmtc",
-   "priority": 105,
+   "priority": 108,
    "college": "Raja Balwant Singh Management Technical Campus (RBSMTC)",
    "district": "Agra",
    "segment": "Management",
@@ -11917,7 +12163,7 @@ window.DATA = {
   },
   {
    "id": "c-rajarshi-school-of-management-and-technology",
-   "priority": 106,
+   "priority": 109,
    "college": "Rajarshi School of Management and Technology",
    "district": "Varanasi",
    "segment": "Management",
@@ -11930,7 +12176,7 @@ window.DATA = {
   },
   {
    "id": "c-royal-institute-of-hotel-management",
-   "priority": 107,
+   "priority": 110,
    "college": "Royal Institute of Hotel Management",
    "district": "Gorakhpur",
    "segment": "Management",
@@ -11943,7 +12189,7 @@ window.DATA = {
   },
   {
    "id": "c-s-p-c-j-institute-of-commerce-business-management-economics-dbrau",
-   "priority": 108,
+   "priority": 111,
    "college": "S.P.C.J. Institute of Commerce, Business Management & Economics, DBRAU",
    "district": "Agra",
    "segment": "Management",
@@ -11956,7 +12202,7 @@ window.DATA = {
   },
   {
    "id": "c-seth-sri-niwas-agarwal-institute-of-management-naramau-kanpur",
-   "priority": 109,
+   "priority": 112,
    "college": "SETH SRI NIWAS AGARWAL INSTITUTE OF MANAGEMENT, NARAMAU, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Management",
@@ -11969,7 +12215,7 @@ window.DATA = {
   },
   {
    "id": "c-school-of-management-sciences-sms-varanasi",
-   "priority": 110,
+   "priority": 113,
    "college": "School of Management Sciences (SMS) Varanasi",
    "district": "Varanasi",
    "segment": "Management",
@@ -11982,7 +12228,7 @@ window.DATA = {
   },
   {
    "id": "c-symbiosis-centre-for-management-studies-noida",
-   "priority": 111,
+   "priority": 114,
    "college": "Symbiosis Centre for Management Studies, Noida",
    "district": "Noida",
    "segment": "Management",
@@ -11995,7 +12241,7 @@ window.DATA = {
   },
   {
    "id": "c-united-institute-of-management",
-   "priority": 112,
+   "priority": 115,
    "college": "United Institute of Management",
    "district": "Prayagraj",
    "segment": "Management",
@@ -12008,7 +12254,7 @@ window.DATA = {
   },
   {
    "id": "c-yashraj-institute-of-prof-studies-kanpur",
-   "priority": 113,
+   "priority": 116,
    "college": "YASHRAJ INSTITUTE OF PROF. STUDIES,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Management",
@@ -12021,7 +12267,7 @@ window.DATA = {
   },
   {
    "id": "c-aditya-college-of-law-etmadpur",
-   "priority": 114,
+   "priority": 117,
    "college": "Aditya College of Law, Etmadpur",
    "district": "Agra",
    "segment": "Law",
@@ -12034,7 +12280,7 @@ window.DATA = {
   },
   {
    "id": "c-babu-sukhdev-prasad-verma-law-college-chakeri-kanpur",
-   "priority": 115,
+   "priority": 118,
    "college": "BABU SUKHDEV PRASAD VERMA LAW COLLEGE,CHAKERI, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Law",
@@ -12047,7 +12293,7 @@ window.DATA = {
   },
   {
    "id": "c-ch-ram-gopal-singh-vidhi-mahavidyalaya-kanpur",
-   "priority": 116,
+   "priority": 119,
    "college": "CH. RAM GOPAL SINGH VIDHI MAHAVIDYALAYA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Law",
@@ -12060,7 +12306,7 @@ window.DATA = {
   },
   {
    "id": "c-classic-college-of-law",
-   "priority": 117,
+   "priority": 120,
    "college": "Classic College of Law",
    "district": "Bareilly",
    "segment": "Law",
@@ -12073,7 +12319,7 @@ window.DATA = {
   },
   {
    "id": "c-dayanand-college-of-law-kanpur",
-   "priority": 118,
+   "priority": 121,
    "college": "DAYANAND COLLEGE OF LAW, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Law",
@@ -12086,7 +12332,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-govind-prasad-rani-devi-patel-vidhi-mahavi-araul-kanpur",
-   "priority": 119,
+   "priority": 122,
    "college": "DR. GOVIND PRASAD RANI DEVI PATEL VIDHI MAHAVI.,ARAUL, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Law",
@@ -12099,7 +12345,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-b-p-s-college",
-   "priority": 120,
+   "priority": 123,
    "college": "Dr. B.P.S. College",
    "district": "Agra",
    "segment": "Law",
@@ -12112,7 +12358,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-rajendra-prasad-national-law-university",
-   "priority": 121,
+   "priority": 124,
    "college": "Dr. Rajendra Prasad National Law University",
    "district": "Prayagraj",
    "segment": "Law",
@@ -12125,7 +12371,7 @@ window.DATA = {
   },
   {
    "id": "c-gaya-prasad-vidhi-mahavidyalaya-dhukapur-shivr-ajpur-pura-kanpur",
-   "priority": 122,
+   "priority": 125,
    "college": "GAYA PRASAD VIDHI MAHAVIDYALAYA,DHUKAPUR,SHIVR AJPUR,PURA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Law",
@@ -12138,7 +12384,7 @@ window.DATA = {
   },
   {
    "id": "c-jageshwar-prasad-mannulal-vidhi-mahavidyalaya-kanpur",
-   "priority": 123,
+   "priority": 126,
    "college": "JAGESHWAR PRASAD MANNULAL VIDHI MAHAVIDYALAYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Law",
@@ -12151,7 +12397,7 @@ window.DATA = {
   },
   {
    "id": "c-lloyd-law-college",
-   "priority": 124,
+   "priority": 127,
    "college": "Lloyd Law College",
    "district": "Noida",
    "segment": "Law",
@@ -12164,7 +12410,7 @@ window.DATA = {
   },
   {
    "id": "c-prachi-law-college-naubasta-kanpur",
-   "priority": 125,
+   "priority": 128,
    "college": "PRACHI LAW COLLEGE, NAUBASTA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Law",
@@ -12177,7 +12423,7 @@ window.DATA = {
   },
   {
    "id": "c-pt-r-k-shukla-college-of-law-amiliha-chaubepur-kanpur",
-   "priority": 126,
+   "priority": 129,
    "college": "PT. R.K. SHUKLA COLLEGE OF LAW AMILIHA, CHAUBEPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Law",
@@ -12190,7 +12436,7 @@ window.DATA = {
   },
   {
    "id": "c-s-j-law-college-ramaipur-kanpur",
-   "priority": 127,
+   "priority": 130,
    "college": "S.J. LAW COLLEGE,RAMAIPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Law",
@@ -12203,7 +12449,7 @@ window.DATA = {
   },
   {
    "id": "c-shahid-bhagat-singh-law-college-bithoor-kanpur",
-   "priority": 128,
+   "priority": 131,
    "college": "SHAHID BHAGAT SINGH LAW COLLEGE, BITHOOR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Law",
@@ -12216,7 +12462,7 @@ window.DATA = {
   },
   {
    "id": "c-shree-ram-law-college-nandna-ptarsa-ghatampur-kanpur",
-   "priority": 129,
+   "priority": 132,
    "college": "SHREE RAM LAW COLLEGE,NANDNA, PTARSA, GHATAMPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Law",
@@ -12229,7 +12475,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-p-c-dwivedi-vidhi-mahavidyalaya-devpalpur-cha-ubepur-kanpur",
-   "priority": 130,
+   "priority": 133,
    "college": "SRI P.C. DWIVEDI VIDHI MAHAVIDYALAYA,DEVPALPUR,CHA UBEPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Law",
@@ -12242,7 +12488,7 @@ window.DATA = {
   },
   {
    "id": "c-symbiosis-law-school-noida",
-   "priority": 131,
+   "priority": 134,
    "college": "Symbiosis Law School, Noida",
    "district": "Noida",
    "segment": "Law",
@@ -12255,7 +12501,7 @@ window.DATA = {
   },
   {
    "id": "c-advance-college-of-education-kanpur",
-   "priority": 132,
+   "priority": 135,
    "college": "ADVANCE COLLEGE OF EDUCATION,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12268,7 +12514,7 @@ window.DATA = {
   },
   {
    "id": "c-axis-institute-of-higher-education-hathipur-maharajpur-kanpur",
-   "priority": 133,
+   "priority": 136,
    "college": "AXIS INSTITUTE OF HIGHER EDUCATION,HATHIPUR, MAHARAJPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12281,7 +12527,7 @@ window.DATA = {
   },
   {
    "id": "c-army-institute-of-education",
-   "priority": 134,
+   "priority": 137,
    "college": "Army Institute of Education",
    "district": "Noida",
    "segment": "Education / teacher training",
@@ -12294,7 +12540,7 @@ window.DATA = {
   },
   {
    "id": "c-banshi-college-of-education-bithoor-road-kanpur",
-   "priority": 135,
+   "priority": 138,
    "college": "BANSHI COLLEGE OF EDUCATION, BITHOOR ROAD,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12307,7 +12553,7 @@ window.DATA = {
   },
   {
    "id": "c-bhagwanti-education-centre-d-c-mandhana-bithoor-road-kanpur",
-   "priority": 136,
+   "priority": 139,
    "college": "BHAGWANTI EDUCATION CENTRE D/C,MANDHANA,BITHOOR ROAD,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12320,7 +12566,7 @@ window.DATA = {
   },
   {
    "id": "c-college-of-education-and-technology-devpalpur-chaubepur-kanpur",
-   "priority": 137,
+   "priority": 140,
    "college": "COLLEGE OF EDUCATION AND TECHNOLOGY, DEVPALPUR, CHAUBEPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12333,7 +12579,7 @@ window.DATA = {
   },
   {
    "id": "c-d-a-v-training-college-kanp-shivlok-mahila-mahavidyalaya-meharban-singh-ka-purwa-kanpur",
-   "priority": 138,
+   "priority": 141,
    "college": "D.A.V. TRAINING COLLEGE, KANP SHIVLOK MAHILA MAHAVIDYALAYA,MEHARBAN SINGH KA PURWA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12346,7 +12592,7 @@ window.DATA = {
   },
   {
    "id": "c-education-kanpur",
-   "priority": 139,
+   "priority": 142,
    "college": "EDUCATION,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12359,7 +12605,7 @@ window.DATA = {
   },
   {
    "id": "c-girjesh-college-of-education-maitha-kanpur",
-   "priority": 140,
+   "priority": 143,
    "college": "GIRJESH COLLEGE OF EDUCATION,MAITHA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12372,7 +12618,7 @@ window.DATA = {
   },
   {
    "id": "c-jai-shree-mahavidyalaya-saraswati-b-ed-mahavidyalaya-ruma-kanpur",
-   "priority": 141,
+   "priority": 144,
    "college": "JAI SHREE MAHAVIDYALAYA SARASWATI B.Ed. MAHAVIDYALAYA, RUMA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12385,7 +12631,7 @@ window.DATA = {
   },
   {
    "id": "c-k-m-college-of-education-muiya-ghatampur-kanpur",
-   "priority": 142,
+   "priority": 145,
    "college": "K.M. COLLEGE OF EDUCATION, MUIYA,GHATAMPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12398,7 +12644,7 @@ window.DATA = {
   },
   {
    "id": "c-k-p-training-college",
-   "priority": 143,
+   "priority": 146,
    "college": "K.P. Training College",
    "district": "Prayagraj",
    "segment": "Education / teacher training",
@@ -12411,7 +12657,7 @@ window.DATA = {
   },
   {
    "id": "c-kendriya-hindi-sansthan-central-institute-of-hindi",
-   "priority": 144,
+   "priority": 147,
    "college": "Kendriya Hindi Sansthan (Central Institute of Hindi)",
    "district": "Agra",
    "segment": "Education / teacher training",
@@ -12424,7 +12670,7 @@ window.DATA = {
   },
   {
    "id": "c-lavkush-institute-for-higher-education-chaubepur-kanpur",
-   "priority": 145,
+   "priority": 148,
    "college": "LAVKUSH INSTITUTE FOR HIGHER EDUCATION, CHAUBEPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12437,7 +12683,7 @@ window.DATA = {
   },
   {
    "id": "c-ma-shankar-katiyar-education-centre-kanpur",
-   "priority": 146,
+   "priority": 149,
    "college": "MA SHANKAR KATIYAR EDUCATION CENTRE,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12450,7 +12696,7 @@ window.DATA = {
   },
   {
    "id": "c-maharana-pratap-college-for-teachers-training-kanpur",
-   "priority": 147,
+   "priority": 150,
    "college": "MAHARANA PRATAP COLLEGE FOR TEACHERS TRAINING,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12463,7 +12709,7 @@ window.DATA = {
   },
   {
    "id": "c-prof-h-n-mishra-college-of-education-kanpur",
-   "priority": 148,
+   "priority": 151,
    "college": "PROF. H.N. MISHRA COLLEGE OF EDUCATION, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12476,7 +12722,7 @@ window.DATA = {
   },
   {
    "id": "c-psit-college-of-higher-education-bhauti-kanpur",
-   "priority": 149,
+   "priority": 152,
    "college": "PSIT COLLEGE OF HIGHER EDUCATION,BHAUTI,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12489,7 +12735,7 @@ window.DATA = {
   },
   {
    "id": "c-s-j-education-centre-ramaipur-kanpur",
-   "priority": 150,
+   "priority": 153,
    "college": "S.J. EDUCATION CENTRE,RAMAIPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12502,7 +12748,7 @@ window.DATA = {
   },
   {
    "id": "c-saraswati-b-ed-mahavidyalaya-ruma-kanpur",
-   "priority": 151,
+   "priority": 154,
    "college": "SARASWATI B.Ed. MAHAVIDYALAYA, RUMA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12515,7 +12761,7 @@ window.DATA = {
   },
   {
    "id": "c-sardar-vallabh-bhai-patel-mahila-shikshan-sansthan-kanpur",
-   "priority": 152,
+   "priority": 155,
    "college": "SARDAR VALLABH BHAI PATEL MAHILA SHIKSHAN SANSTHAN,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Education / teacher training",
@@ -12528,7 +12774,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-c-b-singh-memorial-shikshan-sansthan-jhinjhak-kanpur-dehat",
-   "priority": 153,
+   "priority": 156,
    "college": "SRI C.B.SINGH MEMORIAL SHIKSHAN SANSTHAN,JHINJHAK,KANPUR- DEHAT",
    "district": "Kanpur Dehat",
    "segment": "Education / teacher training",
@@ -12541,7 +12787,7 @@ window.DATA = {
   },
   {
    "id": "c-arya-kanya-degree-college",
-   "priority": 154,
+   "priority": 157,
    "college": "Arya Kanya Degree College",
    "district": "Prayagraj",
    "segment": "Women's / girls' college",
@@ -12554,7 +12800,7 @@ window.DATA = {
   },
   {
    "id": "c-arya-mahila-post-graduate-college",
-   "priority": 155,
+   "priority": 158,
    "college": "Arya Mahila Post Graduate College",
    "district": "Varanasi",
    "segment": "Women's / girls' college",
@@ -12567,7 +12813,7 @@ window.DATA = {
   },
   {
    "id": "c-avadh-girls-degree-college",
-   "priority": 156,
+   "priority": 159,
    "college": "Avadh Girls' Degree College",
    "district": "Lucknow",
    "segment": "Women's / girls' college",
@@ -12580,7 +12826,7 @@ window.DATA = {
   },
   {
    "id": "c-brahaspati-mahila-mahavidyalaya-kidwai-nagar-kanpur",
-   "priority": 157,
+   "priority": 160,
    "college": "BRAHASPATI MAHILA MAHAVIDYALAYA, KIDWAI NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12593,7 +12839,7 @@ window.DATA = {
   },
   {
    "id": "c-baikunthi-devi-kanya-mahavidyalaya",
-   "priority": 158,
+   "priority": 161,
    "college": "Baikunthi Devi Kanya Mahavidyalaya",
    "district": "Agra",
    "segment": "Women's / girls' college",
@@ -12606,7 +12852,7 @@ window.DATA = {
   },
   {
    "id": "c-chandrakanti-ramawati-devi-arya-mahila-p-g-college",
-   "priority": 159,
+   "priority": 162,
    "college": "Chandrakanti Ramawati Devi Arya Mahila P.G. College",
    "district": "Gorakhpur",
    "segment": "Women's / girls' college",
@@ -12619,7 +12865,7 @@ window.DATA = {
   },
   {
    "id": "c-gura-devi-narendra-dwivedi-mahila-mahavidhyalaya-kanpur",
-   "priority": 160,
+   "priority": 163,
    "college": "GURA DEVI NARENDRA DWIVEDI MAHILA MAHAVIDHYALAYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12632,7 +12878,7 @@ window.DATA = {
   },
   {
    "id": "c-guru-govind-singh-mahila-mahavidyalaya-govind-nagar-kanpur",
-   "priority": 161,
+   "priority": 164,
    "college": "GURU GOVIND SINGH MAHILA MAHAVIDYALAYA,GOVIND NAGAR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12645,7 +12891,7 @@ window.DATA = {
   },
   {
    "id": "c-guru-nanak-girls-degree-college-sunder-nagar-kanpur",
-   "priority": 162,
+   "priority": 165,
    "college": "GURU NANAK GIRLS DEGREE COLLEGE,SUNDER NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12658,7 +12904,7 @@ window.DATA = {
   },
   {
    "id": "c-ginni-devi-modi-girls-pg-college-modinagar",
-   "priority": 163,
+   "priority": 166,
    "college": "Ginni Devi Modi Girls (PG) College, Modinagar",
    "district": "Ghaziabad",
    "segment": "Women's / girls' college",
@@ -12671,7 +12917,7 @@ window.DATA = {
   },
   {
    "id": "c-hamidia-girls-degree-college",
-   "priority": 164,
+   "priority": 167,
    "college": "Hamidia Girls Degree College",
    "district": "Prayagraj",
    "segment": "Women's / girls' college",
@@ -12684,7 +12930,7 @@ window.DATA = {
   },
   {
    "id": "c-isabella-thoburn-college",
-   "priority": 165,
+   "priority": 168,
    "college": "Isabella Thoburn College",
    "district": "Lucknow",
    "segment": "Women's / girls' college",
@@ -12697,7 +12943,7 @@ window.DATA = {
   },
   {
    "id": "c-ismail-national-mahila-pg-college",
-   "priority": 166,
+   "priority": 169,
    "college": "Ismail National Mahila PG College",
    "district": "Meerut",
    "segment": "Women's / girls' college",
@@ -12710,7 +12956,7 @@ window.DATA = {
   },
   {
    "id": "c-juhari-devi-girls-degree-college-kanpur",
-   "priority": 167,
+   "priority": 170,
    "college": "JUHARI DEVI GIRLS DEGREE COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12723,7 +12969,7 @@ window.DATA = {
   },
   {
    "id": "c-jagat-taran-girls-degree-college",
-   "priority": 168,
+   "priority": 171,
    "college": "Jagat Taran Girls Degree College",
    "district": "Prayagraj",
    "segment": "Women's / girls' college",
@@ -12736,7 +12982,7 @@ window.DATA = {
   },
   {
    "id": "c-jauwad-ali-shah-imambara-girls-p-g-college",
-   "priority": 169,
+   "priority": 172,
    "college": "Jauwad Ali Shah Imambara Girls P.G. College",
    "district": "Gorakhpur",
    "segment": "Women's / girls' college",
@@ -12749,7 +12995,7 @@ window.DATA = {
   },
   {
    "id": "c-k-k-girls-college-kidwai-nagar-kanpur",
-   "priority": 170,
+   "priority": 173,
    "college": "K.K. GIRLS COLLEGE, KIDWAI NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12762,7 +13008,7 @@ window.DATA = {
   },
   {
    "id": "c-k-r-laxmi-balika-mahavidyalaya-kakardahi-baghpur-kanpur-dehat",
-   "priority": 171,
+   "priority": 174,
    "college": "K.R. LAXMI BALIKA MAHAVIDYALAYA, KAKARDAHI, BAGHPUR, KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "Women's / girls' college",
@@ -12775,7 +13021,7 @@ window.DATA = {
   },
   {
    "id": "c-khalsa-girls-degree-college-harjinder-nagar-kanpur",
-   "priority": 172,
+   "priority": 175,
    "college": "KHALSA GIRLS DEGREE COLLEGE,HARJINDER NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12788,7 +13034,7 @@ window.DATA = {
   },
   {
    "id": "c-kanohar-lal-post-graduate-girls-college",
-   "priority": 173,
+   "priority": 176,
    "college": "Kanohar Lal Post Graduate Girls College",
    "district": "Meerut",
    "segment": "Women's / girls' college",
@@ -12801,7 +13047,7 @@ window.DATA = {
   },
   {
    "id": "c-kanya-mahavidyalaya-bhoor",
-   "priority": 174,
+   "priority": 177,
    "college": "Kanya Mahavidyalaya, Bhoor",
    "district": "Bareilly",
    "segment": "Women's / girls' college",
@@ -12814,7 +13060,7 @@ window.DATA = {
   },
   {
    "id": "c-km-mayawati-government-girls-pg-college-badalpur",
-   "priority": 175,
+   "priority": 178,
    "college": "Km. Mayawati Government Girls PG College, Badalpur",
    "district": "Noida",
    "segment": "Women's / girls' college",
@@ -12827,7 +13073,7 @@ window.DATA = {
   },
   {
    "id": "c-mahila-mahavidyalaya-kidwai-nagar-kanpur",
-   "priority": 176,
+   "priority": 179,
    "college": "MAHILA MAHAVIDYALAYA, KIDWAI NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12840,7 +13086,7 @@ window.DATA = {
   },
   {
    "id": "c-mohini-b-manwani-girls-d-c-avas-vikas-3-kanpur",
-   "priority": 177,
+   "priority": 180,
    "college": "MOHINI B. MANWANI GIRLS D/C,AVAS VIKAS-3,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12853,7 +13099,7 @@ window.DATA = {
   },
   {
    "id": "c-mihir-bhoj-girls-degree-college-dadri",
-   "priority": 178,
+   "priority": 181,
    "college": "Mihir Bhoj Girls Degree College, Dadri",
    "district": "Noida",
    "segment": "Women's / girls' college",
@@ -12866,7 +13112,7 @@ window.DATA = {
   },
   {
    "id": "c-ochhelal-suryaprasad-mahila-mahavidhyalaya-kanpur-dehat",
-   "priority": 179,
+   "priority": 182,
    "college": "OCHHELAL SURYAPRASAD MAHILA MAHAVIDHYALAYA, KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "Women's / girls' college",
@@ -12879,7 +13125,7 @@ window.DATA = {
   },
   {
    "id": "c-prakash-vidya-mandir-mahila-mahavidyalaya-dabauli-west-kanpur",
-   "priority": 180,
+   "priority": 183,
    "college": "PRAKASH VIDYA MANDIR MAHILA MAHAVIDYALAYA,DABAULI WEST,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12892,7 +13138,7 @@ window.DATA = {
   },
   {
    "id": "c-pt-ram-narayan-kanhaiya-lal-balika-d-c-nankari-kanpur",
-   "priority": 181,
+   "priority": 184,
    "college": "PT. RAM NARAYAN KANHAIYA LAL BALIKA D/C,NANKARI, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12905,7 +13151,7 @@ window.DATA = {
   },
   {
    "id": "c-ram-charan-ram-dulari-kanya-mahavidyalaya-kanpur",
-   "priority": 182,
+   "priority": 185,
    "college": "RAM CHARAN RAM DULARI KANYA MAHAVIDYALAYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12918,7 +13164,7 @@ window.DATA = {
   },
   {
    "id": "c-rama-devi-mahila-mahavidyala-jhijhak-kanpur-dehat",
-   "priority": 183,
+   "priority": 186,
    "college": "RAMA DEVI MAHILA MAHAVIDYALA JHIJHAK,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "Women's / girls' college",
@@ -12931,7 +13177,7 @@ window.DATA = {
   },
   {
    "id": "c-raghunath-girls-pg-college-r-g-college",
-   "priority": 184,
+   "priority": 187,
    "college": "Raghunath Girls' PG College (R.G. College)",
    "district": "Meerut",
    "segment": "Women's / girls' college",
@@ -12944,7 +13190,7 @@ window.DATA = {
   },
   {
    "id": "c-rajarshi-tandon-mahila-mahavidyalaya",
-   "priority": 185,
+   "priority": 188,
    "college": "Rajarshi Tandon Mahila Mahavidyalaya",
    "district": "Prayagraj",
    "segment": "Women's / girls' college",
@@ -12957,7 +13203,7 @@ window.DATA = {
   },
   {
    "id": "c-s-s-khanna-girls-degree-college",
-   "priority": 186,
+   "priority": 189,
    "college": "S.S. Khanna Girls Degree College",
    "district": "Prayagraj",
    "segment": "Women's / girls' college",
@@ -12970,7 +13216,7 @@ window.DATA = {
   },
   {
    "id": "c-saraswati-mahila-mahavidyalaya-vijay-nagar-kanpur",
-   "priority": 187,
+   "priority": 190,
    "college": "SARASWATI MAHILA MAHAVIDYALAYA, VIJAY NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12983,7 +13229,7 @@ window.DATA = {
   },
   {
    "id": "c-seth-gagan-das-smriti-samiti-girls-college-ratanpur-kanpur",
-   "priority": 188,
+   "priority": 191,
    "college": "SETH GAGAN DAS SMRITI SAMITI GIRLS COLLEGE,RATANPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -12996,7 +13242,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-mannu-lal-kanya-mahavidyalaya-hanspur-billhaur-kanpur",
-   "priority": 189,
+   "priority": 192,
    "college": "SRI MANNU LAL KANYA MAHAVIDYALAYA, HANSPUR,BILLHAUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -13009,7 +13255,7 @@ window.DATA = {
   },
   {
    "id": "c-sw-badan-singh-kushwaha-kanya-mahavidyalaya-ghatampur-kanpur",
-   "priority": 190,
+   "priority": 193,
    "college": "SW. BADAN SINGH KUSHWAHA KANYA MAHAVIDYALAYA, GHATAMPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "Women's / girls' college",
@@ -13022,7 +13268,7 @@ window.DATA = {
   },
   {
    "id": "c-sw-k-d-s-s-mahila-sikshan-sansthan-lohari-kanpur-dehat",
-   "priority": 191,
+   "priority": 194,
    "college": "SW. K.D.S.S. MAHILA SIKSHAN SANSTHAN LOHARI,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "Women's / girls' college",
@@ -13035,7 +13281,7 @@ window.DATA = {
   },
   {
    "id": "c-sahu-ram-swaroop-mahila-mahavidyalaya",
-   "priority": 192,
+   "priority": 195,
    "college": "Sahu Ram Swaroop Mahila Mahavidyalaya",
    "district": "Bareilly",
    "segment": "Women's / girls' college",
@@ -13048,7 +13294,7 @@ window.DATA = {
   },
   {
    "id": "c-sanjay-memorial-women-s-college",
-   "priority": 193,
+   "priority": 196,
    "college": "Sanjay Memorial Women's College",
    "district": "Varanasi",
    "segment": "Women's / girls' college",
@@ -13061,7 +13307,7 @@ window.DATA = {
   },
   {
    "id": "c-sant-ram-krishn-kanya-mahavidyalaya",
-   "priority": 194,
+   "priority": 197,
    "college": "Sant Ram Krishn Kanya Mahavidyalaya",
    "district": "Agra",
    "segment": "Women's / girls' college",
@@ -13074,7 +13320,7 @@ window.DATA = {
   },
   {
    "id": "c-shaheed-mangal-pandey-government-girls-pg-college",
-   "priority": 195,
+   "priority": 198,
    "college": "Shaheed Mangal Pandey Government Girls PG College",
    "district": "Meerut",
    "segment": "Women's / girls' college",
@@ -13087,7 +13333,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-agrasen-kanya-pg-college",
-   "priority": 196,
+   "priority": 199,
    "college": "Shri Agrasen Kanya PG College",
    "district": "Varanasi",
    "segment": "Women's / girls' college",
@@ -13100,7 +13346,7 @@ window.DATA = {
   },
   {
    "id": "c-smt-b-d-jain-girls-p-g-college",
-   "priority": 197,
+   "priority": 200,
    "college": "Smt. B.D. Jain Girls P.G. College",
    "district": "Agra",
    "segment": "Women's / girls' college",
@@ -13113,7 +13359,7 @@ window.DATA = {
   },
   {
    "id": "c-sudhakar-mahila-pg-college",
-   "priority": 198,
+   "priority": 201,
    "college": "Sudhakar Mahila PG College",
    "district": "Varanasi",
    "segment": "Women's / girls' college",
@@ -13126,7 +13372,7 @@ window.DATA = {
   },
   {
    "id": "c-sunbeam-college-for-women-bhagwanpur",
-   "priority": 199,
+   "priority": 202,
    "college": "Sunbeam College for Women, Bhagwanpur",
    "district": "Varanasi",
    "segment": "Women's / girls' college",
@@ -13139,7 +13385,7 @@ window.DATA = {
   },
   {
    "id": "c-sunbeam-women-s-college-varuna",
-   "priority": 200,
+   "priority": 203,
    "college": "Sunbeam Women's College Varuna",
    "district": "Varanasi",
    "segment": "Women's / girls' college",
@@ -13152,7 +13398,7 @@ window.DATA = {
   },
   {
    "id": "c-vasant-kanya-mahavidyalaya-kamachha",
-   "priority": 201,
+   "priority": 204,
    "college": "Vasant Kanya Mahavidyalaya, Kamachha",
    "district": "Varanasi",
    "segment": "Women's / girls' college",
@@ -13165,7 +13411,7 @@ window.DATA = {
   },
   {
    "id": "c-vasanta-college-for-women-rajghat",
-   "priority": 202,
+   "priority": 205,
    "college": "Vasanta College for Women, Rajghat",
    "district": "Varanasi",
    "segment": "Women's / girls' college",
@@ -13178,7 +13424,7 @@ window.DATA = {
   },
   {
    "id": "c-veerangana-rani-avanti-bai-government-mahila-mahavidyalaya",
-   "priority": 203,
+   "priority": 206,
    "college": "Veerangana Rani Avanti Bai Government Mahila Mahavidyalaya",
    "district": "Bareilly",
    "segment": "Women's / girls' college",
@@ -13191,7 +13437,7 @@ window.DATA = {
   },
   {
    "id": "c-vidyavati-mukand-lal-girls-pg-college",
-   "priority": 204,
+   "priority": 207,
    "college": "Vidyavati Mukand Lal Girls (PG) College",
    "district": "Ghaziabad",
    "segment": "Women's / girls' college",
@@ -13204,7 +13450,7 @@ window.DATA = {
   },
   {
    "id": "c-a-n-d-n-n-m-mahavidyalaya-a-n-d-n-n-m-mahavidyalaya-kanpur",
-   "priority": 205,
+   "priority": 208,
    "college": "A.N.D.N.N.M. MAHAVIDYALAYA, A.N.D.N.N.M. MAHAVIDYALAYA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13217,7 +13463,7 @@ window.DATA = {
   },
   {
    "id": "c-a-n-g-ideal-group-of-institutions",
-   "priority": 206,
+   "priority": 209,
    "college": "A.N.G. Ideal Group of Institutions",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -13230,7 +13476,7 @@ window.DATA = {
   },
   {
    "id": "c-a-s-pg-college-mawana",
-   "priority": 207,
+   "priority": 210,
    "college": "A.S. PG College, Mawana",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -13243,7 +13489,7 @@ window.DATA = {
   },
   {
    "id": "c-abhinav-seva-sansthan-mahavidyalaya-rajeevpuram-kanpur",
-   "priority": 208,
+   "priority": 211,
    "college": "ABHINAV SEVA SANSTHAN MAHAVIDYALAYA, RAJEEVPURAM,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13256,7 +13502,7 @@ window.DATA = {
   },
   {
    "id": "c-ana-group-of-institutions",
-   "priority": 209,
+   "priority": 212,
    "college": "ANA Group of Institutions",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -13269,7 +13515,7 @@ window.DATA = {
   },
   {
    "id": "c-armapur-p-g-college-armapur-kanpur",
-   "priority": 210,
+   "priority": 213,
    "college": "ARMAPUR P.G. COLLEGE, ARMAPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13282,7 +13528,7 @@ window.DATA = {
   },
   {
    "id": "c-azad-mahavidyalaya-bari-bhitargaon-kanpur-nagar",
-   "priority": 211,
+   "priority": 214,
    "college": "AZAD MAHAVIDYALAYA, BARI, BHITARGAON, KANPUR NAGAR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13295,7 +13541,7 @@ window.DATA = {
   },
   {
    "id": "c-accurate-group-of-institutions",
-   "priority": 212,
+   "priority": 215,
    "college": "Accurate Group of Institutions",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -13308,7 +13554,7 @@ window.DATA = {
   },
   {
    "id": "c-agra-college",
-   "priority": 213,
+   "priority": 216,
    "college": "Agra College",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -13321,7 +13567,7 @@ window.DATA = {
   },
   {
    "id": "c-agra-public-group-of-education",
-   "priority": 214,
+   "priority": 217,
    "college": "Agra Public Group of Education",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -13334,7 +13580,7 @@ window.DATA = {
   },
   {
    "id": "c-allahabad-degree-college",
-   "priority": 215,
+   "priority": 218,
    "college": "Allahabad Degree College",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -13347,7 +13593,7 @@ window.DATA = {
   },
   {
    "id": "c-amity-university-uttar-pradesh",
-   "priority": 216,
+   "priority": 219,
    "college": "Amity University Uttar Pradesh",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -13360,7 +13606,7 @@ window.DATA = {
   },
   {
    "id": "c-ashoka-institute-of-technology-and-management",
-   "priority": 217,
+   "priority": 220,
    "college": "Ashoka Institute of Technology and Management",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -13373,7 +13619,7 @@ window.DATA = {
   },
   {
    "id": "c-axis-colleges",
-   "priority": 218,
+   "priority": 221,
    "college": "Axis Colleges",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13386,7 +13632,7 @@ window.DATA = {
   },
   {
    "id": "c-baba-baijnath-degree-college-patara-kanpur",
-   "priority": 219,
+   "priority": 222,
    "college": "BABA BAIJNATH DEGREE COLLEGE, PATARA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13399,7 +13645,7 @@ window.DATA = {
   },
   {
    "id": "c-brahmanand-p-g-college-kanpur",
-   "priority": 220,
+   "priority": 223,
    "college": "BRAHMANAND P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13412,7 +13658,7 @@ window.DATA = {
   },
   {
    "id": "c-brahmavart-p-g-college-mandhana-kanpur",
-   "priority": 221,
+   "priority": 224,
    "college": "BRAHMAVART P.G. COLLEGE, MANDHANA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13425,7 +13671,7 @@ window.DATA = {
   },
   {
    "id": "c-babasaheb-bhimrao-ambedkar-university-bbau",
-   "priority": 222,
+   "priority": 225,
    "college": "Babasaheb Bhimrao Ambedkar University (BBAU)",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -13438,7 +13684,7 @@ window.DATA = {
   },
   {
    "id": "c-banaras-hindu-university",
-   "priority": 223,
+   "priority": 226,
    "college": "Banaras Hindu University",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -13451,7 +13697,7 @@ window.DATA = {
   },
   {
    "id": "c-bapu-p-g-college-peppeganj",
-   "priority": 224,
+   "priority": 227,
    "college": "Bapu P.G. College, Peppeganj",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -13464,7 +13710,7 @@ window.DATA = {
   },
   {
    "id": "c-bareilly-college",
-   "priority": 225,
+   "priority": 228,
    "college": "Bareilly College",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -13477,7 +13723,7 @@ window.DATA = {
   },
   {
    "id": "c-bareilly-international-university",
-   "priority": 226,
+   "priority": 229,
    "college": "Bareilly International University",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -13490,7 +13736,7 @@ window.DATA = {
   },
   {
    "id": "c-bennett-university",
-   "priority": 227,
+   "priority": 230,
    "college": "Bennett University",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -13503,7 +13749,7 @@ window.DATA = {
   },
   {
    "id": "c-bhawani-prasad-pandey-p-g-college",
-   "priority": 228,
+   "priority": 231,
    "college": "Bhawani Prasad Pandey P.G. College",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -13516,7 +13762,7 @@ window.DATA = {
   },
   {
    "id": "c-buddha-degree-college-gida",
-   "priority": 229,
+   "priority": 232,
    "college": "Buddha Degree College, GIDA",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -13529,7 +13775,7 @@ window.DATA = {
   },
   {
    "id": "c-bundelkhand-university",
-   "priority": 230,
+   "priority": 233,
    "college": "Bundelkhand University",
    "district": "Jhansi",
    "segment": "General / arts-science-commerce",
@@ -13542,7 +13788,7 @@ window.DATA = {
   },
   {
    "id": "c-c-m-p-degree-college",
-   "priority": 231,
+   "priority": 234,
    "college": "C.M.P. Degree College",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -13555,7 +13801,7 @@ window.DATA = {
   },
   {
    "id": "c-cap-sukhwasi-singh-smarak-janta-mahavidyalaya-kanpur",
-   "priority": 232,
+   "priority": 235,
    "college": "CAP.SUKHWASI SINGH SMARAK JANTA MAHAVIDYALAYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13568,7 +13814,7 @@ window.DATA = {
   },
   {
    "id": "c-chandra-prabha-sharma-mahavidhyalaya-kanpur-dehat",
-   "priority": 233,
+   "priority": 236,
    "college": "CHANDRA PRABHA SHARMA MAHAVIDHYALAYA,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -13581,7 +13827,7 @@ window.DATA = {
   },
   {
    "id": "c-chandra-sekhar-azad-degree-college-jamu-kanpur",
-   "priority": 234,
+   "priority": 237,
    "college": "CHANDRA SEKHAR AZAD DEGREE COLLEGE, JAMU, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13594,7 +13840,7 @@ window.DATA = {
   },
   {
    "id": "c-chitra-degree-college-naubasta-kanpur",
-   "priority": 235,
+   "priority": 238,
    "college": "CHITRA DEGREE COLLEGE, NAUBASTA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13607,7 +13853,7 @@ window.DATA = {
   },
   {
    "id": "c-christ-deemed-to-be-university-delhi-ncr-campus",
-   "priority": 236,
+   "priority": 239,
    "college": "CHRIST (Deemed to be University), Delhi NCR Campus",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -13620,7 +13866,7 @@ window.DATA = {
   },
   {
    "id": "c-christ-church-p-g-college-kanpur",
-   "priority": 237,
+   "priority": 240,
    "college": "CHRIST CHURCH P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13633,7 +13879,7 @@ window.DATA = {
   },
   {
    "id": "c-city-model-college-bhailamau-kalpi-road-kanpur",
-   "priority": 238,
+   "priority": 241,
    "college": "CITY MODEL COLLEGE, BHAILAMAU, KALPI ROAD, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13646,7 +13892,7 @@ window.DATA = {
   },
   {
    "id": "c-college-swaroop-nagar-kanpur",
-   "priority": 239,
+   "priority": 242,
    "college": "COLLEGE, SWAROOP NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13659,7 +13905,7 @@ window.DATA = {
   },
   {
    "id": "c-csa-university-of-agriculture-technology",
-   "priority": 240,
+   "priority": 243,
    "college": "CSA University of Agriculture & Technology",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13672,7 +13918,7 @@ window.DATA = {
   },
   {
    "id": "c-csjm-university-csjmu",
-   "priority": 241,
+   "priority": 244,
    "college": "CSJM University (CSJMU)",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13685,7 +13931,7 @@ window.DATA = {
   },
   {
    "id": "c-csm-group-of-institutions",
-   "priority": 242,
+   "priority": 245,
    "college": "CSM Group of Institutions",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -13698,7 +13944,7 @@ window.DATA = {
   },
   {
    "id": "c-central-institute-of-higher-tibetan-studies-sarnath",
-   "priority": 243,
+   "priority": 246,
    "college": "Central Institute of Higher Tibetan Studies, Sarnath",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -13711,7 +13957,7 @@ window.DATA = {
   },
   {
    "id": "c-chaudhary-charan-singh-university",
-   "priority": 244,
+   "priority": 247,
    "college": "Chaudhary Charan Singh University",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -13724,7 +13970,7 @@ window.DATA = {
   },
   {
    "id": "c-constituent-government-college-richha-baheri-mjpru",
-   "priority": 245,
+   "priority": 248,
    "college": "Constituent Government College, Richha, Baheri (MJPRU)",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -13737,7 +13983,7 @@ window.DATA = {
   },
   {
    "id": "c-d-a-v-college-civil-lines-kanpur",
-   "priority": 246,
+   "priority": 249,
    "college": "D.A.V. COLLEGE,CIVIL LINES, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13750,7 +13996,7 @@ window.DATA = {
   },
   {
    "id": "c-d-a-v-p-g-college",
-   "priority": 247,
+   "priority": 250,
    "college": "D.A.V. P.G. College",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -13763,7 +14009,7 @@ window.DATA = {
   },
   {
    "id": "c-d-b-s-college-govind-nagar-kanpur",
-   "priority": 248,
+   "priority": 251,
    "college": "D.B.S. COLLEGE,GOVIND NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13776,7 +14022,7 @@ window.DATA = {
   },
   {
    "id": "c-d-d-u-government-degree-college-sahjanwa",
-   "priority": 249,
+   "priority": 252,
    "college": "D.D.U. Government Degree College, Sahjanwa",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -13789,7 +14035,7 @@ window.DATA = {
   },
   {
    "id": "c-d-g-college-kanpur",
-   "priority": 250,
+   "priority": 253,
    "college": "D.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13802,7 +14048,7 @@ window.DATA = {
   },
   {
    "id": "c-d-n-deva-nagri-pg-college",
-   "priority": 251,
+   "priority": 254,
    "college": "D.N. (Deva Nagri) PG College",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -13815,7 +14061,7 @@ window.DATA = {
   },
   {
    "id": "c-d-w-t-college-kanpur",
-   "priority": 252,
+   "priority": 255,
    "college": "D.W.T. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13828,7 +14074,7 @@ window.DATA = {
   },
   {
    "id": "c-dav-post-graduate-college",
-   "priority": 253,
+   "priority": 256,
    "college": "DAV Post Graduate College",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -13841,7 +14087,7 @@ window.DATA = {
   },
   {
    "id": "c-dayanand-danku-paraga-gyan-udai-maha-murlipur-kanpur",
-   "priority": 254,
+   "priority": 257,
    "college": "DAYANAND DANKU PARAGA GYAN UDAI MAHA.,MURLIPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13854,7 +14100,7 @@ window.DATA = {
   },
   {
    "id": "c-dayanand-deenanath-mahavidyalaya-ramaipur-kanpur",
-   "priority": 255,
+   "priority": 258,
    "college": "DAYANAND DEENANATH MAHAVIDYALAYA, RAMAIPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13867,7 +14113,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-govind-prasad-rani-devi-patel-mahavidyalaya-araul-kanpur",
-   "priority": 256,
+   "priority": 259,
    "college": "DR. GOVIND PRASAD RANI DEVI PATEL MAHAVIDYALAYA, ARAUL, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13880,7 +14126,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-harivansh-rai-bachchan-mahavidyalaya-kanpur-dehat",
-   "priority": 257,
+   "priority": 260,
    "college": "DR. HARIVANSH RAI BACHCHAN MAHAVIDYALAYA,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -13893,7 +14139,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-ram-manohar-lohia-mahavidyalaya-kalyanpur-kanpur",
-   "priority": 258,
+   "priority": 261,
    "college": "DR. RAM MANOHAR LOHIA MAHAVIDYALAYA, KALYANPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13906,7 +14152,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-ram-prakash-smarak-mahavidyalaya-paras-kanpur",
-   "priority": 259,
+   "priority": 262,
    "college": "DR. RAM PRAKASH SMARAK MAHAVIDYALAYA,PARAS, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13919,7 +14165,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-vishambhar-singh-pratap-singh-mahavidyalaya-tatiaganj-kanpur",
-   "priority": 260,
+   "priority": 263,
    "college": "DR.VISHAMBHAR SINGH PRATAP SINGH MAHAVIDYALAYA, TATIAGANJ, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -13932,7 +14178,7 @@ window.DATA = {
   },
   {
    "id": "c-dayalbagh-educational-institute-deemed-university",
-   "priority": 261,
+   "priority": 264,
    "college": "Dayalbagh Educational Institute (Deemed University)",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -13945,7 +14191,7 @@ window.DATA = {
   },
   {
    "id": "c-deen-dayal-upadhyaya-gorakhpur-university",
-   "priority": 262,
+   "priority": 265,
    "college": "Deen Dayal Upadhyaya Gorakhpur University",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -13958,7 +14204,7 @@ window.DATA = {
   },
   {
    "id": "c-delhi-technical-campus",
-   "priority": 263,
+   "priority": 266,
    "college": "Delhi Technical Campus",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -13971,7 +14217,7 @@ window.DATA = {
   },
   {
    "id": "c-devprayag-institute-of-technical-studies",
-   "priority": 264,
+   "priority": 267,
    "college": "Devprayag Institute of Technical Studies",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -13984,7 +14230,7 @@ window.DATA = {
   },
   {
    "id": "c-dewan-v-s-group-of-institutions-dewan-institute-of-management-studies",
-   "priority": 265,
+   "priority": 268,
    "college": "Dewan V.S. Group of Institutions (Dewan Institute of Management Studies)",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -13997,7 +14243,7 @@ window.DATA = {
   },
   {
    "id": "c-digvijai-nath-p-g-college",
-   "priority": 266,
+   "priority": 269,
    "college": "Digvijai Nath P.G. College",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -14010,7 +14256,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-bhimrao-ambedkar-university",
-   "priority": 267,
+   "priority": 270,
    "college": "Dr. Bhimrao Ambedkar University",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -14023,7 +14269,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-ghanshyam-singh-pg-college-soyepur",
-   "priority": 268,
+   "priority": 271,
    "college": "Dr. Ghanshyam Singh PG College, Soyepur",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -14036,7 +14282,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-mps-group-of-institutions",
-   "priority": 269,
+   "priority": 272,
    "college": "Dr. MPS Group of Institutions",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -14049,7 +14295,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-ram-manohar-lohia-government-degree-college-aonla",
-   "priority": 270,
+   "priority": 273,
    "college": "Dr. Ram Manohar Lohia Government Degree College, Aonla",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -14062,7 +14308,7 @@ window.DATA = {
   },
   {
    "id": "c-dr-rammanohar-lohia-avadh-university",
-   "priority": 271,
+   "priority": 274,
    "college": "Dr. Rammanohar Lohia Avadh University",
    "district": "Ayodhya",
    "segment": "General / arts-science-commerce",
@@ -14075,7 +14321,7 @@ window.DATA = {
   },
   {
    "id": "c-ewing-christian-college",
-   "priority": 272,
+   "priority": 275,
    "college": "Ewing Christian College",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -14088,7 +14334,7 @@ window.DATA = {
   },
   {
    "id": "c-future-university",
-   "priority": 273,
+   "priority": 276,
    "college": "Future University",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -14101,7 +14347,7 @@ window.DATA = {
   },
   {
    "id": "c-g-s-v-degree-college-semarjhal-narwal-kanpur",
-   "priority": 274,
+   "priority": 277,
    "college": "G.S.V. DEGREE COLLEGE, SEMARJHAL, NARWAL, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14114,7 +14360,7 @@ window.DATA = {
   },
   {
    "id": "c-gautam-buddh-mahavidyalaya-sidharth-nagar-kanpur",
-   "priority": 275,
+   "priority": 278,
    "college": "GAUTAM BUDDH MAHAVIDYALAYA,SIDHARTH NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14127,7 +14373,7 @@ window.DATA = {
   },
   {
    "id": "c-gl-bajaj-group-of-institutions-mathura",
-   "priority": 276,
+   "priority": 279,
    "college": "GL Bajaj Group of Institutions, Mathura",
    "district": "Mathura",
    "segment": "General / arts-science-commerce",
@@ -14140,7 +14386,7 @@ window.DATA = {
   },
   {
    "id": "c-gla-university",
-   "priority": 277,
+   "priority": 280,
    "college": "GLA University",
    "district": "Mathura",
    "segment": "General / arts-science-commerce",
@@ -14153,7 +14399,7 @@ window.DATA = {
   },
   {
    "id": "c-gniot-group-of-institutions",
-   "priority": 278,
+   "priority": 281,
    "college": "GNIOT Group of Institutions",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14166,7 +14412,7 @@ window.DATA = {
   },
   {
    "id": "c-galgotias-university",
-   "priority": 279,
+   "priority": 282,
    "college": "Galgotias University",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14179,7 +14425,7 @@ window.DATA = {
   },
   {
    "id": "c-gautam-buddha-university",
-   "priority": 280,
+   "priority": 283,
    "college": "Gautam Buddha University",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14192,7 +14438,7 @@ window.DATA = {
   },
   {
    "id": "c-glocal-university",
-   "priority": 281,
+   "priority": 284,
    "college": "Glocal University",
    "district": "Saharanpur",
    "segment": "General / arts-science-commerce",
@@ -14205,7 +14451,7 @@ window.DATA = {
   },
   {
    "id": "c-government-degree-college-faridpur",
-   "priority": 282,
+   "priority": 285,
    "college": "Government Degree College, Faridpur",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -14218,7 +14464,7 @@ window.DATA = {
   },
   {
    "id": "c-government-p-g-college-fatehabad-agra",
-   "priority": 283,
+   "priority": 286,
    "college": "Government P.G. College, Fatehabad (Agra)",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -14231,7 +14477,7 @@ window.DATA = {
   },
   {
    "id": "c-government-post-graduate-college-noida",
-   "priority": 284,
+   "priority": 287,
    "college": "Government Post Graduate College, Noida",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14244,7 +14490,7 @@ window.DATA = {
   },
   {
    "id": "c-halim-muslim-p-g-college-kanpur",
-   "priority": 285,
+   "priority": 288,
    "college": "HALIM MUSLIM P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14257,7 +14503,7 @@ window.DATA = {
   },
   {
    "id": "c-harsahai-p-g-mahavidyalaya-p-road-kanpur",
-   "priority": 286,
+   "priority": 289,
    "college": "HARSAHAI P.G. MAHAVIDYALAYA, P. ROAD,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14270,7 +14516,7 @@ window.DATA = {
   },
   {
    "id": "c-himt-group-of-institutions",
-   "priority": 287,
+   "priority": 290,
    "college": "HIMT Group of Institutions",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14283,7 +14529,7 @@ window.DATA = {
   },
   {
    "id": "c-hlm-group-of-institutions",
-   "priority": 288,
+   "priority": 291,
    "college": "HLM Group of Institutions",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14296,7 +14542,7 @@ window.DATA = {
   },
   {
    "id": "c-hrit-university",
-   "priority": 289,
+   "priority": 292,
    "college": "HRIT University",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14309,7 +14555,7 @@ window.DATA = {
   },
   {
    "id": "c-handia-post-graduate-college",
-   "priority": 290,
+   "priority": 293,
    "college": "Handia Post Graduate College",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -14322,7 +14568,7 @@ window.DATA = {
   },
   {
    "id": "c-harish-chandra-post-graduate-college",
-   "priority": 291,
+   "priority": 294,
    "college": "Harish Chandra Post Graduate College",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -14335,7 +14581,7 @@ window.DATA = {
   },
   {
    "id": "c-hemvati-nandan-bahuguna-government-pg-college-naini",
-   "priority": 292,
+   "priority": 295,
    "college": "Hemvati Nandan Bahuguna Government PG College, Naini",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -14348,7 +14594,7 @@ window.DATA = {
   },
   {
    "id": "c-i-t-s-mohan-nagar-ug-campus",
-   "priority": 293,
+   "priority": 296,
    "college": "I.T.S Mohan Nagar UG Campus",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14361,7 +14607,7 @@ window.DATA = {
   },
   {
    "id": "c-iamr-group-of-institutions-institute-of-advanced-management-and-research",
-   "priority": 294,
+   "priority": 297,
    "college": "IAMR Group of Institutions (Institute of Advanced Management and Research)",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14374,7 +14620,7 @@ window.DATA = {
   },
   {
    "id": "c-icar-indian-veterinary-research-institute-deemed-university-izatnagar",
-   "priority": 295,
+   "priority": 298,
    "college": "ICAR-Indian Veterinary Research Institute (Deemed University), Izatnagar",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -14387,7 +14633,7 @@ window.DATA = {
   },
   {
    "id": "c-iec-group-of-institutions",
-   "priority": 296,
+   "priority": 299,
    "college": "IEC Group of Institutions",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14400,7 +14646,7 @@ window.DATA = {
   },
   {
    "id": "c-iftm-university",
-   "priority": 297,
+   "priority": 300,
    "college": "IFTM University",
    "district": "Moradabad",
    "segment": "General / arts-science-commerce",
@@ -14413,7 +14659,7 @@ window.DATA = {
   },
   {
    "id": "c-iilm-university-greater-noida",
-   "priority": 298,
+   "priority": 301,
    "college": "IILM University, Greater Noida",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14426,7 +14672,7 @@ window.DATA = {
   },
   {
    "id": "c-iimt-group-of-colleges-greater-noida",
-   "priority": 299,
+   "priority": 302,
    "college": "IIMT Group of Colleges, Greater Noida",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14439,7 +14685,7 @@ window.DATA = {
   },
   {
    "id": "c-iimt-university",
-   "priority": 300,
+   "priority": 303,
    "college": "IIMT University",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -14452,7 +14698,7 @@ window.DATA = {
   },
   {
    "id": "c-inmantec-institutions-integrated-academy-of-management-and-technology",
-   "priority": 301,
+   "priority": 304,
    "college": "INMANTEC Institutions (Integrated Academy of Management and Technology)",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14465,7 +14711,7 @@ window.DATA = {
   },
   {
    "id": "c-indirapuram-institute-of-higher-studies",
-   "priority": 302,
+   "priority": 305,
    "college": "Indirapuram Institute of Higher Studies",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14478,7 +14724,7 @@ window.DATA = {
   },
   {
    "id": "c-institute-of-management-education-ime-sahibabad",
-   "priority": 303,
+   "priority": 306,
    "college": "Institute of Management Education (IME), Sahibabad",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14491,7 +14737,7 @@ window.DATA = {
   },
   {
    "id": "c-institute-of-management-studies-noida",
-   "priority": 304,
+   "priority": 307,
    "college": "Institute of Management Studies, Noida",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14504,7 +14750,7 @@ window.DATA = {
   },
   {
    "id": "c-institute-of-management-and-research-imr-ghaziabad",
-   "priority": 305,
+   "priority": 308,
    "college": "Institute of Management and Research (IMR), Ghaziabad",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14517,7 +14763,7 @@ window.DATA = {
   },
   {
    "id": "c-institute-of-professional-excellence-and-management-ipem",
-   "priority": 306,
+   "priority": 309,
    "college": "Institute of Professional Excellence and Management (IPEM)",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14530,7 +14776,7 @@ window.DATA = {
   },
   {
    "id": "c-institute-of-technology-and-management-itm-gida",
-   "priority": 307,
+   "priority": 310,
    "college": "Institute of Technology and Management (ITM), GIDA",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -14543,7 +14789,7 @@ window.DATA = {
   },
   {
    "id": "c-integral-university",
-   "priority": 308,
+   "priority": 311,
    "college": "Integral University",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -14556,7 +14802,7 @@ window.DATA = {
   },
   {
    "id": "c-invertis-university",
-   "priority": 309,
+   "priority": 312,
    "college": "Invertis University",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -14569,7 +14815,7 @@ window.DATA = {
   },
   {
    "id": "c-islamia-college-of-commerce",
-   "priority": 310,
+   "priority": 313,
    "college": "Islamia College of Commerce",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -14582,7 +14828,7 @@ window.DATA = {
   },
   {
    "id": "c-iswar-saran-degree-college",
-   "priority": 311,
+   "priority": 314,
    "college": "Iswar Saran Degree College",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -14595,7 +14841,7 @@ window.DATA = {
   },
   {
    "id": "c-jagran-college-of-arts-science-and-commerce-juhi-kanpur",
-   "priority": 312,
+   "priority": 315,
    "college": "JAGRAN COLLEGE OF ARTS, SCIENCE AND COMMERCE, JUHI, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14608,7 +14854,7 @@ window.DATA = {
   },
   {
    "id": "c-jai-shree-balaji-mahavidhyalaya-jaitapur-kanpur-dehat",
-   "priority": 313,
+   "priority": 316,
    "college": "JAI SHREE BALAJI MAHAVIDHYALAYA, JAITAPUR, KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -14621,7 +14867,7 @@ window.DATA = {
   },
   {
    "id": "c-janta-shiksha-sansthan-mahavidyalaya-ghatampur-kanpur",
-   "priority": 314,
+   "priority": 317,
    "college": "JANTA SHIKSHA SANSTHAN MAHAVIDYALAYA, GHATAMPUR ,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14634,7 +14880,7 @@ window.DATA = {
   },
   {
    "id": "c-jhaulal-gajodhar-prasad-mahavidyalaya-rasulabad-kanpur-dehat",
-   "priority": 315,
+   "priority": 318,
    "college": "JHAULAL GAJODHAR PRASAD MAHAVIDYALAYA, RASULABAD, KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -14647,7 +14893,7 @@ window.DATA = {
   },
   {
    "id": "c-jims-engineering-management-technical-campus-greater-noida",
-   "priority": 316,
+   "priority": 319,
    "college": "JIMS Engineering Management Technical Campus, Greater Noida",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14660,7 +14906,7 @@ window.DATA = {
   },
   {
    "id": "c-jwala-devi-vidyamandir-p-g-college-kanpur",
-   "priority": 317,
+   "priority": 320,
    "college": "JWALA DEVI VIDYAMANDIR P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14673,7 +14919,7 @@ window.DATA = {
   },
   {
    "id": "c-jagatpur-pg-college",
-   "priority": 318,
+   "priority": 321,
    "college": "Jagatpur PG College",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -14686,7 +14932,7 @@ window.DATA = {
   },
   {
    "id": "c-jyoti-college-of-management-science-technology",
-   "priority": 319,
+   "priority": 322,
    "college": "Jyoti College of Management Science & Technology",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -14699,7 +14945,7 @@ window.DATA = {
   },
   {
    "id": "c-k-l-s-college-raniya-kanpur",
-   "priority": 320,
+   "priority": 323,
    "college": "K.L.S. COLLEGE,RANIYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14712,7 +14958,7 @@ window.DATA = {
   },
   {
    "id": "c-k-m-university",
-   "priority": 321,
+   "priority": 324,
    "college": "K.M. University",
    "district": "Mathura",
    "segment": "General / arts-science-commerce",
@@ -14725,7 +14971,7 @@ window.DATA = {
   },
   {
    "id": "c-k-p-group-of-institutions-kpgi-etmadpur",
-   "priority": 322,
+   "priority": 325,
    "college": "K.P. Group of Institutions (KPGI), Etmadpur",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -14738,7 +14984,7 @@ window.DATA = {
   },
   {
    "id": "c-k-p-higher-education-institute-jhalwa",
-   "priority": 323,
+   "priority": 326,
    "college": "K.P. Higher Education Institute, Jhalwa",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -14751,7 +14997,7 @@ window.DATA = {
   },
   {
    "id": "c-kamlesh-kumari-laxmi-kant-mahavidyalaya-kathara-kanpur",
-   "priority": 324,
+   "priority": 327,
    "college": "KAMLESH KUMARI LAXMI KANT MAHAVIDYALAYA,KATHARA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14764,7 +15010,7 @@ window.DATA = {
   },
   {
    "id": "c-kanchan-singh-mahavidyalaya-banipara-maharaj-kanpur",
-   "priority": 325,
+   "priority": 328,
    "college": "KANCHAN SINGH MAHAVIDYALAYA, BANIPARA MAHARAJ, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14777,7 +15023,7 @@ window.DATA = {
   },
   {
    "id": "c-kanpur-institute-of-higher",
-   "priority": 326,
+   "priority": 329,
    "college": "KANPUR INSTITUTE OF HIGHER",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14790,7 +15036,7 @@ window.DATA = {
   },
   {
    "id": "c-kanpur-vidya-mandir-p-g",
-   "priority": 327,
+   "priority": 330,
    "college": "KANPUR VIDYA MANDIR P.G.",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14803,7 +15049,7 @@ window.DATA = {
   },
   {
    "id": "c-kite-group-of-institutions",
-   "priority": 328,
+   "priority": 331,
    "college": "KITE Group of Institutions",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -14816,7 +15062,7 @@ window.DATA = {
   },
   {
    "id": "c-kalika-dham-pg-college-sewapuri",
-   "priority": 329,
+   "priority": 332,
    "college": "Kalika Dham PG College, Sewapuri",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -14829,7 +15075,7 @@ window.DATA = {
   },
   {
    "id": "c-kashi-institute-of-technology-incl-kashi-institute-of-pharmacy",
-   "priority": 330,
+   "priority": 333,
    "college": "Kashi Institute of Technology (incl. Kashi Institute of Pharmacy)",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -14842,7 +15088,7 @@ window.DATA = {
   },
   {
    "id": "c-khwaja-moinuddin-chishti-language-university",
-   "priority": 331,
+   "priority": 334,
    "college": "Khwaja Moinuddin Chishti Language University",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -14855,7 +15101,7 @@ window.DATA = {
   },
   {
    "id": "c-krishak-pg-college-mawana",
-   "priority": 332,
+   "priority": 335,
    "college": "Krishak PG College, Mawana",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -14868,7 +15114,7 @@ window.DATA = {
   },
   {
    "id": "c-kulbhaskar-ashram-pg-college",
-   "priority": 333,
+   "priority": 336,
    "college": "Kulbhaskar Ashram PG College",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -14881,7 +15127,7 @@ window.DATA = {
   },
   {
    "id": "c-lallu-singh-mahavidyalaya-imlipur-kanpur",
-   "priority": 334,
+   "priority": 337,
    "college": "LALLU SINGH MAHAVIDYALAYA,IMLIPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14894,7 +15140,7 @@ window.DATA = {
   },
   {
    "id": "c-ldc-institute-of-technical-studies",
-   "priority": 335,
+   "priority": 338,
    "college": "LDC Institute of Technical Studies",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -14907,7 +15153,7 @@ window.DATA = {
   },
   {
    "id": "c-lajpat-rai-pg-college-sahibabad",
-   "priority": 336,
+   "priority": 339,
    "college": "Lajpat Rai (PG) College, Sahibabad",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14920,7 +15166,7 @@ window.DATA = {
   },
   {
    "id": "c-lloyd-institute-of-management-and-technology",
-   "priority": 337,
+   "priority": 340,
    "college": "Lloyd Institute of Management and Technology",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -14933,7 +15179,7 @@ window.DATA = {
   },
   {
    "id": "c-lucknow-christian-degree-college",
-   "priority": 338,
+   "priority": 341,
    "college": "Lucknow Christian Degree College",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -14946,7 +15192,7 @@ window.DATA = {
   },
   {
    "id": "c-lucknow-public-pg-college",
-   "priority": 339,
+   "priority": 342,
    "college": "Lucknow Public PG College",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -14959,7 +15205,7 @@ window.DATA = {
   },
   {
    "id": "c-m-m-h-college-ghaziabad",
-   "priority": 340,
+   "priority": 343,
    "college": "M.M.H. College, Ghaziabad",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -14972,7 +15218,7 @@ window.DATA = {
   },
   {
    "id": "c-maa-gayatri-mahavidyalaya-khadesar-dham-kanpur",
-   "priority": 341,
+   "priority": 344,
    "college": "MAA GAYATRI MAHAVIDYALAYA, KHADESAR DHAM, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14985,7 +15231,7 @@ window.DATA = {
   },
   {
    "id": "c-maa-sheetala-devi-t-n-mahavidyalaya-araul-kanpur",
-   "priority": 342,
+   "priority": 345,
    "college": "MAA SHEETALA DEVI T. N. MAHAVIDYALAYA,ARAUL,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -14998,7 +15244,7 @@ window.DATA = {
   },
   {
    "id": "c-manohar-lal-mahavidyalaya-jajmau-kanpur",
-   "priority": 343,
+   "priority": 346,
    "college": "MANOHAR LAL MAHAVIDYALAYA,JAJMAU,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15011,7 +15257,7 @@ window.DATA = {
   },
   {
    "id": "c-mata-vidyawati-ram-avtar-mahavidyalaya-kanpur",
-   "priority": 344,
+   "priority": 347,
    "college": "MATA VIDYAWATI RAM AVTAR MAHAVIDYALAYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15024,7 +15270,7 @@ window.DATA = {
   },
   {
    "id": "c-mulayam-singh-mahavidyalaya-sakarapur-yashoda-nagar-kanpur",
-   "priority": 345,
+   "priority": 348,
    "college": "MULAYAM SINGH MAHAVIDYALAYA, SAKARAPUR,YASHODA NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15037,7 +15283,7 @@ window.DATA = {
   },
   {
    "id": "c-mahadev-mahavidyalaya-pg-college-bariyasanpur",
-   "priority": 346,
+   "priority": 349,
    "college": "Mahadev Mahavidyalaya (PG College), Bariyasanpur",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -15050,7 +15296,7 @@ window.DATA = {
   },
   {
    "id": "c-mahant-avedyanath-government-degree-college-jungle-kauriya",
-   "priority": 347,
+   "priority": 350,
    "college": "Mahant Avedyanath Government Degree College, Jungle Kauriya",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -15063,7 +15309,7 @@ window.DATA = {
   },
   {
    "id": "c-maharana-pratap-mahavidyalaya-jungle-dhusar",
-   "priority": 348,
+   "priority": 351,
    "college": "Maharana Pratap Mahavidyalaya, Jungle Dhusar",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -15076,7 +15322,7 @@ window.DATA = {
   },
   {
    "id": "c-maharishi-university-of-information-technology-lucknow",
-   "priority": 349,
+   "priority": 352,
    "college": "Maharishi University of Information Technology, Lucknow",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -15089,7 +15335,7 @@ window.DATA = {
   },
   {
    "id": "c-mahatma-gandhi-kashi-vidyapith",
-   "priority": 350,
+   "priority": 353,
    "college": "Mahatma Gandhi Kashi Vidyapith",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -15102,7 +15348,7 @@ window.DATA = {
   },
   {
    "id": "c-mahatma-gandhi-p-g-college",
-   "priority": 351,
+   "priority": 354,
    "college": "Mahatma Gandhi P.G. College",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -15115,7 +15361,7 @@ window.DATA = {
   },
   {
    "id": "c-mahatma-jyotiba-phule-rohilkhand-university",
-   "priority": 352,
+   "priority": 355,
    "college": "Mahatma Jyotiba Phule Rohilkhand University",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -15128,7 +15374,7 @@ window.DATA = {
   },
   {
    "id": "c-mahaveer-university",
-   "priority": 353,
+   "priority": 356,
    "college": "Mahaveer University",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -15141,7 +15387,7 @@ window.DATA = {
   },
   {
    "id": "c-mahayogi-gorakhnath-university",
-   "priority": 354,
+   "priority": 357,
    "college": "Mahayogi Gorakhnath University",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -15154,7 +15400,7 @@ window.DATA = {
   },
   {
    "id": "c-major-dhyan-chand-sports-university",
-   "priority": 355,
+   "priority": 358,
    "college": "Major Dhyan Chand Sports University",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -15167,7 +15413,7 @@ window.DATA = {
   },
   {
    "id": "c-mangalayatan-university",
-   "priority": 356,
+   "priority": 359,
    "college": "Mangalayatan University",
    "district": "Aligarh",
    "segment": "General / arts-science-commerce",
@@ -15180,7 +15426,7 @@ window.DATA = {
   },
   {
    "id": "c-mangalmay-group-of-institutions",
-   "priority": 357,
+   "priority": 360,
    "college": "Mangalmay Group of Institutions",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -15193,7 +15439,7 @@ window.DATA = {
   },
   {
    "id": "c-manyavar-kanshiram-government-degree-college-ghaziabad",
-   "priority": 358,
+   "priority": 361,
    "college": "Manyavar Kanshiram Government Degree College, Ghaziabad",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -15206,7 +15452,7 @@ window.DATA = {
   },
   {
    "id": "c-meerut-college",
-   "priority": 359,
+   "priority": 362,
    "college": "Meerut College",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -15219,7 +15465,7 @@ window.DATA = {
   },
   {
    "id": "c-mewar-institute-of-management-vasundhara",
-   "priority": 360,
+   "priority": 363,
    "college": "Mewar Institute of Management, Vasundhara",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -15232,7 +15478,7 @@ window.DATA = {
   },
   {
    "id": "c-microtek-group-of-institutions",
-   "priority": 361,
+   "priority": 364,
    "college": "Microtek Group of Institutions",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -15244,8 +15490,34 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
+   "id": "c-mohammad-ali-jauhar-university",
+   "priority": 365,
+   "college": "Mohammad Ali Jauhar University",
+   "district": "Rampur",
+   "segment": "General / arts-science-commerce",
+   "segmentKey": "general",
+   "locality": "",
+   "phone": "",
+   "phoneNote": "",
+   "extra": false,
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+  },
+  {
+   "id": "c-monad-university",
+   "priority": 366,
+   "college": "Monad University",
+   "district": "Hapur",
+   "segment": "General / arts-science-commerce",
+   "segmentKey": "general",
+   "locality": "",
+   "phone": "",
+   "phoneNote": "",
+   "extra": false,
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+  },
+  {
    "id": "c-multanimal-modi-college-modinagar",
-   "priority": 362,
+   "priority": 367,
    "college": "Multanimal Modi College, Modinagar",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -15258,7 +15530,7 @@ window.DATA = {
   },
   {
    "id": "c-n-a-s-college",
-   "priority": 363,
+   "priority": 368,
    "college": "N.A.S. College",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -15271,7 +15543,7 @@ window.DATA = {
   },
   {
    "id": "c-naziri-mahavidhyalaya-kanpur",
-   "priority": 364,
+   "priority": 369,
    "college": "NAZIRI MAHAVIDHYALAYA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15284,7 +15556,7 @@ window.DATA = {
   },
   {
    "id": "c-naraina-group",
-   "priority": 365,
+   "priority": 370,
    "college": "Naraina Group",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15297,7 +15569,7 @@ window.DATA = {
   },
   {
    "id": "c-national-p-g-college",
-   "priority": 366,
+   "priority": 371,
    "college": "National P.G. College",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -15310,7 +15582,7 @@ window.DATA = {
   },
   {
    "id": "c-national-p-g-college-barhalganj",
-   "priority": 367,
+   "priority": 372,
    "college": "National P.G. College, Barhalganj",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -15323,7 +15595,7 @@ window.DATA = {
   },
   {
    "id": "c-national-sugar-institute-nsi",
-   "priority": 368,
+   "priority": 373,
    "college": "National Sugar Institute (NSI)",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15336,7 +15608,7 @@ window.DATA = {
   },
   {
    "id": "c-neelkanth-group-of-institutions",
-   "priority": 369,
+   "priority": 374,
    "college": "Neelkanth Group of Institutions",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -15349,7 +15621,7 @@ window.DATA = {
   },
   {
    "id": "c-nehru-gram-bharati-deemed-to-be-university",
-   "priority": 370,
+   "priority": 375,
    "college": "Nehru Gram Bharati (Deemed to be University)",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -15362,7 +15634,7 @@ window.DATA = {
   },
   {
    "id": "c-noida-international-university",
-   "priority": 371,
+   "priority": 376,
    "college": "Noida International University",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -15375,7 +15647,7 @@ window.DATA = {
   },
   {
    "id": "c-oxford-model-institute-of-advance-studies-shyam-nagar-kanpur",
-   "priority": 372,
+   "priority": 377,
    "college": "OXFORD MODEL INSTITUTE OF ADVANCE STUDIES,SHYAM NAGAR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15388,7 +15660,7 @@ window.DATA = {
   },
   {
    "id": "c-p-p-n-p-g-college-kanpur",
-   "priority": 373,
+   "priority": 378,
    "college": "P.P.N. P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15401,7 +15673,7 @@ window.DATA = {
   },
   {
    "id": "c-p-r-d-mahavidyalaya-jahangirabad-kanpur",
-   "priority": 374,
+   "priority": 379,
    "college": "P.R.D. MAHAVIDYALAYA,JAHANGIRABAD, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15414,7 +15686,7 @@ window.DATA = {
   },
   {
    "id": "c-patel-degree-college-aliyapur-sajeti-kanpur-nagar",
-   "priority": 375,
+   "priority": 380,
    "college": "PATEL DEGREE COLLEGE, ALIYAPUR, SAJETI, KANPUR NAGAR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15427,7 +15699,7 @@ window.DATA = {
   },
   {
    "id": "c-prachi-mahavidyalaya-naubasta-kanpur",
-   "priority": 376,
+   "priority": 381,
    "college": "PRACHI MAHAVIDYALAYA, NAUBASTA. KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15440,7 +15712,7 @@ window.DATA = {
   },
   {
    "id": "c-premwati-prakash-narayan-mahavidyalaya-kanpur-dehat",
-   "priority": 377,
+   "priority": 382,
    "college": "PREMWATI PRAKASH NARAYAN MAHAVIDYALAYA, KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -15453,7 +15725,7 @@ window.DATA = {
   },
   {
    "id": "c-pt-r-k-shukla-degree-college-kanpur",
-   "priority": 378,
+   "priority": 383,
    "college": "PT. R. K. SHUKLA DEGREE COLLEGE,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15466,7 +15738,7 @@ window.DATA = {
   },
   {
    "id": "c-pt-sahadev-prasad-trivedi-mahavidyalaya-ramaipur-kanpur",
-   "priority": 379,
+   "priority": 384,
    "college": "PT. SAHADEV PRASAD TRIVEDI MAHAVIDYALAYA,RAMAIPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15479,7 +15751,7 @@ window.DATA = {
   },
   {
    "id": "c-purushottam-sriram-degree-college-nandana-ghatampur-kanpur",
-   "priority": 380,
+   "priority": 385,
    "college": "PURUSHOTTAM SRIRAM DEGREE COLLEGE, NANDANA, GHATAMPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15492,7 +15764,7 @@ window.DATA = {
   },
   {
    "id": "c-pyare-lal-mahavidyalaya-araul-kanpur",
-   "priority": 381,
+   "priority": 386,
    "college": "PYARE LAL MAHAVIDYALAYA,ARAUL,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15505,7 +15777,7 @@ window.DATA = {
   },
   {
    "id": "c-prayag-institute-of-technology-and-management",
-   "priority": 382,
+   "priority": 387,
    "college": "Prayag Institute of Technology and Management",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -15518,7 +15790,7 @@ window.DATA = {
   },
   {
    "id": "c-prof-rajendra-singh-rajju-bhaiya-university",
-   "priority": 383,
+   "priority": 388,
    "college": "Prof. Rajendra Singh (Rajju Bhaiya) University",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -15531,7 +15803,7 @@ window.DATA = {
   },
   {
    "id": "c-pt-hari-sahay-p-g-college-jaiti",
-   "priority": 384,
+   "priority": 389,
    "college": "Pt. Hari Sahay P.G. College, Jaiti",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -15544,7 +15816,7 @@ window.DATA = {
   },
   {
    "id": "c-pujya-bhaurao-devras-p-g-college",
-   "priority": 385,
+   "priority": 390,
    "college": "Pujya Bhaurao Devras P.G. College",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15557,7 +15829,7 @@ window.DATA = {
   },
   {
    "id": "c-r-b-p-g-college",
-   "priority": 386,
+   "priority": 391,
    "college": "R.B. (P.G.) College",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -15570,7 +15842,7 @@ window.DATA = {
   },
   {
    "id": "c-r-g-mahavidyalaya-baghpur-kanpur-dehat",
-   "priority": 387,
+   "priority": 392,
    "college": "R.G. MAHAVIDYALAYA,BAGHPUR KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -15583,7 +15855,7 @@ window.DATA = {
   },
   {
    "id": "c-r-k-gupta-memorial-institute-of-technology-and-management",
-   "priority": 388,
+   "priority": 393,
    "college": "R.K. Gupta Memorial Institute of Technology and Management",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -15596,7 +15868,7 @@ window.DATA = {
   },
   {
    "id": "c-ram-sahay-rajkeeya-mahavidyalaya-bairi-shivrajpur-kanpur",
-   "priority": 389,
+   "priority": 394,
    "college": "RAM SAHAY RAJKEEYA MAHAVIDYALAYA BAIRI SHIVRAJPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15609,7 +15881,7 @@ window.DATA = {
   },
   {
    "id": "c-ramlal-hardevi-smriti-mahavidyalaya-patara-kanpur",
-   "priority": 390,
+   "priority": 395,
    "college": "RAMLAL HARDEVI SMRITI MAHAVIDYALAYA,PATARA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15622,7 +15894,7 @@ window.DATA = {
   },
   {
    "id": "c-roop-rani-sukhnandan-singh-mahavidyalaya-naubasta-kanpur",
-   "priority": 391,
+   "priority": 396,
    "college": "ROOP RANI SUKHNANDAN SINGH MAHAVIDYALAYA, NAUBASTA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15635,7 +15907,7 @@ window.DATA = {
   },
   {
    "id": "c-radha-govind-group-of-institutions",
-   "priority": 392,
+   "priority": 397,
    "college": "Radha Govind Group of Institutions",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -15648,7 +15920,7 @@ window.DATA = {
   },
   {
    "id": "c-raja-balwant-singh-r-b-s-college",
-   "priority": 393,
+   "priority": 398,
    "college": "Raja Balwant Singh (R.B.S.) College",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -15661,7 +15933,7 @@ window.DATA = {
   },
   {
    "id": "c-rajendra-prasad-post-graduate-college-meerganj",
-   "priority": 394,
+   "priority": 399,
    "college": "Rajendra Prasad Post Graduate College, Meerganj",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -15674,7 +15946,7 @@ window.DATA = {
   },
   {
    "id": "c-rajshree-group-of-institutions-rajshree-institute-of-management-technology",
-   "priority": 395,
+   "priority": 400,
    "college": "Rajshree Group of Institutions (Rajshree Institute of Management & Technology)",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -15687,7 +15959,7 @@ window.DATA = {
   },
   {
    "id": "c-rakshpal-bahadur-management-institute-rbmi-bareilly-campus",
-   "priority": 396,
+   "priority": 401,
    "college": "Rakshpal Bahadur Management Institute (RBMI), Bareilly Campus",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -15700,7 +15972,7 @@ window.DATA = {
   },
   {
    "id": "c-rama-university-kanpur",
-   "priority": 397,
+   "priority": 402,
    "college": "Rama University, Kanpur",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15713,7 +15985,7 @@ window.DATA = {
   },
   {
    "id": "c-s-j-mahavidyalaya-ramaipur-kanpur",
-   "priority": 398,
+   "priority": 403,
    "college": "S.J. MAHAVIDYALAYA, RAMAIPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15726,7 +15998,7 @@ window.DATA = {
   },
   {
    "id": "c-s-n-sen-b-v-p-g-college-kanpur",
-   "priority": 399,
+   "priority": 404,
    "college": "S.N. SEN B.V.P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15739,7 +16011,7 @@ window.DATA = {
   },
   {
    "id": "c-s-r-degree-college-gajpur",
-   "priority": 400,
+   "priority": 405,
    "college": "S.R. Degree College, Gajpur",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -15752,7 +16024,7 @@ window.DATA = {
   },
   {
    "id": "c-sant-viragi-baba-mahavidyalaya-srinagar-ghata-mpur-kanpur",
-   "priority": 401,
+   "priority": 406,
    "college": "SANT VIRAGI BABA MAHAVIDYALAYA,SRINAGAR,GHATA MPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15765,7 +16037,7 @@ window.DATA = {
   },
   {
    "id": "c-shahid-bhagat-singh-mahavidyalaya-bithoor-kanpur",
-   "priority": 402,
+   "priority": 407,
    "college": "SHAHID BHAGAT SINGH MAHAVIDYALAYA, BITHOOR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15778,7 +16050,7 @@ window.DATA = {
   },
   {
    "id": "c-shankaranand-mahavidyalaya-fufuwar-sarsaul-kanpur",
-   "priority": 403,
+   "priority": 408,
    "college": "SHANKARANAND MAHAVIDYALAYA, FUFUWAR, SARSAUL, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15791,7 +16063,7 @@ window.DATA = {
   },
   {
    "id": "c-sheat-group-of-institutions",
-   "priority": 404,
+   "priority": 409,
    "college": "SHEAT Group of Institutions",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -15804,7 +16076,7 @@ window.DATA = {
   },
   {
    "id": "c-shepa-institute-of-computer-science-and-technology",
-   "priority": 405,
+   "priority": 410,
    "college": "SHEPA - Institute of Computer Science and Technology",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -15817,7 +16089,7 @@ window.DATA = {
   },
   {
    "id": "c-shivlok-sadhanakaksh-d-college-meharban-singh-ka-purwa-kanpur",
-   "priority": 406,
+   "priority": 411,
    "college": "SHIVLOK SADHANAKAKSH D.COLLEGE, MEHARBAN SINGH KA PURWA, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15830,7 +16102,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-jagwant-singh-bhadouria-degree-college-amour-kanpur",
-   "priority": 407,
+   "priority": 412,
    "college": "SHRI JAGWANT SINGH BHADOURIA DEGREE COLLEGE, AMOUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15843,7 +16115,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-radhey-krishna-m-d-mahavidyalaya-tiwaripur-sars-aul-kanpur",
-   "priority": 408,
+   "priority": 413,
    "college": "SHRI RADHEY KRISHNA M.D. MAHAVIDYALAYA,TIWARIPUR,SARS AUL,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15856,7 +16128,7 @@ window.DATA = {
   },
   {
    "id": "c-shyamji-ramji-degree-college-gauri-bhagwantpur-kanpur",
-   "priority": 409,
+   "priority": 414,
    "college": "SHYAMJI RAMJI DEGREE COLLEGE,GAURI BHAGWANTPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15869,7 +16141,7 @@ window.DATA = {
   },
   {
    "id": "c-smt-kripa-shukla-puttilal-mahavidyalaya-tisti-kanpur",
-   "priority": 410,
+   "priority": 415,
    "college": "SMT. KRIPA SHUKLA PUTTILAL MAHAVIDYALAYA,TISTI, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15882,7 +16154,7 @@ window.DATA = {
   },
   {
    "id": "c-sonamati-mahavidyalaya-nanamau-marg-billhaur-kanpur-nagar",
-   "priority": 411,
+   "priority": 416,
    "college": "SONAMATI MAHAVIDYALAYA,NANAMAU MARG,BILLHAUR,KANPUR NAGAR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15895,7 +16167,7 @@ window.DATA = {
   },
   {
    "id": "c-sr-group-of-institutions-jhansi",
-   "priority": 412,
+   "priority": 417,
    "college": "SR Group of Institutions, Jhansi",
    "district": "Jhansi",
    "segment": "General / arts-science-commerce",
@@ -15908,7 +16180,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-baba-ananadeswar-mahavidhyalaya-kanpur-dehat",
-   "priority": 413,
+   "priority": 418,
    "college": "SRI BABA ANANADESWAR MAHAVIDHYALAYA,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -15921,7 +16193,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-deen-dayal-kushwaha-mahavidyalaya-sambhalpur-kanpur",
-   "priority": 414,
+   "priority": 419,
    "college": "SRI DEEN DAYAL KUSHWAHA MAHAVIDYALAYA, SAMBHALPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15934,7 +16206,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-krishna-shikha-sansthan-ghatampur-kanpur",
-   "priority": 415,
+   "priority": 420,
    "college": "SRI KRISHNA SHIKHA SANSTHAN,GHATAMPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15947,7 +16219,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-narain-singh-mahavidyalaya-bhitargaon-ghatampur-kanpur",
-   "priority": 416,
+   "priority": 421,
    "college": "SRI NARAIN SINGH MAHAVIDYALAYA, BHITARGAON, GHATAMPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15960,7 +16232,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-omar-vaish-vidyapith-l-p-d-mahavidyalaya-kanpur",
-   "priority": 417,
+   "priority": 422,
    "college": "SRI OMAR VAISH VIDYAPITH L.P.D MAHAVIDYALAYA,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15973,7 +16245,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-p-l-yadav-mahavidyalaya-sunversa-kanpur-dehat",
-   "priority": 418,
+   "priority": 423,
    "college": "SRI P.L. YADAV MAHAVIDYALAYA,SUNVERSA, KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -15986,7 +16258,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-shakti-degree-college-shakhahari-ghatampur-kanpur",
-   "priority": 419,
+   "priority": 424,
    "college": "SRI SHAKTI DEGREE COLLEGE,SHAKHAHARI, GHATAMPUR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -15999,7 +16271,7 @@ window.DATA = {
   },
   {
    "id": "c-sri-thakur-ji-maharaj-mahavidyalaya-bilhaur-kanpur",
-   "priority": 420,
+   "priority": 425,
    "college": "SRI THAKUR JI MAHARAJ MAHAVIDYALAYA, BILHAUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -16012,7 +16284,7 @@ window.DATA = {
   },
   {
    "id": "c-srm-institute-of-science-and-technology-delhi-ncr-campus-modinagar",
-   "priority": 421,
+   "priority": 426,
    "college": "SRM Institute of Science and Technology, Delhi-NCR Campus (Modinagar)",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -16025,7 +16297,7 @@ window.DATA = {
   },
   {
    "id": "c-subhash-degree-college-1420-y-block-kidwai-nagar-kanpur",
-   "priority": 422,
+   "priority": 427,
    "college": "SUBHASH DEGREE COLLEGE,1420- Y BLOCK,KIDWAI NAGAR,KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -16038,7 +16310,7 @@ window.DATA = {
   },
   {
    "id": "c-suryapal-singh-anusuiya-mahavidyalaya-kanpur-dehat",
-   "priority": 423,
+   "priority": 428,
    "college": "SURYAPAL SINGH ANUSUIYA MAHAVIDYALAYA,KANPUR DEHAT",
    "district": "Kanpur Dehat",
    "segment": "General / arts-science-commerce",
@@ -16051,7 +16323,7 @@ window.DATA = {
   },
   {
    "id": "c-sw-badan-singh-kushwaha-m-v-makrandpur-kanpur",
-   "priority": 424,
+   "priority": 429,
    "college": "SW. BADAN SINGH KUSHWAHA M/V, MAKRANDPUR, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -16064,7 +16336,7 @@ window.DATA = {
   },
   {
    "id": "c-sw-narendra-singh-mahavidyalaya-gajner-kanpur",
-   "priority": 425,
+   "priority": 430,
    "college": "SW. NARENDRA SINGH MAHAVIDYALAYA,GAJNER, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -16077,7 +16349,7 @@ window.DATA = {
   },
   {
    "id": "c-sam-higginbottom-university-of-agriculture-technology-and-sciences-shuats",
-   "priority": 426,
+   "priority": 431,
    "college": "Sam Higginbottom University of Agriculture, Technology and Sciences (SHUATS)",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -16090,7 +16362,7 @@ window.DATA = {
   },
   {
    "id": "c-sampurnanand-sanskrit-university",
-   "priority": 427,
+   "priority": 432,
    "college": "Sampurnanand Sanskrit University",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -16103,7 +16375,7 @@ window.DATA = {
   },
   {
    "id": "c-sanskriti-university",
-   "priority": 428,
+   "priority": 433,
    "college": "Sanskriti University",
    "district": "Mathura",
    "segment": "General / arts-science-commerce",
@@ -16116,7 +16388,7 @@ window.DATA = {
   },
   {
    "id": "c-sardar-vallabhbhai-patel-university-of-agriculture-and-technology",
-   "priority": 429,
+   "priority": 434,
    "college": "Sardar Vallabhbhai Patel University of Agriculture and Technology",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -16129,7 +16401,7 @@ window.DATA = {
   },
   {
    "id": "c-school-of-management-sciences-sms-lucknow",
-   "priority": 430,
+   "priority": 435,
    "college": "School of Management Sciences (SMS), Lucknow",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -16142,7 +16414,7 @@ window.DATA = {
   },
   {
    "id": "c-shambhu-dayal-pg-college",
-   "priority": 431,
+   "priority": 436,
    "college": "Shambhu Dayal (PG) College",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -16155,7 +16427,7 @@ window.DATA = {
   },
   {
    "id": "c-sharda-university",
-   "priority": 432,
+   "priority": 437,
    "college": "Sharda University",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -16168,7 +16440,7 @@ window.DATA = {
   },
   {
    "id": "c-sharda-university-agra",
-   "priority": 433,
+   "priority": 438,
    "college": "Sharda University Agra",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -16181,7 +16453,7 @@ window.DATA = {
   },
   {
    "id": "c-sherwood-educational-group",
-   "priority": 434,
+   "priority": 439,
    "college": "Sherwood Educational Group",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -16194,7 +16466,7 @@ window.DATA = {
   },
   {
    "id": "c-shia-p-g-college",
-   "priority": 435,
+   "priority": 440,
    "college": "Shia P.G. College",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -16207,7 +16479,7 @@ window.DATA = {
   },
   {
    "id": "c-shiv-nadar-university",
-   "priority": 436,
+   "priority": 441,
    "college": "Shiv Nadar University",
    "district": "Noida",
    "segment": "General / arts-science-commerce",
@@ -16220,7 +16492,7 @@ window.DATA = {
   },
   {
    "id": "c-shobhit-institute-of-engineering-and-technology-shobhit-university-meerut",
-   "priority": 437,
+   "priority": 442,
    "college": "Shobhit Institute of Engineering and Technology (Shobhit University), Meerut",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -16233,7 +16505,7 @@ window.DATA = {
   },
   {
    "id": "c-shobhit-university-gangoh",
-   "priority": 438,
+   "priority": 443,
    "college": "Shobhit University, Gangoh",
    "district": "Saharanpur",
    "segment": "General / arts-science-commerce",
@@ -16246,7 +16518,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-baldev-pg-college-baragaon",
-   "priority": 439,
+   "priority": 444,
    "college": "Shri Baldev PG College, Baragaon",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -16259,7 +16531,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-jai-narain-misra-p-g-college-kkc",
-   "priority": 440,
+   "priority": 445,
    "college": "Shri Jai Narain Misra P.G. College (KKC)",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -16272,7 +16544,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-megh-singh-degree-college",
-   "priority": 441,
+   "priority": 446,
    "college": "Shri Megh Singh Degree College",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -16285,7 +16557,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-ram-group-of-colleges",
-   "priority": 442,
+   "priority": 447,
    "college": "Shri Ram Group of Colleges",
    "district": "Muzaffarnagar",
    "segment": "General / arts-science-commerce",
@@ -16298,7 +16570,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-ramswaroop-memorial-university-srmu",
-   "priority": 443,
+   "priority": 448,
    "college": "Shri Ramswaroop Memorial University (SRMU)",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -16311,7 +16583,7 @@ window.DATA = {
   },
   {
    "id": "c-shri-siddhi-vinayak-group-of-institutions",
-   "priority": 444,
+   "priority": 449,
    "college": "Shri Siddhi Vinayak Group of Institutions",
    "district": "Bareilly",
    "segment": "General / arts-science-commerce",
@@ -16324,7 +16596,7 @@ window.DATA = {
   },
   {
    "id": "c-shyama-prasad-mukherji-government-degree-college",
-   "priority": 445,
+   "priority": 450,
    "college": "Shyama Prasad Mukherji Government Degree College",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -16337,7 +16609,7 @@ window.DATA = {
   },
   {
    "id": "c-st-andrew-s-college",
-   "priority": 446,
+   "priority": 451,
    "college": "St. Andrew's College",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -16350,7 +16622,7 @@ window.DATA = {
   },
   {
    "id": "c-st-john-s-college",
-   "priority": 447,
+   "priority": 452,
    "college": "St. John's College",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -16363,7 +16635,7 @@ window.DATA = {
   },
   {
    "id": "c-sunderdeep-group-of-institutions",
-   "priority": 448,
+   "priority": 453,
    "college": "Sunderdeep Group of Institutions",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -16376,7 +16648,7 @@ window.DATA = {
   },
   {
    "id": "c-swami-vivekanand-subharti-university",
-   "priority": 449,
+   "priority": 454,
    "college": "Swami Vivekanand Subharti University",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -16389,7 +16661,7 @@ window.DATA = {
   },
   {
    "id": "c-teerthanker-mahaveer-university",
-   "priority": 450,
+   "priority": 455,
    "college": "Teerthanker Mahaveer University",
    "district": "Moradabad",
    "segment": "General / arts-science-commerce",
@@ -16402,7 +16674,7 @@ window.DATA = {
   },
   {
    "id": "c-translam-group-of-institutions",
-   "priority": 451,
+   "priority": 456,
    "college": "Translam Group of Institutions",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -16415,7 +16687,7 @@ window.DATA = {
   },
   {
    "id": "c-u-p-rajarshi-tandon-open-university",
-   "priority": 452,
+   "priority": 457,
    "college": "U.P. Rajarshi Tandon Open University",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -16428,7 +16700,7 @@ window.DATA = {
   },
   {
    "id": "c-udai-pratap-autonomous-college",
-   "priority": 453,
+   "priority": 458,
    "college": "Udai Pratap Autonomous College",
    "district": "Varanasi",
    "segment": "General / arts-science-commerce",
@@ -16441,7 +16713,7 @@ window.DATA = {
   },
   {
    "id": "c-unique-institute-of-management-and-technology-modinagar",
-   "priority": 454,
+   "priority": 459,
    "college": "Unique Institute of Management and Technology, Modinagar",
    "district": "Ghaziabad",
    "segment": "General / arts-science-commerce",
@@ -16454,7 +16726,7 @@ window.DATA = {
   },
   {
    "id": "c-united-university",
-   "priority": 455,
+   "priority": 460,
    "college": "United University",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -16467,7 +16739,7 @@ window.DATA = {
   },
   {
    "id": "c-university-of-allahabad",
-   "priority": 456,
+   "priority": 461,
    "college": "University of Allahabad",
    "district": "Prayagraj",
    "segment": "General / arts-science-commerce",
@@ -16480,7 +16752,7 @@ window.DATA = {
   },
   {
    "id": "c-university-of-lucknow",
-   "priority": 457,
+   "priority": 462,
    "college": "University of Lucknow",
    "district": "Lucknow",
    "segment": "General / arts-science-commerce",
@@ -16493,7 +16765,7 @@ window.DATA = {
   },
   {
    "id": "c-uttam-group-of-institutions",
-   "priority": 458,
+   "priority": 463,
    "college": "Uttam Group of Institutions",
    "district": "Agra",
    "segment": "General / arts-science-commerce",
@@ -16506,7 +16778,7 @@ window.DATA = {
   },
   {
    "id": "c-v-s-s-d-p-g-college-kanpur",
-   "priority": 459,
+   "priority": 464,
    "college": "V.S.S.D. P.G. COLLEGE, KANPUR",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -16519,7 +16791,7 @@ window.DATA = {
   },
   {
    "id": "c-vsef-institutions-group",
-   "priority": 460,
+   "priority": 465,
    "college": "VSEF institutions / group",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",
@@ -16532,7 +16804,7 @@ window.DATA = {
   },
   {
    "id": "c-veer-bahadur-singh-government-degree-college-campierganj",
-   "priority": 461,
+   "priority": 466,
    "college": "Veer Bahadur Singh Government Degree College, Campierganj",
    "district": "Gorakhpur",
    "segment": "General / arts-science-commerce",
@@ -16544,8 +16816,21 @@ window.DATA = {
    "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
   },
   {
+   "id": "c-veer-bahadur-singh-purvanchal-university",
+   "priority": 467,
+   "college": "Veer Bahadur Singh Purvanchal University",
+   "district": "Jaunpur",
+   "segment": "General / arts-science-commerce",
+   "segmentKey": "general",
+   "locality": "",
+   "phone": "",
+   "phoneNote": "",
+   "extra": false,
+   "script": "Namaste, I am Astha Shuka from DeepSetu AI Technologies. We run beginner-friendly AI literacy sessions for arts, science and commerce students. We offer a free first discussion to understand what you need. May I speak with the Principal, Director or the person who handles training and placement? If not available: ask for the best time to call, and for an official email to send our introduction."
+  },
+  {
    "id": "c-venkateshwara-group-of-institutions-nh-58-meerut-campus",
-   "priority": 462,
+   "priority": 468,
    "college": "Venkateshwara Group of Institutions (NH-58 Meerut campus)",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -16558,7 +16843,7 @@ window.DATA = {
   },
   {
    "id": "c-vidya-university-vidya-knowledge-park",
-   "priority": 463,
+   "priority": 469,
    "college": "Vidya University (Vidya Knowledge Park)",
    "district": "Meerut",
    "segment": "General / arts-science-commerce",
@@ -16571,7 +16856,7 @@ window.DATA = {
   },
   {
    "id": "c-vision-group-of-institutions",
-   "priority": 464,
+   "priority": 470,
    "college": "Vision Group of Institutions",
    "district": "Kanpur Nagar",
    "segment": "General / arts-science-commerce",

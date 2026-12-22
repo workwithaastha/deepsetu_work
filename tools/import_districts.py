@@ -18,7 +18,8 @@ CITY = {"lucknow": "Lucknow", "noida": "Noida", "ghaziabad": "Ghaziabad", "praya
         "agra": "Agra", "meerut": "Meerut", "gorakhpur": "Gorakhpur", "bareilly": "Bareilly",
         "mathura": "Mathura", "moradabad": "Moradabad", "aligarh": "Aligarh",
         "jhansi": "Jhansi", "muzaffarnagar": "Muzaffarnagar", "saharanpur": "Saharanpur", "sultanpur": "Sultanpur",
-        "ayodhya": "Ayodhya", "amethi": "Amethi", "raebareli": "Raebareli"}
+        "ayodhya": "Ayodhya", "amethi": "Amethi", "raebareli": "Raebareli",
+        "azamgarh": "Azamgarh", "mainpuri": "Mainpuri", "banda": "Banda", "hapur": "Hapur", "rampur": "Rampur", "jaunpur": "Jaunpur"}
 # Hand-collected rows exist for these cities, so an import only adds to them.
 ADD_ONLY = {"Lucknow"}
 TYPES = {"tech", "mgmt", "general", "mixed", "women", "law", "edu", "health"}
