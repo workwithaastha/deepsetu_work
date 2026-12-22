@@ -21,7 +21,7 @@ NAVY = colors.HexColor("#1b3a5c")
 LIGHT = colors.HexColor("#e8eef6")
 AMBER = colors.HexColor("#fff4dc")
 
-SIGN = ("Warm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n"
+SIGN = ("Warm regards,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies Pvt. Ltd\n"
         "+91 91319 72687 | hr@deepsetuai.in\n"
         "Company: +91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in")
 
@@ -154,7 +154,7 @@ TEMPLATES = {
              "- पूरे सेमेस्टर के लिए प्रशिक्षक सहयोग\n\n"
              "हमें आपके उत्तर की प्रतीक्षा रहेगी। आइए जुड़ें, आपके विद्यार्थियों की आवश्यकता समझें और साथ मिलकर आगे बढ़ें। "
              "शुरुआत एक निःशुल्क चर्चा से कर सकते हैं।\n\n"
-             "सादर,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies\n"
+             "सादर,\nAstha Shuka, HR Manager\nDeepSetu AI Technologies Pvt. Ltd\n"
              "+91 91319 72687 | hr@deepsetuai.in\n+91 92143 87581 | info@deepsetuai.in | https://deepsetuai.in",
 }
 
