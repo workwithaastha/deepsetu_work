@@ -31,6 +31,7 @@ DeepSetu AI Technologies (https://deepsetuai.in) trains students and colleges in
 8. **Always commit and push to GitHub `main`** after every change, without being asked (user rule, 14 Dec 2026).
 9. **No co-author or other attribution lines** in commit messages (user rule, 14 Dec 2026).
 10. **Keep this file current.** Update it whenever the work, the rules or the files change.
+11. **Do not track or ask what the user has sent** (user rule, 22 Dec 2026). The user keeps track on the site; only update the sent log if they give the data.
 
 Because pushing is automatic, add files by name (never `git add -A`) and check `git status` first: rule 3 still applies.
 
