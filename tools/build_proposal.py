@@ -62,7 +62,7 @@ def rows(items):
                    for t, d in items)
 
 
-def page_html(assets):
+def page_html(assets, college=None, extra=()):
     qr = segno.make(brochure.SITE, error="m").svg_inline(dark="#081a45", border=0, omitsize=True)
     pages = [
         f"""<h2>Training programmes</h2>
@@ -90,6 +90,7 @@ Amity University and UPES Dehradun.</p></div>
 with your college to develop students' technical abilities and improve their employability.</p>
 <div class="panel" style="margin-top:5mm">{brochure.ticks(PARTNERSHIP)}</div>""",
     ]
+    pages[2:2] = list(extra)
     total = len(pages) + 1
     contact = f"""<div class="contact"><div>
 <h3>Let's have a first discussion</h3>
@@ -112,7 +113,8 @@ with your college to develop students' technical abilities and improve their emp
   <div class="hero cover">
     <img class="logo" src="{assets['dark']}" alt="DeepSetu AI Technologies">
     <h1>Industry-oriented technical training and placement programme</h1>
-    <p class="for">For 2nd, 3rd and 4th year students</p>
+    <p class="for">{('Proposal for ' + college) if college else 'For 2nd, 3rd and 4th year students'}</p>
+    {'<p class="intro">For 2nd, 3rd and 4th year students, with internship opportunities in Sales, Human Resources, Operations and Digital Marketing.</p>' if college else ''}
     <p class="intro">A structured programme to build students' technical knowledge, practical skills and placement
     readiness through industry-relevant learning.</p>
     {brochure.SWOOSH}
@@ -123,20 +125,20 @@ with your college to develop students' technical abilities and improve their emp
 </html>"""
 
 
-def main():
-    OUT.parent.mkdir(exist_ok=True)
-    OUT.unlink(missing_ok=True)
+def main(out=OUT, college=None, extra=()):
+    out.parent.mkdir(exist_ok=True)
+    out.unlink(missing_ok=True)
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         assets = {"dark": brochure.small_logo("logo_dark_alpha.png", 1100, tmp),
                   "light": brochure.small_logo("logo_light.png", 700, tmp)}
         page = pathlib.Path(tmp) / "proposal.html"
-        page.write_text(page_html(assets), encoding="utf-8")
+        page.write_text(page_html(assets, college, extra), encoding="utf-8")
         subprocess.run([brochure.EDGE, "--headless=new", "--disable-gpu", f"--user-data-dir={tmp}\\edge",
-                        "--no-pdf-header-footer", f"--print-to-pdf={OUT}", page.as_uri()],
+                        "--no-pdf-header-footer", f"--print-to-pdf={out}", page.as_uri()],
                        check=True, capture_output=True, timeout=120)
-    if not OUT.exists():
+    if not out.exists():
         sys.exit("Edge did not write the PDF")
-    print(OUT.relative_to(brochure.ROOT), f"{OUT.stat().st_size // 1024} KB")
+    print(out.relative_to(brochure.ROOT), f"{out.stat().st_size // 1024} KB")
 
 
 if __name__ == "__main__":

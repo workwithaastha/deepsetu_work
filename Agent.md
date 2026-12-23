@@ -46,6 +46,7 @@ Because pushing is automatic, add files by name (never `git add -A`) and check `
 | `tools/build_site_data.py` | yes | CSVs to `site/data/data.js` |
 | `tools/build_report.py` | yes | CSVs to `pdf/DeepSetu_Outreach_Analysis.pdf`. Also holds the email and message templates, call scripts, college-type rules and older Kanpur phone numbers |
 | `tools/build_kanpur_pdf.py` | yes | Kanpur team pack: `pdf/DeepSetu_Kanpur_Colleges.pdf` and `DeepSetu_Kanpur_Colleges.xlsx`. Needs Microsoft Edge |
+| `tools/build_kit_proposal.py` | yes | Proposal for Kanpur Institute of Technology: common proposal plus an internship page (Sales, HR, Operations, Digital Marketing; no duration, stipend or seat terms stated). Writes `pdf/DeepSetu_Proposal_KIT.pdf` (5 pages). `build_proposal.py` now takes a college name and extra pages |
 | `tools/build_send_plan.py` | yes | `DeepSetu_First_Week_Plan.xlsx`: best 100 colleges, 20 a day for five days |
 | `tools/build_brochure.py` | yes | One brochure for one college (6 pages for technical and mixed, 5 for others). Needs `logo_dark_alpha.png`, `logo_light.png` and Microsoft Edge |
 | `tools/build_proposal.py` | yes | The common training and placement proposal (same for every college): `pdf/DeepSetu_Training_Placement_Proposal.pdf`, 4 pages |
